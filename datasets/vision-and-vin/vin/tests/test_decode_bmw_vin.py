@@ -90,6 +90,20 @@ class DecodeTests(unittest.TestCase):
                 self.assertEqual(got["drive_type"], drive)
                 self.assertEqual(got["series_text"], series)
 
+    def test_engine_family_follows_model_and_year(self):
+        families = self.decoder.engine_families("328i", 2011)
+        codes = {row["short_code"] for row in families}
+        self.assertIn("N52, N52N, N52KP", codes)
+        self.assertIn("N51", codes)
+        self.assertTrue(all(row["chassis"].startswith("E9") for row in families))
+        e21 = self.decoder.engine_families("320i", 1978)
+        self.assertEqual({(row["chassis"], row["long_code"]) for row in e21}, {("E21", "M10B20")})
+        decoded = self.decoder.decode("WBADW3C5*********", 2011)
+        self.assertEqual(decoded["model"], "328i")
+        self.assertEqual(decoded["type_code"], "DW3C5")
+        joined = {row["short_code"] for row in decoded["engine_families"]}
+        self.assertIn("N51", joined)
+
     def test_unknown_wmi_has_no_model(self):
         got = self.decoder.decode("1HGCM82633A004352", 2003)
         self.assertIsNone(got["model"])

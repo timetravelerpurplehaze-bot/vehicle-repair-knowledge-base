@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 VPIC = ROOT / "vin" / "vpic"
+ENGINES = ROOT / "vin" / "engine_by_model.jsonl"
 
 CLASS_RE = re.compile(r"\[([^\]]+)\]")
 
@@ -87,13 +88,91 @@ def _load_jsonl(path: Path) -> list[dict]:
     return rows
 
 
+def _model_base(name: str) -> str:
+    """Model name with the parenthetical year note removed.
+
+    '320i (US)' and a vPIC model '320i' share the key '320I'.
+    '320/6' stays distinct from '320i'.
+    """
+    name = re.sub(r"\([^)]*\)", "", name or "")
+    return re.sub(r"\s+", "", name).upper()
+
+
+def _year_spans(text: str) -> list[tuple[int, int]]:
+    spans = []
+    for match in re.finditer(r"\(([^)]*)\)", text or ""):
+        inner = match.group(1)
+        if not re.search(r"\d", inner) or "-" not in inner and "–" not in inner and "present" not in inner.lower():
+            # A single year in parentheses, such as "(2011)" or "(1988)".
+            lone = re.fullmatch(r"\s*(\d{2,4})\s*", inner)
+            if not lone:
+                continue
+            year = int(lone.group(1))
+            year = 1900 + year if year < 70 else (2000 + year if year < 100 else year)
+            spans.append((year, year))
+            continue
+        numbers = re.findall(r"\d{2,4}", inner)
+        if not numbers:
+            continue
+
+        def expand(value: str) -> int:
+            number = int(value)
+            if number < 100:
+                return 1900 + number if number >= 70 else 2000 + number
+            return number
+
+        start = expand(numbers[0])
+        end = expand(numbers[1]) if len(numbers) > 1 else 2099
+        spans.append((start, end))
+    return spans
+
+
 class BmwVinDecoder:
-    def __init__(self, vpic_dir: Path = VPIC):
+    def __init__(self, vpic_dir: Path = VPIC, engines_path: Path = ENGINES):
         self.patterns = _load_jsonl(vpic_dir / "patterns.jsonl")
         self.links = _load_jsonl(vpic_dir / "wmi_vinschema.jsonl")
         self.by_schema: dict[str, list[dict]] = {}
         for row in self.patterns:
             self.by_schema.setdefault(str(row["vinschema_id"]), []).append(row)
+        self.engines = _load_jsonl(engines_path) if engines_path.exists() else []
+
+    def engine_families(self, model: str | None, model_year: int | None) -> list[dict]:
+        """BMW engine-family codes for a decoded model name and model year.
+
+        The VIN's positions 4-8 are a type code, but NHTSA's filings describe
+        that code as displacement and cylinder count. The M/N/B/S family code
+        is joined from the BimmerWorld model table when the model name and
+        year match. Several codes can match one name, for example N52 and N51
+        on a 2006-2013 328i.
+        """
+        if not model:
+            return []
+        wanted = _model_base(model)
+        found = []
+        seen = set()
+        for row in self.engines:
+            if _model_base(row.get("model", "")) != wanted:
+                continue
+            spans = row.get("year_spans") or []
+            if model_year is not None and spans and not any(start <= model_year <= end for start, end in spans):
+                continue
+            key = (row.get("chassis"), row.get("short_code"), row.get("long_code"), row.get("model"))
+            if key in seen:
+                continue
+            seen.add(key)
+            found.append(
+                {
+                    "model": row.get("model"),
+                    "chassis": row.get("chassis"),
+                    "short_code": row.get("short_code"),
+                    "long_code": row.get("long_code"),
+                    "displacement_l": row.get("displacement_l"),
+                    "layout": row.get("layout"),
+                    "year_spans": spans,
+                    "source_url": row.get("source_url"),
+                }
+            )
+        return found
 
     def schema_ids(self, wmi: str, model_year: int | None) -> list[str]:
         found = []
@@ -141,8 +220,10 @@ class BmwVinDecoder:
             "plant_city": elements.get("Plant City"),
             "plant_country": elements.get("Plant Country"),
             "doors": elements.get("Doors"),
+            "type_code": vin[3:8],
+            "engine_families": self.engine_families(model, model_year),
             "elements": elements,
-            "source": "NHTSA vPICList_lite_2026_11 patterns for BMW 3/5 Series",
+            "source": "NHTSA vPICList_lite_2026_11 patterns for BMW 3/5 Series. Engine family codes are joined from the BimmerWorld 3 Series and 5 Series tables by model name and year.",
         }
 
 

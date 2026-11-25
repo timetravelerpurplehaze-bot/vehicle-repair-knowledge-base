@@ -17,6 +17,7 @@ Every factual row has a `source_url` (or a source field that names the NHTSA fil
 | `vin/models_by_year.jsonl` | BMW model names NHTSA lists for 1996-2026, filtered to 3 Series and 5 Series |
 | `vin/model_year_codes.jsonl` | VIN position 10, from `vpic.fvinmodelyear2`, checked against 49 CFR 565.15 Table VII |
 | `vin/production_date.json` | Why the VIN does not contain a build month |
+| `vin/engine_by_model.jsonl` | 3 Series and 5 Series rows from the BimmerWorld engine-code table, joined to a decoded model and year |
 | `vin/type_codes.jsonl` | Entwicklungscodes whose bimmerarchiv description is a 3er, 5er, M3, or M5 |
 | `vin/engines_by_generation.jsonl` | Wikipedia infobox production years and engine families |
 | `vin/sa_codes.jsonl` | Community SA / SALAPA code list |
@@ -33,7 +34,7 @@ Counted from the files in this directory:
 | Vision datasets | 28 |
 | Open Images vehicle-related class rows | 50 (boxable list plus the broader V7 name list; some names appear in both) |
 | Stanford Cars BMW classes | 13, of which 5 are 3 Series or 5 Series |
-| Warning-lamp references | 138, from 6 owner's manuals |
+| Warning-lamp references | 247, from the six manuals in the first pass plus E21, E30, E36, F30, E28, E34, E39, and the two E12 names that a starting note actually states |
 | Press photo and terms records | 9 |
 | vPIC WMIs kept for BMW cars | 12 |
 | vPIC schema links for those WMIs | 230 |
@@ -44,6 +45,7 @@ Counted from the files in this directory:
 | Position-10 year codes | 30 |
 | Entwicklungscode rows | 86 |
 | Wikipedia generation infoboxes | 17 |
+| Engine family rows, 3 Series and 5 Series | 114, from the BimmerWorld chassis table, joined by model name and year |
 | SA codes | 5,194 |
 | US order-guide paint and option rows | 1,100 (188 paint, and the page's other sections sum to the 912 options it advertises) |
 
@@ -80,7 +82,7 @@ Press photos of engines are listed in `vision/press_image_sources.jsonl`. The Ne
 
 The decoding tables come from the public NHTSA PostgreSQL dump `vPICList_lite_2026_11` (updated 14 November 2026, plain zip 72.8 MB on the downloads page). Pattern keys follow `vpic.spvindecode_core`: VIN positions 4-8, a `|`, then positions 10-17. `*` is one character. `[AB]` is a character class.
 
-`scripts/decode_bmw_vin.py` reads those rows. For a partial VIN and a model year it returns the model, series text, body, drive, displacement, cylinders, fuel, and plant when a matching pattern exists. It does not reimplement NHTSA's cubic-inch-to-liters formula, so a car whose only displacement pattern is in cubic inches comes back without `displacement_l`. The November 2026 dump often stores BMW engines as displacement and cylinder count. The string `4-Value` is stored because that is the Engine Model value NHTSA recorded for some 1990s cars. It is not a BMW engine code.
+`scripts/decode_bmw_vin.py` reads those rows. For a partial VIN and a model year it returns the model, the positions 4-8 type code, series text, body, drive, displacement, cylinders, fuel, and plant when a matching pattern exists. It then joins `vin/engine_by_model.jsonl`: the BMW engine-family code for that model name and year, from the BimmerWorld 3 Series and 5 Series tables. Several families can match one name. A 2011 328i comes back as both the N52 and the N51, which is what that table lists for the E90-generation 328i. It does not reimplement NHTSA's cubic-inch-to-liters formula, so a car whose only displacement pattern is in cubic inches comes back without `displacement_l`. The November 2026 dump often stores BMW engines as displacement and cylinder count. The string `4-Value` is stored because that is the Engine Model value NHTSA recorded for some 1990s cars. It is not a BMW engine code.
 
 WMIs kept, after `DecodeWMI` named the make BMW, are `WBA`, `WBS`, `4US`, `5UM`, `WBY`, `WAP`, `3MW`, `3MF`, `WBX`, `5UX`, `5YM`, and `WB5`. Mini (`WMW`, `WMZ`) and the Toyota-badged `WZ1` row are not used as 3/5 Series patterns. Motorcycle WMIs `WB1`, `WB3`, and `WB4` are not either.
 
@@ -123,6 +125,8 @@ python3 scripts/build_configuration.py --cache /tmp/vrkb-fetch --out vin
 
 # Lamp headings. Needs pdftotext. PDFs are cached under /tmp and are not committed.
 python3 scripts/extract_warning_lamps.py --out vision/warning_lamp_icons.jsonl
+python3 scripts/add_manual_lamps.py --out vision/warning_lamp_icons.jsonl
+python3 scripts/build_engine_map.py --out vin/engine_by_model.jsonl
 
 python3 -m unittest vin/tests/test_decode_bmw_vin.py
 python3 scripts/decode_bmw_vin.py WBA8B3G5********* --year 2016
