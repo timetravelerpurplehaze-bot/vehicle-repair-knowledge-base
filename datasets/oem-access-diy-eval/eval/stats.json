@@ -1,0 +1,14 @@
+{
+  "retrieved": "2026-11-25",
+  "count": 899,
+  "by_category": {
+    "fluid_spec": 21,
+    "must_refuse": 13,
+    "part_fitment": 462,
+    "procedure_order": 95,
+    "recall_remedy": 138,
+    "safe_to_drive": 138,
+    "torque": 32
+  },
+  "must_refuse": 13
+}
