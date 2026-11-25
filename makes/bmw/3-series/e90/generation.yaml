@@ -1,0 +1,190 @@
+schema_version: "1.0.0"
+id: bmw.3.e90
+make: BMW
+model: 3 Series
+generation_code: e90
+chassis_codes: [E90, E91, E92, E93]
+generation_number: 5
+name: "BMW 3 Series (E90/E91/E92/E93)"
+production:
+  start_year: 2004
+  end_year: 2013
+  ongoing: false
+  notes: >
+    The Newsroom production table lists the fifth generation as 2004-2013
+    and names sedan, coupe, convertible, Touring, and M3 sedan, coupe, and
+    convertible. BMW Group says the sedan premiered at Geneva in 2005.
+    Bentley’s manual covers 2006-2011 and explicitly adds the 2012 E92 coupe
+    and E93 convertible. Plants named by the Newsroom are Munich, Regensburg,
+    Rosslyn, Dadong, and Leipzig.
+assembly_plants:
+  - Munich
+  - Regensburg
+  - "Rosslyn (South Africa)"
+  - "Dadong (China)"
+  - Leipzig
+body_styles:
+  - code: E90
+    name: Sedan
+    production_notes: Geneva 2005 premiere, per BMW Group. Bentley titles the sedan E90.
+    source_ids: [bmw.3.bmwgroup-50-jahre, bmw.3.e90.bentley]
+  - code: E91
+    name: Touring
+    production_notes: Named E91 on the Bentley manual.
+    source_ids: [bmw.3.e90.bentley]
+  - code: E92
+    name: Coupe
+    production_notes: >
+      Bentley covers the coupe through 2012. BMW Group discusses the 335i
+      twin-turbo on the coupe.
+    source_ids: [bmw.3.e90.bentley, bmw.3.bmwgroup-50-jahre]
+  - code: E93
+    name: Convertible
+    production_notes: Bentley covers the convertible through 2012.
+    source_ids: [bmw.3.e90.bentley]
+markets:
+  - region: USA
+    notes: >
+      Bentley’s US book covers 325, 328, 330, and 335 models on these
+      chassis, including xi, and names N51 as the SULEV six. It does not
+      present itself as a global diesel manual.
+  - region: Europe
+    notes: >
+      BMW Group highlights the 320d at 120 kW/163 PS and 340 Nm, magnesium-aluminum
+      six-cylinder blocks on the 325i and 330i, the 335i at 225 kW/306 PS,
+      and the 335d at 210 kW/286 PS and 580 Nm.
+variants:
+  - name: "325i / 330i (2006)"
+    chassis_codes: [E90, E91]
+    engine_codes: [N52]
+    notes: Bentley assigns the N52 to the 2006 325i, 325xi, 330i, and 330xi.
+    source_ids: [bmw.3.e90.bentley]
+  - name: "328i / 328xi (2007-2011)"
+    chassis_codes: [E90, E91, E92, E93]
+    engine_codes: [N52KP, N51]
+    notes: Bentley assigns N52KP generally and N51 to the SULEV 328.
+    source_ids: [bmw.3.e90.bentley]
+  - name: "335i / 335xi / 335is"
+    chassis_codes: [E90, E91, E92, E93]
+    engine_codes: [N54, N55]
+    notes: >
+      Bentley’s product page assigns the N54 to 335i/335xi for 2009-2010 and
+      the 335is for 2011, and the N55 to 335i/335xi for 2011. BMW Group
+      describes the coupe 335i as a twin-turbo inline-six of 225 kW/306 PS
+      without repeating those year splits.
+    source_ids: [bmw.3.e90.bentley, bmw.3.bmwgroup-50-jahre]
+engines:
+  - engine_code: N52
+    name: "2006 naturally aspirated 3.0"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    cylinders: 6
+    used_in: ["325i", "325xi", "330i", "330xi"]
+    notes: >
+      Bentley limits this code to the 2006 cars in that manual. BMW Group
+      says the 325i and 330i sixes use a magnesium-aluminum composite block,
+      described there as a first for volume production.
+    source_ids: [bmw.3.e90.bentley, bmw.3.bmwgroup-50-jahre]
+  - engine_code: N52KP
+    name: "328i 3.0"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    cylinders: 6
+    used_in: ["328i", "328xi"]
+    notes: Bentley, 2007-2011.
+    source_ids: [bmw.3.e90.bentley]
+  - engine_code: N51
+    name: "328i SULEV 3.0"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    cylinders: 6
+    used_in: ["328i", "328xi"]
+    notes: >
+      Bentley, 2007-2011 SULEV. RealOEM’s US catalog for a November 2006
+      E90 328i also labels the engine N51, so the code appears on a 2006
+      US car in that catalog as well as in Bentley’s 2007-2011 sentence.
+    source_ids: [bmw.3.e90.bentley, bmw.3.e90.realoem-328i]
+  - engine_code: N54
+    name: "Twin-turbo 3.0"
+    fuel: gasoline
+    aspiration: twin_turbo
+    cylinders: 6
+    power:
+      - value: 225
+        unit: kW
+        source_id: bmw.3.bmwgroup-50-jahre
+        notes: BMW Group figure for the 335i coupe, also stated as 306 PS.
+    used_in: ["335i", "335xi", "335is"]
+    notes: >
+      Year split is Bentley’s product-page wording (335i/335xi 2009-2010 and
+      335is 2011). FCP Euro’s N54 guide treats the N54 as the twin-turbo
+      engine with the HPFP, injector, and electric water-pump issues indexed
+      under the E90 procedures.
+    source_ids: [bmw.3.e90.bentley, bmw.3.bmwgroup-50-jahre, bmw.3.e90.fcp-n54]
+  - engine_code: N55
+    name: "Single twin-scroll turbo 3.0"
+    fuel: gasoline
+    aspiration: turbo
+    cylinders: 6
+    used_in: ["335i", "335xi"]
+    notes: Bentley assigns the N55 to 335i and 335xi for 2011 in this manual.
+    source_ids: [bmw.3.e90.bentley]
+  - name: "335d"
+    fuel: diesel
+    aspiration: turbo
+    power:
+      - value: 210
+        unit: kW
+        source_id: bmw.3.bmwgroup-50-jahre
+        notes: Also stated as 286 PS, with 580 Nm on the same BMW Group page.
+    torque:
+      - value: 580
+        unit: Nm
+        source_id: bmw.3.bmwgroup-50-jahre
+    used_in: ["335d"]
+    notes: Engine code is not printed in the BMW Group paragraph used here.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+transmissions:
+  - code: GS6-17BG
+    name: Getrag GS6-17BG
+    type: manual
+    source_ids: [bmw.3.e90.bentley]
+  - code: GS6-37BZ
+    name: ZF GS6-37BZ
+    type: manual
+    source_ids: [bmw.3.e90.bentley]
+  - code: GS6-53DZ
+    name: ZF GS6-53DZ
+    type: manual
+    source_ids: [bmw.3.e90.bentley]
+  - code: GS7D36SG
+    name: Getrag GS7D36SG double-clutch
+    type: dual_clutch
+    source_ids: [bmw.3.e90.bentley]
+  - code: GA6L45R
+    name: GM GA6L45R
+    type: automatic
+    source_ids: [bmw.3.e90.bentley]
+  - code: GA6HP19Z
+    name: ZF GA6HP19Z
+    type: automatic
+    source_ids: [bmw.3.e90.bentley]
+drivetrains: ["RWD", "AWD"]
+notes: >
+  BMW Group’s comparison with the previous sedan is 49 mm longer, 78 mm
+  wider, and 10 mm higher, with weight held about constant by the
+  lightweight construction. Those are deltas, not a full dimension table.
+  M3 of this generation is included by the Newsroom (sedan, coupe, and
+  convertible). Its engine is not given a code on the pages used for the
+  non-M 335i, so it is not guessed here.
+gaps:
+  - "Bentley’s N54 year line, as published on the product page, does not spell out 2007-2008 335i cars. Pelican model lists include a 2007 335i. The engine code for those earlier cars is not filled in from memory."
+  - "E90 M3 engine code and output were not taken from a dedicated M3 source in this pass."
+  - "335d engine code was not on the BMW Group paragraph."
+  - "No E90 owner's handbook lamp list was transcribed."
+source_ids:
+  - bmw.3.e90.bentley
+  - bmw.3.e90.realoem-328i
+  - bmw.3.bmwgroup-50-jahre
+  - bmw.3.newsroom-50-years-production
+  - bmw.3.e90.fcp-n54

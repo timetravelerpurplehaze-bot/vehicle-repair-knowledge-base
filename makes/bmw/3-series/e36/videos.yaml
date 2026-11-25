@@ -1,0 +1,196 @@
+schema_version: 1.0.0
+make: BMW
+model: 3 Series
+scope: e36
+notes: Titles and channels were confirmed with YouTube oEmbed on 2026-11-25. Duration is omitted because
+  oEmbed does not return it. Shorts and untitled clips were left out.
+videos:
+- id: bmw.3.e36.video-obsessed-cooling
+  title: How to Overhaul E36 M3 Cooling System - Radiator, Water Pump, Hoses, SPAL Fan
+  url: https://www.youtube.com/watch?v=VW_uEfgvNaY
+  channel: Obsessed Garage
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - cooling
+  - water-pump
+  summary: 'Cooling-system overhaul on an E36 M3: radiator, water pump, hoses, and an electric fan.'
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E36
+- id: bmw.3.e36.video-quinn-cooling
+  title: E36 Cooling System Rebuild DIY
+  url: https://www.youtube.com/watch?v=rqXEqcUB64M
+  channel: Quinn Clark
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - cooling
+  summary: Cooling-system rebuild on an E36.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E36
+- id: bmw.3.e36.video-quinn-bleed
+  title: E36 Cooling System Bleed DIY
+  url: https://www.youtube.com/watch?v=RIEJeKt5to0
+  channel: Quinn Clark
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - cooling
+  summary: How to bleed the E36 cooling system after it has been opened.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E36
+- id: bmw.3.e36.video-bc-cooling
+  title: 'Reviving My BMW E36: Full Cooling System Overhaul (It Needed This…)'
+  url: https://www.youtube.com/watch?v=Ul9tVVJPV_Q
+  channel: BC Automotive
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - cooling
+  summary: Full cooling-system overhaul on an E36.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E36
+- id: bmw.3.e36.video-reddy-coolant
+  title: BMW E36 Coolant System replacement.
+  url: https://www.youtube.com/watch?v=ADfHw62ddWo
+  channel: Reddy Reg
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - cooling
+  summary: Coolant-system replacement on an E36.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E36
+- id: bmw.3.e36.video-shop-cooling
+  title: Bulletproofing the E36 Cooling System | Part 1
+  url: https://www.youtube.com/watch?v=3xQTizl8TN4
+  channel: Shop Don’t Stop
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - cooling
+  summary: First part of an E36 cooling-system rebuild.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E36
+- id: bmw.3.e36.video-valve-cover
+  title: How to replace the Valve Cover Gasket on BMW E36 by Howstuffinmycarworks
+  url: https://www.youtube.com/watch?v=WZm0oMH-1zY
+  channel: HOWSTUFFINMYCARWORKS
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - valve-cover
+  summary: Valve-cover gasket on an E36.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E36
+- id: bmw.3.e36.video-325is-cover
+  title: 1994 BMW 325is Valve Cover Gasket Replacement DIY
+  url: https://www.youtube.com/watch?v=qxklsW11IuM
+  channel: N54andMore
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - valve-cover
+  summary: Valve-cover gasket on a 1994 E36 325is.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E36
+    engines:
+    - M50
+    notes: 1994 325is.
+- id: bmw.3.e36.video-head-gasket
+  title: BMW E36 HEAD GASKET REPLACEMENT DIY - BUDGET REPAIR, 2X TOOLS NEEDED TO REPAIR BLOWN HEAD ON
+    A M50
+  url: https://www.youtube.com/watch?v=hVR7vnq-b6c
+  channel: Classix Fanatics
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - head-gasket
+  summary: Head-gasket replacement on an E36 M50.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E36
+    engines:
+    - M50
+- id: bmw.3.e36.video-m3-cover
+  title: 'BMW E36 M3 Valve Cover Gasket Replacement #e36 #bmwe36 #s52'
+  url: https://www.youtube.com/watch?v=sjW1Pp8BX5M
+  channel: Michael Bevels
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - valve-cover
+  summary: Valve-cover gasket on an E36 M3. The title tags the S52.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E36
+    engines:
+    - S52

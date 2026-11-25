@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vehicle-repair-knowledge-base.local/schema/video.schema.json",
+  "title": "Video collection",
+  "description": "Repair videos. Record the watch URL and metadata only. Do not download media.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "make", "scope", "videos"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "make": { "type": "string", "minLength": 1 },
+    "model": { "type": "string" },
+    "scope": { "type": "string", "minLength": 1 },
+    "inherits": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "notes": { "type": "string" },
+    "gaps": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "videos": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/video" }
+    }
+  },
+  "$defs": {
+    "video": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "url",
+        "channel",
+        "tier",
+        "tier_rationale",
+        "procedure_tags",
+        "summary",
+        "license"
+      ],
+      "properties": {
+        "id": { "$ref": "common.defs.json#/$defs/id" },
+        "title": { "type": "string", "minLength": 3 },
+        "url": { "$ref": "common.defs.json#/$defs/httpUrl" },
+        "channel": { "type": "string", "minLength": 1 },
+        "duration_seconds": { "type": "integer", "minimum": 1 },
+        "published": { "type": "string" },
+        "accessed": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "tier": { "$ref": "common.defs.json#/$defs/tier" },
+        "tier_rationale": { "type": "string", "minLength": 20 },
+        "applies_to": { "$ref": "common.defs.json#/$defs/appliesTo" },
+        "procedure_tags": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "summary": { "type": "string", "minLength": 20 },
+        "license": { "$ref": "common.defs.json#/$defs/license" }
+      }
+    }
+  }
+}

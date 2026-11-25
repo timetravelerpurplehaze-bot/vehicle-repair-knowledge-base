@@ -1,0 +1,388 @@
+schema_version: "1.0.0"
+make: BMW
+scope: common
+notes: >
+  BMW-wide portals and references. Generation folders cite these ids
+  instead of repeating them. Workshop systems (ISTA, AIR, TIS) are
+  subscription products; this file stores the public entry URL only.
+sources:
+  - id: bmw.common.drivers-guide
+    title: "BMW Driver's Guide"
+    url: https://baonline.bmw.com/
+    source_type: owners_manual
+    tier: official_oem
+    publisher: BMW
+    accessed: "2026-11-25"
+    language: en
+    topics: [owners-manual, warning-lights, operation]
+    summary: >
+      Official BMW Driver's Guide site. Model-specific owner's handbook
+      content is loaded for a vehicle rather than published as one
+      static file for every 3 Series.
+    license:
+      status: official_public
+      note: >
+        BMW Group site. Catalog stores the entry URL only. Handbook
+        text and illustrations stay on BMW's site.
+
+  - id: bmw.common.bmwusa-manuals
+    title: "BMW USA digital owner's manuals"
+    url: https://www.bmwusa.com/owners-manuals.html
+    source_type: owners_manual
+    tier: official_oem
+    publisher: BMW of North America
+    accessed: "2026-11-25"
+    language: en
+    topics: [owners-manual]
+    applies_to:
+      markets: [USA]
+      notes: VIN lookup. Digital manuals are offered for selected model years.
+    summary: >
+      BMW USA VIN lookup for the digital owner's manual. The page states
+      that manuals are available for select model years only.
+    license:
+      status: official_public
+      note: Official BMW USA page. Do not scrape or republish handbook PDFs.
+
+  - id: bmw.common.drivers-guide-app
+    title: "BMW Driver's Guide (Google Play)"
+    url: https://play.google.com/store/apps/details?hl=en&id=com.bmwgroup.driversguide.usa
+    source_type: owners_manual
+    tier: official_oem
+    publisher: BMW
+    accessed: "2026-11-25"
+    language: en
+    topics: [owners-manual, warning-lights]
+    summary: >
+      Official Driver's Guide app. The store listing says it includes the
+      model-specific owner's handbook and explanations of indicator and
+      warning lights, with fuller coverage from the 2012 model year and
+      partial coverage of older models.
+    license:
+      status: official_public
+      note: App listing only. In-app handbook content is copyrighted BMW material.
+
+  - id: bmw.common.mybmw-manual-faq
+    title: "Where the owner's manual sits in the My BMW app"
+    url: https://faq.bmwusa.com/s/article/My-BMW-App-Vehicle-Owners-Manual-MHjBW?language=en_US
+    source_type: owners_manual
+    tier: official_oem
+    publisher: BMW of North America
+    accessed: "2026-11-25"
+    language: en
+    topics: [owners-manual, idrive]
+    summary: >
+      BMW USA FAQ describing the path to the Driver's Guide from the
+      My BMW app profile, including the PDF owner's manual choice.
+    license:
+      status: official_public
+      note: Official FAQ text is short and stays on BMW's site. This record paraphrases the path only.
+
+  - id: bmw.common.check-control-faq
+    title: "Why a Check Control message appears"
+    url: https://faq.bmwusa.com/s/article/Driver-assistance-systems-Intelligent-driving-Check-Control-message-Display-bi0As?language=en_US
+    source_type: owners_manual
+    tier: official_oem
+    publisher: BMW of North America
+    accessed: "2026-11-25"
+    language: en
+    topics: [check-control, warning-lights]
+    summary: >
+      BMW USA FAQ for Check Control. Messages combine indicator or warning
+      lights with text in the instrument cluster and, when equipped, the
+      Head-up Display. Some messages stay up until the fault is gone and
+      can be recalled later.
+    license:
+      status: official_public
+      note: Official FAQ. The catalog paraphrases the behavior and does not reproduce the page.
+
+  - id: bmw.common.maintenance-faq
+    title: "Where recommended maintenance information lives"
+    url: https://faq.bmwusa.com/s/article/FAQ-Maintenance-Booklet-BMW-USA-OVdVg?language=en_US
+    source_type: maintenance_booklet
+    tier: official_oem
+    publisher: BMW of North America
+    accessed: "2026-11-25"
+    language: en
+    topics: [cbs, maintenance]
+    summary: >
+      BMW USA FAQ pointing owners to the maintenance booklet and the
+      in-car Maintenance Service Display for recommended inspections.
+    license:
+      status: official_public
+      note: Official FAQ. Link and short paraphrase only.
+
+  - id: bmw.common.maintenance-my2026
+    title: "BMW MY2026 maintenance booklet (all models, including BEVs)"
+    url: https://www.bmwusa.com/content/dam/bmw/marketUS/common/warranty-books/2026/BMW_MY26_All_Models_Maintenance_with_BEVs_2025-09-25_ADA.pdf
+    source_type: maintenance_booklet
+    tier: official_oem
+    publisher: BMW of North America
+    published: "2025-09-25"
+    accessed: "2026-11-25"
+    language: en
+    topics: [cbs, maintenance, engine-oil, brakes]
+    summary: >
+      Official US maintenance booklet. CBS status shown for engine oil,
+      vehicle check, front and rear brake pads, brake fluid, and, on M
+      cars, the running-in service. The symbol key distinguishes no
+      service due, deadline approaching, and deadline passed. Engine oil
+      is specified to be changed with the engine at operating temperature.
+    license:
+      status: copyrighted_metadata_only
+      note: >
+        Copyrighted BMW NA booklet. Catalog stores the URL and a short
+        paraphrase of which CBS items and symbol states the booklet names.
+
+  - id: bmw.common.maintenance-2015
+    title: "2015 BMW 3, 5, and 7 Series service and warranty booklet"
+    url: https://www.bmwusa.com/content/dam/bmw/marketUS/common/warranty-books/2015/2015-BMW-3Series-5Series-7Series-Service-Warranty-Information.pdf
+    source_type: maintenance_booklet
+    tier: official_oem
+    publisher: BMW of North America
+    published: "2015"
+    accessed: "2026-11-25"
+    language: en
+    topics: [cbs, engine-oil, brakes, maintenance]
+    applies_to:
+      markets: [USA]
+      year_from: 2015
+      year_to: 2015
+      notes: Covers 2015 3 Series, 5 Series, and 7 Series in this booklet.
+    summary: >
+      Official booklet defining CBS as the successor to the Service
+      Interval Indicator. Individually displayed tasks are engine oil,
+      front and rear brakes, brake fluid, vehicle check, and required
+      state inspections. For 2015 gasoline 3 Series models other than
+      the 328d it recommends BMW High Performance 5W-30 synthetic oil,
+      part number 07 51 0 017 866. The 328d recommendation in the same
+      booklet is BMW High Performance 5W-30 diesel synthetic oil,
+      part number 07 51 0 037 195.
+    license:
+      status: copyrighted_metadata_only
+      note: >
+        Copyrighted BMW NA booklet. Only the CBS task list and the printed
+        oil recommendations are indexed here.
+
+  - id: bmw.common.tis
+    title: "BMW Group TIS (United States and Canada)"
+    url: https://bmwtechinfo.bmwgroup.com/tisUI/?linemake=BMW
+    source_type: service_portal
+    tier: official_oem
+    publisher: BMW Group
+    accessed: "2026-11-25"
+    language: en
+    topics: [tis, ista, repair-instructions, wiring, obd]
+    applies_to:
+      markets: [USA, Canada]
+    summary: >
+      Official technical information subscription site for BMW passenger
+      cars in the US and Canada. Public landing page points subscribers
+      at service bulletins, legacy pre-2000 repair information, special
+      tools, and AOS applications including ISTA and AIR.
+    license:
+      status: subscription
+      note: >
+        Paid BMW Group portal. Repair instructions and wiring diagrams
+        are not copied into this catalog.
+
+  - id: bmw.common.tis-guide
+    title: "BMW Group TIS website user guide"
+    url: https://bmwtechinfo.bmwgroup.com/tisUI/assets/site_information.pdf
+    source_type: service_portal
+    tier: official_oem
+    publisher: BMW Group
+    accessed: "2026-11-25"
+    language: en
+    topics: [tis, ista, air, wiring, obd]
+    summary: >
+      BMW's own guide to the US/Canada TIS sites. It states that ISTA
+      provides fault-code diagnosis, test plans, repair instructions from
+      the E30 upward, technical data, wiring diagrams, and P-code lookup,
+      and that AIR provides labor times and parts information. Readers
+      outside the US and Canada are directed to aos.bmwgroup.com.
+    license:
+      status: official_public
+      note: >
+        Official PDF describing what the subscription contains. The catalog
+        does not republish the guide.
+
+  - id: bmw.common.aos
+    title: "BMW Group Aftersales Online System"
+    url: https://aos.bmwgroup.com
+    source_type: service_portal
+    tier: official_oem
+    publisher: BMW Group
+    accessed: "2026-11-25"
+    language: en
+    topics: [ista, aos, repair-instructions]
+    summary: >
+      Official Aftersales Online System entry point. The US/Canada TIS
+      guide tells workshops outside those countries to use this site for
+      ISTA diagnosis, programming, and repair information.
+    license:
+      status: subscription
+      note: Subscription BMW aftersales system. Index the entry URL only.
+
+  - id: bmw.common.newtis
+    title: "newTIS closure notice"
+    url: https://www.newtis.info/tisv2/a/en/
+    source_type: wiring_diagram
+    tier: community
+    publisher: newTIS
+    accessed: "2026-11-25"
+    language: en
+    topics: [wiring, tis]
+    summary: >
+      The former public TIS mirror now shows a closure page stating the
+      site is closed per demands of BMW AG and naming www.bmwtis.com as
+      BMW's recommended official system. Kept so the catalog records that
+      this mirror is not a usable wiring source.
+    license:
+      status: public_webpage
+      note: >
+        Closure notice only. Do not use archived copies of TIS wiring or
+        repair instructions as catalog content.
+
+  - id: bmw.common.ista-training
+    title: "ISTA technical training overview (ST050)"
+    url: https://ia800902.us.archive.org/26/items/BMWTechnicalTrainingDocuments/ST050%20Technical%20Systems/05a_ISTA.pdf
+    source_type: technical_training
+    tier: official_oem
+    publisher: BMW Group
+    published: "2010-04"
+    accessed: "2026-11-25"
+    language: en
+    topics: [ista, wiring, diagnostics]
+    summary: >
+      BMW technical-training module introducing ISTA, the workshop
+      diagnostic client. It describes document types including SSP wiring
+      diagrams and how a text search finds wiring, pinout, and installation
+      documents. The PDF is a third-party archive of BMW training material.
+    license:
+      status: third_party_host
+      note: >
+        Training document originated at BMW. Archive.org is not BMW's
+        distribution channel. Catalog stores the link and a one-line
+        description, not the module text.
+
+  - id: bmw.common.realoem
+    title: RealOEM BMW parts catalog
+    url: https://www.realoem.com/bmw/enUS/select
+    source_type: parts_catalog
+    tier: specialist
+    publisher: RealOEM
+    accessed: "2026-11-25"
+    language: en
+    topics: [parts, etk]
+    summary: >
+      Public BMW parts catalog used to look up exploded diagrams and part
+      numbers by chassis, engine, production date, and market. It is an
+      independent front end over BMW ETK-style data, not the dealer AIR
+      system. Generation folders link specific vehicle catalogs.
+    license:
+      status: public_webpage
+      note: >
+        Parts diagrams and numbers are BMW data presented by RealOEM.
+        Cite a diagram; do not bulk-copy the catalog.
+
+  - id: bmw.common.pressclub
+    title: BMW Group PressClub
+    url: https://www.press.bmwgroup.com/global
+    source_type: press_kit
+    tier: official_oem
+    publisher: BMW Group
+    accessed: "2026-11-25"
+    language: en
+    topics: [press, specifications]
+    summary: >
+      Official BMW Group press site. Model press kits and specification
+      sheets are published here and on the BMW Group Newsroom. Individual
+      3 Series kits are linked from the generation folders.
+    license:
+      status: official_public
+      note: Press material is copyright BMW Group. Link the kit; do not republish the PDF.
+
+  - id: bmw.common.cca
+    title: BMW Car Club of America
+    url: https://www.bmwcca.org/
+    source_type: organization
+    tier: community
+    publisher: BMW CCA
+    accessed: "2026-11-25"
+    language: en
+    topics: [club, maintenance]
+    summary: >
+      Home of the BMW Car Club of America. Technical discussion and the
+      Roundel magazine's Tech Talk column are member resources rather than
+      open repair procedures.
+    license:
+      status: public_webpage
+      note: Club site. Member magazine content is not republished here.
+
+  - id: bmw.common.roundel
+    title: "Roundel digital edition announcement"
+    url: https://bimmerlife.com/2024/05/02/first-digital-only-issue-of-bmw-car-club-magazine-roundel-now-online/
+    source_type: organization
+    tier: community
+    publisher: BMW CCA / BimmerLife
+    published: "2024-05-02"
+    accessed: "2026-11-25"
+    language: en
+    topics: [club, tech-talk]
+    summary: >
+      BimmerLife note that Roundel, including its Tech Talk section, is
+      available to BMW CCA members at bmwcca.org/roundel-online, with a
+      multi-year archive. Useful as a pointer, not as extracted procedures.
+    license:
+      status: member_content
+      note: Article is public. The magazine archive itself requires a BMW CCA login.
+
+  - id: bmw.common.bimmerforums
+    title: Bimmerforums
+    url: https://www.bimmerforums.com/
+    source_type: forum_thread
+    tier: community
+    publisher: Bimmerforums
+    accessed: "2026-11-25"
+    language: en
+    topics: [diy, forum]
+    summary: >
+      Long-running BMW enthusiast forum covering multiple chassis. Use a
+      specific DIY thread when one is cited; the home page is only the
+      community entry point.
+    license:
+      status: public_webpage
+      note: Forum posts are the authors' content. Link threads; do not copy write-ups wholesale.
+
+  - id: bmw.common.color-legend-e60
+    title: "2004 BMW 545i owner's manual indicator color legend"
+    url: https://www.carmanualsonline.info/bmw-545i-sedan-2004-e60-owner-s-manual/?srch=check+engine
+    source_type: owners_manual
+    tier: official_oem
+    publisher: BMW
+    published: "2004"
+    accessed: "2026-11-25"
+    language: en
+    topics: [warning-lights, check-control]
+    applies_to:
+      model: 5 Series
+      chassis_codes: [E60]
+      year_from: 2004
+      year_to: 2004
+      notes: >
+        This handbook is a 5 Series. It is cited only for the color legend
+        printed in that era of BMW owner's manuals, not as a 3 Series manual.
+    summary: >
+      Third-party viewer of the 2004 545i owner's handbook. That handbook's
+      indicator section states the color legend used in that edition. Red
+      means stop immediately or an important reminder. Red with yellow means
+      continue driving moderately. Yellow means have the car checked soon or
+      is informational. Green or blue is informational. Later 3 Series
+      handbooks group lamps by color; confirm the exact legend in the book
+      for the car being worked on.
+    license:
+      status: third_party_host
+      note: >
+        The handbook is copyright BMW. carmanualsonline.info is not BMW.
+        Catalog records the legend in paraphrase and the URL, not the manual.

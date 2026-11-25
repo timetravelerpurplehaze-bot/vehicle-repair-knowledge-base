@@ -1,0 +1,222 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: g20
+notes: >
+  G20 repair steps live in ISTA. These records point at the public sources
+  that were actually checked. There is no Bentley G20 manual on the
+  publisher index used here.
+gaps:
+  - "No verified public torque table for G20 brakes, plugs, or the oil drain plug."
+  - "No G20-specific water-pump or thermostat walkthrough was cataloged."
+procedures:
+  - id: bmw.3.g20.oil-change
+    name: Engine oil and filter service
+    summary: >
+      CBS schedules the oil change. The 2019 US press table lists 5.5 quarts
+      for the 330i B46. BimmerWorld’s B58 kit page says capacity on the turbo
+      six is close to 6.9 quarts. Those are two different engines. Do not
+      pour the B58 quantity into a 330i. The MY2026 maintenance booklet still
+      says to change oil with the engine at operating temperature and to
+      follow the in-car display. The grade printed for a 2015 car is not
+      assumed to be the grade for a 2019 or 2024 G20. Use the driver’s guide
+      for the VIN.
+    difficulty: easy
+    applies_to:
+      chassis_codes: [G20, G21]
+      engines: [B46, B48, B58]
+    tools:
+      - Drain pan
+      - 17 mm socket for the drain plug
+      - 36 mm filter-cap socket on the B48 guide, or the cap tool the engine actually uses
+      - Torque wrench
+    video_ids: [bmw.3.g20.video-fcp-oil, bmw.3.g20.video-kiefer-oil]
+    torque_specs:
+      - fastener: Oil drain plug
+        value: 25
+        unit: Nm
+        notes: >
+          Bimmerfix states 25 Nm for the G20 B48 sump plug and says not to
+          exceed it. This is that guide, not a TIS printout.
+        source_id: bmw.3.g20.bimmerfix-oil
+      - fastener: Oil filter housing cap
+        value: 25
+        unit: Nm
+        notes: >
+          Bimmerfix states 25 Nm for the B48 plastic filter-housing cap.
+          BMBolts also lists the G20 oil-filter cap at 25 Nm. This is the
+          cap, not the housing-to-block bolts.
+        source_id: bmw.3.g20.bimmerfix-oil
+      - fastener: Wheel lug bolts
+        value: 140
+        unit: Nm
+        notes: >
+          The 2022 3 Series owner's manual states 101 lb-ft / 140 Nm for the
+          lug bolts after a wheel change, tightened crosswise. The same
+          sentence appears for the locking lug bolt.
+        source_id: bmw.3.g20.owners-manual
+    fluids:
+      - item: Engine oil capacity, 2019 US 330i
+        spec: 5.5 quarts, as printed on the US press specification table
+        source_id: bmw.3.g20.us-press
+      - item: Engine oil capacity, B58 kit guidance
+        spec: "Close to 6.9 quarts, per BimmerWorld’s B58 oil-kit page"
+        source_id: bmw.3.g20.bimmerworld-oil
+    safety_notes:
+      - Support the car. The undertray has to come off on these cars.
+      - Check the level in the iDrive oil menu after the engine has run, not only by the jug.
+    source_ids:
+      - bmw.3.g20.us-press
+      - bmw.3.g20.bimmerworld-oil
+      - bmw.common.maintenance-my2026
+      - bmw.3.g20.owners-manual
+    related_procedure_ids: [bmw.common.cbs-read]
+
+  - id: bmw.3.g20.spark-plugs
+    name: B58 spark plugs and coils
+    summary: >
+      Coil-on-plug service on the B58, including the M340i. The indexed
+      video was filmed on a 440i and shows the same layout: four front coils
+      are open, cylinders 5 and 6 are tight against cowl trim and, on some
+      cars, the high-pressure pump. The presenter disconnects the battery
+      first and changes one plug at a time so the readings stay with the
+      cylinder. Plug part number and torque were not printed in a BMW source
+      retrieved for this catalog, so they are left to ISTA for the VIN.
+    difficulty: moderate
+    applies_to:
+      engines: [B58]
+      chassis_codes: [G20, G21, F30, F31]
+    tools:
+      - Spark-plug socket
+      - Torque wrench
+      - Trim tools for the rear coil
+    safety_notes:
+      - Battery disconnected or ignition off before coil connectors are opened.
+      - Do not drop a plug into a tube. The threads in the head are easy to damage.
+    source_ids: [bmw.common.tis, bmw.3.g20.realoem-m340i]
+    video_ids: [bmw.3.g20.video-b58-plugs]
+
+  - id: bmw.3.g20.read-warnings
+    name: Read a Check Control message and the service menu
+    summary: >
+      The 2022 3 Series manual is the map for what a lamp means. Stored
+      messages are under CAR, Vehicle status, Check Control messages.
+      Service items are under CAR, Vehicle status, Required services. A
+      message that includes an Owner’s Manual button on the Control Display
+      opens the integrated handbook at that topic. After a remote software
+      upgrade the in-car handbook can be newer than the 2021 PDF. Red and
+      yellow lamps in the warning-light file are paraphrases of that PDF,
+      not a reason to skip the text on the cluster.
+    difficulty: easy
+    applies_to:
+      chassis_codes: [G20, G21]
+      year_from: 2019
+    tools:
+      - iDrive controller or touchscreen
+    safety_notes:
+      - Pull over before scrolling menus. Do not diagnose a red warning at highway speed.
+    source_ids: [bmw.3.g20.owners-manual, bmw.common.check-control-faq, bmw.common.drivers-guide]
+    related_procedure_ids: [bmw.common.cbs-read]
+
+  - id: bmw.3.g20.cbs-service
+    name: Follow the CBS service display
+    summary: >
+      G20 cars use the same Condition Based Service idea as other current
+      BMWs. The MY2026 US booklet lists engine oil, vehicle check, front and
+      rear brake pads, and brake fluid, and it explains the three symbol
+      states: nothing due, deadline approaching, deadline passed. On cars
+      with the curved display the booklet says the distance to the next
+      service may not appear until about 2,400 miles before it is due, while
+      the Vehicle Status menu can still be opened. Resetting a CBS item
+      without doing the work is not a repair.
+    difficulty: easy
+    applies_to:
+      chassis_codes: [G20, G21, G80]
+    tools:
+      - iDrive Vehicle status menu
+    safety_notes:
+      - An overdue brake-fluid date is a maintenance item. A red brake-system lamp is a different, more urgent message.
+    source_ids: [bmw.common.maintenance-my2026, bmw.3.g20.owners-manual]
+    related_procedure_ids: [bmw.common.cbs-read, bmw.3.g20.read-warnings]
+
+  - id: bmw.3.g20.battery
+    name: 12-volt battery registration
+    summary: >
+      Replacing the 12-volt battery on a G20 still has to be registered so
+      the charging strategy matches a new battery. The official path is ISTA
+      through BMW TIS or AOS, not the E90-era INPA screenshots. The E90Post
+      guide is useful only for the IBS concept. Match amp-hours and AGM
+      versus flooded if the replacement is not identical, and code that
+      change. The M3 and the plug-in hybrid add high-voltage safety rules
+      that this 12-volt note does not cover.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [G20, G21, G80]
+    tools:
+      - ISTA with the battery service function
+      - Memory support if modules must stay powered
+    safety_notes:
+      - Do not work on the high-voltage battery of a 330e or an i3 using a 12-volt procedure.
+      - Trunk and under-floor battery locations differ by body. Confirm the location in the driver’s guide.
+    source_ids: [bmw.common.tis, bmw.common.tis-guide, bmw.3.g20.owners-manual]
+    related_procedure_ids: [bmw.common.register-battery]
+
+  - id: bmw.3.g20.brakes-inspect
+    name: Brake inspection when CBS calls for pads
+    summary: >
+      Front and rear pad life are separate CBS lines. The MY2026 booklet
+      notes that on some cars the pad status only appears in the display
+      inside about the last 2,000 miles. A G20 pad-replacement article with
+      verified torque was not found, so this record stops at inspection and
+      points at ISTA for the repair. The F30 FCP Euro brake article is a
+      related generation and is not cited as the G20 procedure. Replace the
+      wear sensor with the pads when the repair is done, and replace fluid
+      on its own CBS date.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [G20, G21, G80]
+    tools:
+      - Wheel removal tools
+      - Inspection mirror or pad gauge
+      - Torque wrench
+    video_ids: [bmw.3.g20.video-fcp-front-brakes, bmw.3.g20.video-fcp-rear-brakes]
+    torque_specs:
+      - fastener: Wheel lug bolts
+        value: 140
+        unit: Nm
+        notes: Owner's manual figure, 101 lb-ft, tightened crosswise after the wheel is fitted.
+        source_id: bmw.3.g20.owners-manual
+      - fastener: Brake caliper carrier
+        value: 130
+        unit: Nm
+        notes: >
+          BMBolts' G20 page lists the brake caliper carrier at 130 Nm with
+          an 18 mm hex. Guide-pin torque is not on that page, so it is not
+          recorded. Confirm the carrier bolt in ISTA for the caliper fitted
+          to the car.
+        source_id: bmw.3.g20.bmbolts
+    safety_notes:
+      - A CBS forecast does not measure every pad. Look at both sides of the axle.
+      - Support the caliper during a replacement. Do not hang it on the hose.
+    source_ids: [bmw.common.maintenance-my2026, bmw.common.tis, bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.fault-codes
+    name: Read drivetrain faults on a G20
+    summary: >
+      A steady or flashing emissions lamp, a drivetrain power reduction, or
+      a steering warning needs BMW fault codes, not just a generic P-code.
+      ISTA is the workshop tool the TIS guide describes, with test plans and
+      wiring for F and G series cars. Programming for G Series cars is also
+      ISTA, not the older ISTA/P path the same guide limits to E Series.
+      The OBD socket location is in the owner’s manual section cited from
+      the emissions lamp.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [G20, G21, G80, G28]
+    tools:
+      - ISTA
+      - The vehicle’s OBD connector
+    safety_notes:
+      - Do not flash or encode a control unit from a forum cheat sheet as a substitute for a fault.
+    source_ids: [bmw.common.tis-guide, bmw.3.g20.owners-manual, bmw.common.ista-training]
+    related_procedure_ids: [bmw.common.read-fault-codes, bmw.3.g20.read-warnings]

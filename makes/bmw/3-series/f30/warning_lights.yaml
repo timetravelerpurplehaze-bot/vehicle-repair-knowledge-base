@@ -1,0 +1,305 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: f30
+inherits:
+  - makes/bmw/common/warning_lights.yaml
+  - makes/bmw/3-series/warning_lights.yaml
+notes: >
+  Paraphrased from the 2015 3 Series sedan owner's manual, which groups
+  the lamps as red, orange, yellow, green, and blue. The manual says
+  several lamps light briefly when the engine starts as a bulb check.
+warning_lights:
+  - id: bmw.3.f30.wl.seatbelt
+    name: Safety belt reminder
+    symbol_description: Seat-belt symbol in the red group, flashing or steady.
+    colors: [red]
+    category: warning
+    meaning: >
+      The 2015 manual says the lamp flashes or stays on when the driver or
+      front passenger belt is not buckled. An object on the passenger seat
+      can also trigger it.
+    severity: informational
+    can_drive: true
+    recommended_action: Buckle the belt and keep cargo off the passenger cushion.
+    applies_to:
+      chassis_codes: [F30]
+      year_from: 2015
+      year_to: 2015
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.airbag
+    name: Airbag system
+    symbol_description: Airbag symbol in the red group.
+    colors: [red]
+    category: warning
+    meaning: >
+      The manual says the airbag system and belt tensioner are defective
+      and the vehicle should be checked by the service center immediately.
+    severity: service_immediately
+    can_drive: true
+    can_drive_notes: The car can be moved. Do not postpone the restraint-system check.
+    recommended_action: Have the airbags and belt tensioners checked immediately.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.brake
+    name: Parking brake and brake system
+    symbol_description: Brake symbol in the red group. The manual points this lamp at the parking-brake release procedure.
+    colors: [red]
+    category: warning
+    meaning: >
+      The 2015 manual lists one red brake lamp for the parking brake and
+      the brake system, and sends the reader to the parking-brake release
+      section. Treat a lamp that stays on after the brake is released as
+      a brake-system fault rather than a switch that was left on.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: Release the parking brake first. If the lamp remains, braking may be impaired.
+    recommended_action: Release the parking brake. If the lamp stays on, have the brake system checked before a long drive.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.collision
+    name: Front-end collision warning
+    symbol_description: Forward-collision symbol in the red group.
+    colors: [red]
+    category: driver_assistance
+    meaning: >
+      The manual says a steady lamp is an advance warning to increase
+      distance. A flashing lamp is an acute warning of a collision, and
+      the driver should brake or steer.
+    severity: informational
+    can_drive: true
+    can_drive_notes: This is a driving warning, not a stored fault, unless it stays on with no traffic ahead.
+    recommended_action: Increase the gap, or brake and evade if the lamp is flashing.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.pedestrian
+    name: Pedestrian warning
+    symbol_description: Person symbol in the instrument cluster, with a chime.
+    colors: [red]
+    category: driver_assistance
+    meaning: >
+      The manual says the symbol lights and a signal sounds if a collision
+      with a detected person is imminent.
+    severity: informational
+    can_drive: true
+    recommended_action: Brake or steer. Do not wait for the system to finish the stop.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.abs
+    name: Antilock braking system
+    symbol_description: ABS symbol in the yellow group.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      The manual says to avoid abrupt braking if possible, that brake-force
+      boost may be defective, to stop carefully, and to allow for longer
+      brake travel. Have it checked immediately.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: Ordinary brakes may still work. Stopping distance can be longer.
+    recommended_action: Drive gently to a service center the same day.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.dsc
+    name: Dynamic Stability Control
+    symbol_description: DSC symbol, flashing or steady, in the yellow group.
+    colors: [yellow]
+    category: indicator
+    meaning: >
+      The manual says a flashing lamp means DSC is stabilizing the car and
+      speed should be reduced. A steady lamp means DSC has failed and should
+      be checked.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: Flashing is the system working. Steady after the event is a fault.
+    recommended_action: Slow down. Have a steady DSC lamp checked.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.dsc-off
+    name: DSC off or DTC on
+    symbol_description: DSC-off symbol in the yellow group.
+    colors: [yellow]
+    category: indicator
+    meaning: >
+      The manual says this lamp means DSC is switched off or DTC is switched
+      on.
+    severity: status
+    can_drive: true
+    recommended_action: Turn DSC back on when the reduced-traction mode is no longer needed. If you did not select it, have the system checked.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.ftm
+    name: Flat Tire Monitor
+    symbol_description: Tire symbol for the flat-tire monitor in the yellow group.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      The manual says FTM signals a loss of inflation pressure. Reduce speed
+      and stop cautiously, without sudden braking or steering.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: Drive only far enough to stop safely and inspect the tires.
+    recommended_action: Stop and check all four tires.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.tpm
+    name: Tire Pressure Monitor
+    symbol_description: Tire-pressure symbol in the yellow group.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      Steady: the monitor signals a loss of pressure. Reduce speed and stop
+      cautiously. Flashing, then steady: a loss cannot be detected, from
+      radio interference, a failed reset, a wheel without electronics, or
+      a malfunction.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: A reported loss is a stop-and-check. A monitoring fault means a later puncture may not be announced.
+    recommended_action: Correct the pressures and reset the monitor, or have a wheel without a sensor checked.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.steering
+    name: Steering system
+    symbol_description: Steering warning in the yellow group.
+    colors: [yellow]
+    category: warning
+    meaning: The manual says the steering system is in some cases defective and should be checked by the service center.
+    severity: service_immediately
+    can_drive: true
+    can_drive_notes: Steering effort can change. Do not plan a long trip on this lamp.
+    recommended_action: Have the steering system checked.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.engine
+    name: Engine functions
+    symbol_description: Engine warning in the yellow group. The manual points it at the onboard diagnostics socket.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      The manual says to have the vehicle checked by the service center and
+      refers the reader to the onboard diagnostics socket.
+    severity: service_soon
+    can_drive: true
+    recommended_action: Read the fault codes. Do not clear the lamp without a repair.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.emissions
+    name: Emissions warning
+    symbol_description: Emissions lamp described in the mobility chapter, steady or flashing.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      The manual says a steady emissions lamp means emissions are
+      deteriorating and the car should be checked as soon as possible. A
+      lamp that flashes under some conditions means excessive misfiring.
+      Reduce speed and have it checked immediately, or the catalytic
+      converter can be damaged.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: A steady lamp can be driven to a shop. A flashing lamp means reduce speed now.
+    recommended_action: Read the codes. Do not hold highway speed with a flashing misfire lamp.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.coolant
+    name: Coolant temperature
+    symbol_description: Check Control message when the coolant and the engine are too hot. The manual does not name a separate icon color in that paragraph.
+    colors: [unspecified]
+    category: warning
+    meaning: >
+      The manual says if the coolant and the engine become too hot, a Check
+      Control message is displayed, and the coolant level should be checked.
+      It also warns not to open the cooling system while the engine is hot.
+    severity: stop_safely
+    can_drive: false
+    can_drive_notes: Stop and let the engine cool before opening the reservoir.
+    recommended_action: Pull over, cool the engine, check the level, and repair the leak or the pump before a hot restart.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.oil-temp
+    name: High engine oil temperature
+    symbol_description: Oil-temperature gauge at the high end, with a Check Control message.
+    colors: [unspecified]
+    category: warning
+    meaning: >
+      The manual says a hot engine puts the pointer at the high end of the
+      oil-temperature display and a Check Control message is displayed.
+      A cold engine is the low end and is not this warning.
+    severity: drive_with_caution
+    can_drive: true
+    recommended_action: Reduce load until the gauge returns to the middle. Have it checked if the message returns.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.turn-signal
+    name: Turn signal
+    symbol_description: Green turn-signal arrow.
+    colors: [green]
+    category: indicator
+    meaning: >
+      The manual says the lamp shows the turn signal is on, and unusually
+      rapid flashing means a turn-signal bulb has failed.
+    severity: status
+    can_drive: true
+    recommended_action: Replace the failed bulb on the side that flashes quickly.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.high-beam
+    name: High beams
+    symbol_description: Blue high-beam symbol.
+    colors: [blue]
+    category: indicator
+    meaning: The manual says this blue lamp means the high beams are activated.
+    severity: status
+    can_drive: true
+    recommended_action: Switch to low beams for oncoming traffic.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]
+
+  - id: bmw.3.f30.wl.check-control
+    name: Check Control message waiting
+    symbol_description: Symbol shown in the instrument display when at least one Check Control message is displayed or stored.
+    colors: [unspecified]
+    category: check_control
+    meaning: >
+      The manual says a Check Control message is lamps plus text in the
+      cluster and, if fitted, the Head-up Display. Stored messages are
+      opened from Vehicle info, Vehicle status, Check Control. Some stay
+      until the fault is gone and can be hidden for about 8 seconds. Others
+      hide after about 20 seconds and remain stored.
+    severity: informational
+    can_drive: true
+    recommended_action: Read the stored text. Urgent messages can also offer the owner's manual, a service request, or roadside assistance.
+    applies_to:
+      chassis_codes: [F30]
+    source_ids: [bmw.3.f30.owners-manual-2015]

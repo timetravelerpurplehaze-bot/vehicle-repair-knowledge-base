@@ -1,0 +1,336 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e90
+sources:
+  - id: bmw.3.e90.owners-manual-2009
+    title: "2009 BMW 3 Series owner's manual"
+    url: https://www.carmanualdb.com/files/BMW%203%20Series%202009%20%28E90%29%20Owners%20Manual.pdf
+    source_type: owners_manual
+    tier: official_oem
+    publisher: BMW AG
+    published: "2009"
+    accessed: "2026-11-25"
+    language: en
+    topics: [warning-lights, check-control, owners-manual]
+    applies_to:
+      chassis_codes: [E90]
+      year_from: 2009
+      year_to: 2009
+    summary: >
+      US English 3 Series owner's manual used for the E90 warning-lamp
+      records. It describes Check Control, the parking-brake lamp, DSC and
+      DTC lamps, the flat-tire monitor, the coolant-temperature warning,
+      oil-level messages, and the airbag warning lamp. The PDF is hosted
+      by a third party.
+    license:
+      status: third_party_host
+      note: >
+        Copyright BMW AG. carmanualdb.com is not BMW. Lamp meanings are
+        paraphrased. The manual is not copied into the catalog.
+
+  - id: bmw.3.e90.bentley
+    title: "BMW 3 Series (E90, E91, E92, E93) Service Manual 2006-2011"
+    url: https://bentleypubs.com/product/b311/
+    source_type: repair_manual
+    tier: professional_publisher
+    publisher: Bentley Publishers
+    accessed: "2026-11-25"
+    language: en
+    topics: [repair-manual, vanos, cooling, obd, ignition]
+    identifiers:
+      isbn13: "978-0-8376-1723-7"
+      sku: B311
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+      engines: [N51, N52, N52KP, N54, N55]
+      year_from: 2006
+      year_to: 2012
+    summary: >
+      Bentley service manual, 1,424 pages. Chassis coverage is E90, E91,
+      E92, and E93, with the note that E92 and E93 extend through 2012.
+      Engines named are N52, N52KP, N51, N54, and N55. Gearboxes named are
+      GS6-17BG, GS6-37BZ, GS6-53DZ, GS7D36SG, GA6L45R, and GA6HP19Z. The
+      page says the book contains VANOS service, cooling and radiator
+      service, factory torques, and BMW plus SAE OBD codes.
+    license:
+      status: copyrighted_metadata_only
+      note: Publisher page only. The manual’s procedures and torque tables are not copied.
+
+  - id: bmw.3.e90.realoem-328i
+    title: "RealOEM E90 328i, US, 11/2006"
+    url: https://www.realoem.com/bmw/enUS/partgrp?id=VC53-USA-11-2006-E90-BMW-328i
+    source_type: parts_catalog
+    tier: specialist
+    publisher: RealOEM
+    accessed: "2026-11-25"
+    language: en
+    topics: [parts]
+    applies_to:
+      chassis_codes: [E90]
+      engines: [N51]
+      markets: [USA]
+      year_from: 2006
+      year_to: 2006
+    summary: >
+      RealOEM vehicle catalog for a US-market November 2006 E90 328i sedan.
+      The page labels the engine N51, left-hand drive, USA. Use the same
+      selector with the car’s production date before ordering parts. Other
+      E90 engines need their own catalog selection.
+    license:
+      status: public_webpage
+      note: Parts catalog. Do not bulk-download diagrams.
+
+  - id: bmw.3.e90.pelican-oil
+    title: "E90 oil change"
+    url: https://www.pelicanparts.com/BMW/techarticles/BMW-3-Series-E90/BASICS-Changing_Engine_Oil/BASICS-Changing_Engine_Oil.htm
+    source_type: web_article
+    tier: specialist
+    publisher: Pelican Parts
+    accessed: "2026-11-25"
+    language: en
+    topics: [oil-change]
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+    summary: >
+      Pelican oil-service article covering the E90 family models listed on
+      the page, from the 2006 325/330 through the 328 and 335. It states
+      drain-plug torque and oil-filter-cover torque of 25 Nm, and an engine
+      oil capacity of 6.5 liters (7 US quarts) for the cars it marks as all.
+      Oil specification is deferred to the owner’s manual.
+    license:
+      status: public_webpage
+      note: Pelican article. The 25 Nm and 6.5 liter figures are cited to this page.
+
+  - id: bmw.3.e90.pelican-vanos
+    title: "E90 VANOS solenoid replacement"
+    url: https://www.pelicanparts.com/BMW/techarticles/BMW-3-Series-E90/FUEL-VANOS_Solenoid_Replacing/FUEL-VANOS_Solenoid_Replacing.htm
+    source_type: web_article
+    tier: specialist
+    publisher: Pelican Parts
+    accessed: "2026-11-25"
+    language: en
+    topics: [vanos]
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+    summary: >
+      Pelican article on the two camshaft VANOS solenoids. It describes a
+      front-of-head oil leak from the solenoid O-ring and lists BMW fault
+      codes the author associates with a solenoid, including 2A82, 2A87,
+      2A98, 2A99, 2A9A, and 2A9B. The suggestion in the article is to replace
+      solenoids in pairs once one is confirmed.
+    license:
+      status: public_webpage
+      note: Pelican article. Fault codes are cited as the article lists them, not as an official code table.
+
+  - id: bmw.3.e90.pelican-water-pump
+    title: "E90 electric coolant pump replacement"
+    url: https://www.pelicanparts.com/BMW/techarticles/BMW-3-Series-E90/WATER-Coolant_Pump_Replacement/WATER-Coolant_Pump_Replacement.htm
+    source_type: web_article
+    tier: specialist
+    publisher: Pelican Parts
+    accessed: "2026-11-25"
+    language: en
+    topics: [cooling, water-pump]
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+    summary: >
+      Pelican article for the electric water pump used on the E90. It
+      describes overheating at low engine speed, a stored fault for coolant
+      pump volume, and the need to replace aluminum fasteners rather than
+      reuse them. All-wheel-drive and active-steering cars are called out
+      as requiring radiator removal for access.
+    license:
+      status: public_webpage
+      note: Pelican article. Procedure photos are not copied.
+
+  - id: bmw.3.e90.fcp-n54
+    title: "The definitive guide to the BMW N54"
+    url: https://www.fcpeuro.com/blog/the-definitive-guide-to-the-bmw-n54-engine
+    source_type: web_article
+    tier: specialist
+    publisher: FCP Euro
+    accessed: "2026-11-25"
+    language: en
+    topics: [n54, hpfp, cooling, ofhg]
+    applies_to:
+      engines: [N54]
+    summary: >
+      FCP Euro’s failure guide for the N54. It describes the electric water
+      pump as a roughly 60,000 to 80,000 mile item, the high-pressure fuel
+      pump and its extended warranty history, and the oil-filter-housing
+      gasket leak that can put oil on the belt. Use it as a map of what
+      fails, then follow a procedure page for the repair.
+    license:
+      status: public_webpage
+      note: FCP Euro article. Mileage guidance is theirs, not a BMW service limit.
+
+  - id: bmw.3.e90.fcp-hpfp
+    title: "N54/N55 high-pressure fuel pump kit"
+    url: https://www.fcpeuro.com/blog/bmw-n54/n55-high-pressure-fuel-pump-kit-failure-symptoms-replacement-and-product-review
+    source_type: web_article
+    tier: specialist
+    publisher: FCP Euro
+    accessed: "2026-11-25"
+    language: en
+    topics: [hpfp, n54, n55]
+    applies_to:
+      engines: [N54, N55]
+    summary: >
+      FCP Euro describes N54 HPFP failure as limp mode or a no-start, notes
+      BMW recalls and later pump revisions, and says early N55 pumps can
+      share the problem. The intake manifold comes off for the job, which is
+      why their kit includes manifold and throttle gaskets.
+    license:
+      status: public_webpage
+      note: Specialist product article. Not an official recall document.
+
+  - id: bmw.3.e90.fcp-injectors
+    title: "N54 index 12 injector replacement"
+    url: https://www.fcpeuro.com/blog/how-to-replace-the-index-12-bmw-fuel-injectors-on-a-bmw-n54
+    source_type: web_article
+    tier: specialist
+    publisher: FCP Euro
+    published: "2021-12-21"
+    accessed: "2026-11-25"
+    language: en
+    topics: [injectors, n54]
+    applies_to:
+      chassis_codes: [E90, E92]
+      engines: [N54]
+    summary: >
+      FCP Euro guide to N54 piezo injectors, including the rule that updated
+      injectors are not mixed with older index numbers on the same bank.
+      Calibration numbers on each injector have to be written into the DME
+      with ISTA, INPA, or another tool that can do the calibration. The
+      article says the engine can be driven to a shop for that step but will
+      not run at its best until it is done.
+    license:
+      status: public_webpage
+      note: FCP Euro article. Index numbers and the calibration requirement are cited to this page.
+
+  - id: bmw.3.e90.fcp-injector-code
+    title: "Coding N54 injectors with an Autel MX808"
+    url: https://www.fcpeuro.com/blog/calibrating-bmw-n54-injectors-autel-mx808
+    source_type: web_article
+    tier: specialist
+    publisher: FCP Euro
+    accessed: "2026-11-25"
+    language: en
+    topics: [injectors, coding]
+    applies_to:
+      engines: [N54]
+    summary: >
+      Companion to the injector article. FCP Euro shows entering N54 injector
+      calibration with an Autel MX808 instead of ISTA. The underlying need is
+      the same DME calibration.
+    license:
+      status: public_webpage
+      note: Tool-specific article. ISTA remains the official path.
+
+  - id: bmw.3.e90.fcp-ofhg
+    title: "Oil filter housing leak on N51, N52, N54, and N55"
+    url: https://www.fcpeuro.com/blog/how-to-fix-a-leaky-oil-filter-housing-on-an-n51-n52-n54-or-n55-engine
+    source_type: web_article
+    tier: specialist
+    publisher: FCP Euro
+    accessed: "2026-11-25"
+    language: en
+    topics: [ofhg, oil-leak]
+    applies_to:
+      engines: [N51, N52, N54, N55]
+    summary: >
+      FCP Euro explains why an oil-filter-housing leak on these engines is
+      urgent. Oil reaches the belt, the belt can walk off the crank pulley
+      toward the block, and pieces can be pulled through the front seal.
+      N54 and N55 require intake-manifold removal to reach the rear housing
+      bolt. N51 and N52 can reach that bolt with a universal socket.
+    license:
+      status: public_webpage
+      note: FCP Euro article. The failure description is paraphrased, not quoted at length.
+
+  - id: bmw.3.e90.fcp-n52-valve-cover
+    title: "N52 valve cover gasket kit notes"
+    url: https://www.fcpeuro.com/products/bmw-valve-cover-gasket-kit-11127582245kt1
+    source_type: web_article
+    tier: specialist
+    publisher: FCP Euro
+    accessed: "2026-11-25"
+    language: en
+    topics: [valve-cover, n52]
+    applies_to:
+      engines: [N52, N51, N52KP]
+    summary: >
+      FCP Euro product page for valve-cover kit 11127582245KT1. It states
+      that N51 and N52N plastic covers do not use chemical sealant, that
+      Valvetronic actuator screws are torqued to 10 Nm, and that perimeter
+      cover screws are torqued to 9 Nm. It also says this kit is not the
+      N51-specific kit. Early magnesium N52 covers use different fasteners.
+    license:
+      status: public_webpage
+      note: Retail product page. The 10 Nm and 9 Nm figures are cited to FCP Euro, not to a Bentley table.
+
+  - id: bmw.3.e90.e90post-ofhg
+    title: "E90Post N52 oil filter housing gasket DIY"
+    url: https://www.e90post.com/forums/showthread.php?t=632565
+    source_type: forum_thread
+    tier: community
+    publisher: E90Post
+    published: "2012-01-07"
+    accessed: "2026-11-25"
+    language: en
+    topics: [ofhg, n52]
+    applies_to:
+      chassis_codes: [E90]
+      engines: [N52]
+    summary: >
+      Community DIY for the N52 housing gasket. The original post cites
+      RealOEM part 11427537293. A later reply cites the later BMW number
+      11428637821 as the revision they installed. Confirm either number in
+      RealOEM for the VIN before buying. The thread also points at a
+      separate coolant-vent write-up.
+    license:
+      status: public_webpage
+      note: Forum thread. Part numbers are repeated only as the thread states them.
+
+  - id: bmw.3.e90.e90post-battery
+    title: "E90Post battery registration and coding guide"
+    url: https://www.e90post.com/forums/showthread.php?t=1338302
+    source_type: forum_thread
+    tier: community
+    publisher: E90Post
+    accessed: "2026-11-25"
+    language: en
+    topics: [battery, ibs, coding]
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+    summary: >
+      Community guide to registering and, when the type or capacity changes,
+      coding a new battery on E90-family cars that have an intelligent
+      battery sensor. The thread says the procedure does not apply to older
+      cars without an IBS, and it explains why the charging target rises as
+      a battery ages. Tools discussed include Carly and ISTA/Rheingold. ISTA
+      from BMW TIS is the official tool.
+    license:
+      status: public_webpage
+      note: Forum guide. It is background for the IBS behavior, not a copy of BMW registration screens.
+
+  - id: bmw.3.e90.ia-euro-ofhg
+    title: "IA Euro N52 oil filter housing gasket"
+    url: https://ia-euro.com/pages/bmw-n52-oil-filter-housing-gasket
+    source_type: web_article
+    tier: specialist
+    publisher: IA Euro
+    accessed: "2026-11-25"
+    language: en
+    topics: [ofhg, cooling]
+    applies_to:
+      engines: [N52, N51]
+    summary: >
+      Parts-specialist outline of the N52 housing-gasket job, including the
+      warning to keep oil off the belt and the electric-pump bleed after
+      refilling coolant. Useful as a second specialist description next to
+      the FCP Euro article.
+    license:
+      status: public_webpage
+      note: Retailer guide. Not an official bleed procedure.

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vehicle-repair-knowledge-base.local/schema/source.schema.json",
+  "title": "Source collection",
+  "description": "Documents, manuals, specifications, parts catalogs, and web pages. Store the link and a short original summary. Do not paste copyrighted manual text.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "make", "scope", "sources"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "make": { "type": "string", "minLength": 1 },
+    "model": { "type": "string" },
+    "scope": { "type": "string", "minLength": 1 },
+    "inherits": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "notes": { "type": "string" },
+    "gaps": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "sources": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/source" }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "url",
+        "source_type",
+        "tier",
+        "publisher",
+        "summary",
+        "license"
+      ],
+      "properties": {
+        "id": { "$ref": "common.defs.json#/$defs/id" },
+        "title": { "type": "string", "minLength": 3 },
+        "url": { "$ref": "common.defs.json#/$defs/httpUrl" },
+        "source_type": {
+          "type": "string",
+          "enum": [
+            "owners_manual",
+            "repair_manual",
+            "technical_training",
+            "press_kit",
+            "specification",
+            "parts_catalog",
+            "wiring_diagram",
+            "service_portal",
+            "tool_software",
+            "maintenance_booklet",
+            "web_article",
+            "forum_thread",
+            "obd_reference",
+            "rescue_information",
+            "organization"
+          ]
+        },
+        "tier": { "$ref": "common.defs.json#/$defs/tier" },
+        "publisher": { "type": "string", "minLength": 1 },
+        "published": { "type": "string" },
+        "accessed": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "language": { "type": "string" },
+        "applies_to": { "$ref": "common.defs.json#/$defs/appliesTo" },
+        "topics": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "identifiers": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "isbn13": { "type": "string" },
+            "sku": { "type": "string" },
+            "part_number": { "type": "string" }
+          }
+        },
+        "summary": { "type": "string", "minLength": 20 },
+        "license": { "$ref": "common.defs.json#/$defs/license" }
+      }
+    }
+  }
+}

@@ -1,0 +1,206 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: f30
+procedures:
+  - id: bmw.3.f30.oil-change
+    name: Engine oil and filter service
+    summary: >
+      CBS calls for the oil change. Bentley’s F30 manual describes the oil
+      service in its maintenance chapter, including what to do and when.
+      For the 2015 US gasoline 3 Series other than the 328d, BMW’s booklet
+      recommends BMW High Performance 5W-30 synthetic oil, part
+      07 51 0 017 866, changed with the engine at operating temperature.
+      The 2015 328d recommendation in that booklet is the diesel 5W-30,
+      part 07 51 0 037 195. A single sump capacity for every F30 engine was
+      not verified, so none is recorded. B58 340i cars are outside the
+      Bentley years.
+    difficulty: easy
+    applies_to:
+      chassis_codes: [F30, F31, F34]
+      year_from: 2012
+      year_to: 2015
+      notes: Oil part numbers are the 2015 US booklet. Earlier years in the Bentley book may differ.
+    tools:
+      - Drain pan
+      - Filter wrench
+      - Torque wrench
+    fluids:
+      - item: Engine oil, 2015 US gasoline 3 Series except 328d
+        spec: "BMW High Performance 5W-30 synthetic, part 07 51 0 017 866"
+        source_id: bmw.common.maintenance-2015
+      - item: Engine oil, 2015 US 328d
+        spec: "BMW High Performance 5W-30 diesel synthetic, part 07 51 0 037 195"
+        source_id: bmw.common.maintenance-2015
+    safety_notes:
+      - Change the oil with the engine warm, not scalding, and the car supported.
+    source_ids: [bmw.3.f30.bentley, bmw.common.maintenance-2015]
+    video_ids: [bmw.3.f30.video-fcp-oil]
+    related_procedure_ids: [bmw.common.cbs-read]
+
+  - id: bmw.3.f30.brakes
+    name: Front brake pads and rotors
+    summary: >
+      FCP Euro’s F30 front-brake article covers pad and rotor replacement
+      and a pad wear sensor on the inner pad of one side. Wheel bolts are
+      17 mm, the rotor set screw is a 6 mm hex, and the guide pins are an
+      8 mm hex, as named in that article. Torque values are left to the
+      article and the Bentley manual because a figure was not captured into
+      this catalog. Replace pads as an axle set and service the fluid when
+      CBS or the manual says it is due.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [F30, F31, F34]
+      notes: FCP Euro also points the same article at related 2 Series and 4 Series brakes.
+    tools:
+      - Jack stands
+      - 17 mm socket
+      - 6 mm and 8 mm hex bits
+      - Caliper piston tool
+      - Torque wrench
+    safety_notes:
+      - Hang the caliper from the strut, not from the hose.
+      - A new wear sensor is cheaper than a warning that will not reset.
+    source_ids: [bmw.3.f30.fcp-brakes, bmw.3.f30.bentley, bmw.common.maintenance-2015]
+    video_ids: [bmw.3.f30.video-fcp-front-brakes, bmw.3.f30.video-fcp-rear-brakes]
+
+  - id: bmw.3.f30.ofhg
+    name: Oil filter housing gasket on the N55
+    summary: >
+      The N55 housing gasket is the same failure family as the E90 N54 and
+      N52. Oil on the belt can be pulled into the crank seal. FCP Euro’s
+      written guide says the intake manifold comes off on the N55 to reach
+      the rear bolt. The EatSleepDrive video shows the job on an F30 335i.
+      Do the coolant drain and bleed in the same visit.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [F30, F31, F34]
+      engines: [N55]
+    tools:
+      - E-Torx set
+      - Intake manifold gaskets
+      - Coolant and oil top-up
+    safety_notes:
+      - Cover the belt and the alternator before the housing is loosened.
+    source_ids: [bmw.3.e90.fcp-ofhg, bmw.3.f30.bentley]
+    video_ids: [bmw.3.f30.video-ofhg]
+    related_procedure_ids: [bmw.3.e90.ofhg]
+
+  - id: bmw.3.f30.valve-cover
+    name: N55 valve cover and PCV
+    summary: >
+      The N55 cover carries the crankcase vent. FCP Euro says the usual
+      failures are a leak, a burning-oil smell, or a cracked plastic cover,
+      and that the separator is not serviced on its own. Their guide and
+      the matching FCP Euro video are the public walkthrough. The genuine
+      cover they list is 11127570292, which should be confirmed in RealOEM.
+      Plan on coil and injector-harness removal. Disconnect the battery
+      before unplugging engine-bay power leads.
+    difficulty: difficult
+    applies_to:
+      engines: [N55]
+      chassis_codes: [F30, F31, E90, E92]
+      notes: FCP Euro presents the job as common to N55 engines, including the 335i.
+    tools:
+      - Torque wrench
+      - Trim and hose-clamp tools
+    parts:
+      - name: N55 valve cover with gasket and separator
+        part_number: "11127570292"
+        notes: FCP Euro’s listed genuine number. Confirm against the VIN.
+        source_id: bmw.3.f30.fcp-n55-cover-part
+    safety_notes:
+      - The fuel rail is nearby. Do not open high-pressure fuel lines for a cover job.
+    source_ids:
+      - bmw.3.f30.fcp-n55-valve-cover
+      - bmw.3.f30.fcp-n55-cover-part
+      - bmw.3.f30.bentley
+    video_ids: [bmw.3.f30.video-n55-valve-cover, bmw.3.f30.video-fcp-valve-cover]
+
+  - id: bmw.3.f30.cooling
+    name: Cooling system, thermostat, and water pump
+    summary: >
+      N20 and N55 cars in this generation use an electric water pump.
+      Bentley’s F30 manual includes cooling, thermostat, and radiator
+      service. The E90 Pelican pump article and the N54/N55 failure notes
+      from FCP Euro describe the same style of pump and the bleed that
+      follows a refill. Aluminum fasteners are single-use on the earlier
+      N5x pumps. No F30-specific pump torque was captured from a public page.
+    difficulty: difficult
+    applies_to:
+      chassis_codes: [F30, F31, F34]
+      engines: [N20, N26, N55]
+    tools:
+      - Coolant drain pan
+      - New pump bolts
+    safety_notes:
+      - Open the system cold.
+      - An electric pump can run during the vent procedure with the engine off.
+    source_ids: [bmw.3.f30.bentley, bmw.3.e90.pelican-water-pump, bmw.3.e90.fcp-n54]
+    video_ids: [bmw.3.e90.video-n55-water-pump, bmw.3.f30.video-fcp-pump]
+    related_procedure_ids: [bmw.3.e90.cooling-pump]
+
+  - id: bmw.3.f30.battery-cbs
+    name: Battery registration and CBS reset
+    summary: >
+      Bentley’s F30 manual description includes both registering a new
+      battery and resetting CBS from iDrive. Registration belongs in ISTA
+      or a tool that performs BMW’s battery service function. CBS reset is
+      not a substitute for doing the maintenance. The 2015 booklet warns
+      that a long-term battery disconnect stops the clock on time-based
+      services such as brake fluid.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [F30, F31, F34, F80]
+    tools:
+      - ISTA or equivalent
+      - iDrive service menu
+    safety_notes:
+      - Code a different battery chemistry. Do not only register it.
+    source_ids: [bmw.3.f30.bentley, bmw.common.tis, bmw.common.maintenance-2015]
+    related_procedure_ids: [bmw.common.register-battery, bmw.common.cbs-read]
+
+  - id: bmw.3.f30.ignition
+    name: Spark plugs and ignition coils
+    summary: >
+      Pelican’s F30 index lists a spark-plug and coil article for 2012-2016
+      cars, and Bentley covers the ignition diagrams for the N20, N26, and
+      N55. Pull one coil at a time so the connectors stay in order. On a
+      direct-injected engine, a plug tube full of oil means the cover gasket
+      has already failed. Plug torque was not extracted from a public page
+      and is left in the manual.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [F30, F31, F34]
+      engines: [N20, N26, N55]
+      year_from: 2012
+      year_to: 2016
+    tools:
+      - Spark-plug socket
+      - Torque wrench
+      - Dielectric tools for brittle coil connectors
+    safety_notes:
+      - Ignition off before a coil is unplugged.
+    source_ids: [bmw.3.f30.pelican-index, bmw.3.f30.bentley]
+    related_procedure_ids: [bmw.3.f30.valve-cover]
+
+  - id: bmw.3.f30.s55-context
+    name: Identify F80 M3 S55 service limits
+    summary: >
+      The F80 M3 uses the S55, not the N55 from the 335i. The BMW training
+      document cites 2,979 cc, 317 kW, and 550 Nm, and it says to use the
+      current ISTA information for any change to the technical data. Do not
+      reuse 335i torque specs or the N55 valve-cover part number on an S55
+      without a fitment check. This record is an identification guardrail,
+      not an S55 rebuild procedure. A public S55 repair walkthrough was not
+      cataloged.
+    difficulty: expert
+    applies_to:
+      chassis_codes: [F80]
+      engines: [S55]
+    tools:
+      - ISTA with the VIN
+      - RealOEM or AIR for the M3 part numbers
+    safety_notes:
+      - The S55 is a high-output twin-turbo engine. Cooling and oil leaks are not 335i jobs with different fasteners.
+    source_ids: [bmw.3.f30.s55-training, bmw.common.tis, bmw.common.realoem]

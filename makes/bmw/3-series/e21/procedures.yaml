@@ -1,0 +1,45 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e21
+gaps:
+  - "No Bentley E21 manual is listed on the publisher's 3 Series index."
+  - "No public torque or fill quantity was verified, so none is recorded."
+procedures:
+  - id: bmw.3.e21.oil-service
+    name: Engine oil and filter service
+    summary: >
+      Routine oil and filter service on the E21 four-cylinder cars and, from
+      1977, the inline-six. Haynes sells a four-cylinder manual covering the
+      320i of 1975-1983 and a 316/320/320i four-cylinder manual through
+      February 1983. The procedure steps and any torque values live in that
+      manual or the period owner's literature, not in this catalog.
+    difficulty: easy
+    applies_to:
+      chassis_codes: [E21]
+      year_from: 1975
+      year_to: 1983
+    tools:
+      - Drain pan
+      - Filter wrench
+      - Hand tools for the sump plug
+    safety_notes:
+      - Work with the car supported, not on a jack alone.
+      - Used engine oil is a skin irritant. Contain it and dispose of it locally.
+    source_ids: [bmw.3.haynes-collection, bmw.3.bmwgroup-50-jahre]
+
+  - id: bmw.3.e21.identify-and-parts
+    name: Identify the car and look up parts
+    summary: >
+      E21 repair parts are easy to mismatch across the 315 through 323i and
+      the Baur cabriolet. Start from the chassis and the engine actually
+      fitted, using BMW Group Classic for the production window and RealOEM
+      once a specific vehicle is selected. This catalog does not yet point
+      at a pre-selected E21 RealOEM vehicle page.
+    difficulty: easy
+    applies_to:
+      chassis_codes: [E21]
+    tools:
+      - Vehicle identification plate
+      - RealOEM or dealer ETK/AIR
+    source_ids: [bmw.3.e21.classic, bmw.common.realoem, bmw.3.bmwgroup-50-jahre]

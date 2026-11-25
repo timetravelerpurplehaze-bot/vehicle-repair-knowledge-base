@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vehicle-repair-knowledge-base.local/schema/procedure.schema.json",
+  "title": "Repair procedure collection",
+  "description": "Repair tasks linked to sources and videos. Torque and fluid figures are included only when a public source states them. Do not copy manual procedure steps.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "make", "scope", "procedures"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "make": { "type": "string", "minLength": 1 },
+    "model": { "type": "string" },
+    "scope": { "type": "string", "minLength": 1 },
+    "inherits": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "notes": { "type": "string" },
+    "gaps": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "procedures": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/procedure" }
+    }
+  },
+  "$defs": {
+    "procedure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "summary", "difficulty", "tools", "source_ids"],
+      "properties": {
+        "id": { "$ref": "common.defs.json#/$defs/id" },
+        "name": { "type": "string", "minLength": 3 },
+        "summary": { "type": "string", "minLength": 30 },
+        "difficulty": {
+          "type": "string",
+          "enum": ["easy", "moderate", "difficult", "expert"]
+        },
+        "applies_to": { "$ref": "common.defs.json#/$defs/appliesTo" },
+        "tools": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "parts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name"],
+            "properties": {
+              "name": { "type": "string" },
+              "part_number": { "type": "string" },
+              "notes": { "type": "string" },
+              "source_id": { "$ref": "common.defs.json#/$defs/id" }
+            }
+          }
+        },
+        "torque_specs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["fastener", "value", "unit", "source_id"],
+            "properties": {
+              "fastener": { "type": "string" },
+              "value": { "type": ["number", "string"] },
+              "unit": { "type": "string" },
+              "notes": { "type": "string" },
+              "source_id": { "$ref": "common.defs.json#/$defs/id" }
+            }
+          }
+        },
+        "fluids": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["item", "spec", "source_id"],
+            "properties": {
+              "item": { "type": "string" },
+              "spec": { "type": "string" },
+              "source_id": { "$ref": "common.defs.json#/$defs/id" }
+            }
+          }
+        },
+        "safety_notes": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "common.defs.json#/$defs/id" }
+        },
+        "video_ids": {
+          "type": "array",
+          "items": { "$ref": "common.defs.json#/$defs/id" }
+        },
+        "related_procedure_ids": {
+          "type": "array",
+          "items": { "$ref": "common.defs.json#/$defs/id" }
+        }
+      }
+    }
+  }
+}

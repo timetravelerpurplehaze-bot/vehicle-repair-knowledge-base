@@ -1,0 +1,103 @@
+schema_version: "1.0.0"
+id: bmw.3.e21
+make: BMW
+model: 3 Series
+generation_code: e21
+chassis_codes: [E21]
+generation_number: 1
+name: "BMW 3 Series (E21)"
+production:
+  start_year: 1975
+  end_year: 1983
+  ongoing: false
+  notes: >
+    BMW Group Classic gives production as 06/1975-12/1983. The BMW Group
+    Newsroom production table lists 1975-1983 and names the body as a sedan,
+    built in Munich and Dingolfing.
+assembly_plants: ["Munich", "Dingolfing"]
+body_styles:
+  - code: E21
+    name: Two-door sedan
+    production_notes: >
+      The first 3 Series was presented in July 1975 as a two-door. A factory
+      convertible was not part of the range. Baur in Stuttgart built a
+      roll-bar cabriolet that BMW Group says was offered for all engines.
+    source_ids: [bmw.3.e21.classic, bmw.3.bmwgroup-50-jahre]
+markets:
+  - region: Europe
+    notes: >
+      Launch models named by BMW Group are the 316, 318, 320, and 320i.
+      The 315 arrived in 1981 as the new entry model.
+  - region: USA
+    notes: >
+      Haynes lists a four-cylinder 320i manual covering 1975-1983. This
+      catalog does not expand that into a full US equipment list.
+variants:
+  - name: "316"
+    chassis_codes: [E21]
+    notes: Launch model named by BMW Group.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+  - name: "318"
+    chassis_codes: [E21]
+    notes: Launch model named by BMW Group.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+  - name: "320"
+    chassis_codes: [E21]
+    notes: Launch model named by BMW Group.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+  - name: "320i"
+    chassis_codes: [E21]
+    notes: >
+      Launch model. BMW Group says the injected 320i produced 92 kW / 125 PS.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+  - name: "323i"
+    chassis_codes: [E21]
+    notes: >
+      BMW Group dates the inline-six 323i to 1977 and gives 105 kW / 143 PS
+      and 0-100 km/h in 9.0 seconds.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+  - name: "315"
+    chassis_codes: [E21]
+    notes: Entry model added in 1981, per BMW Group.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+engines:
+  - name: "320i injected four-cylinder"
+    fuel: gasoline
+    power:
+      - value: 92
+        unit: kW
+        source_id: bmw.3.bmwgroup-50-jahre
+        notes: Also stated as 125 PS.
+    used_in: ["320i"]
+    notes: Engine family code was not printed on the BMW Group page used here.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+  - name: "323i inline-six"
+    fuel: gasoline
+    cylinders: 6
+    power:
+      - value: 105
+        unit: kW
+        source_id: bmw.3.bmwgroup-50-jahre
+        notes: Also stated as 143 PS. 0-100 km/h in 9.0 seconds on the same page.
+    used_in: ["323i"]
+    notes: >
+      BMW Group Classic separately says two six-cylinder versions appeared
+      at the 1977 Frankfurt show. This catalog only names the 323i because
+      that is the six-cylinder the BMW Group article identifies.
+    source_ids: [bmw.3.bmwgroup-50-jahre, bmw.3.e21.classic]
+drivetrains: ["RWD"]
+notes: >
+  BMW Group says 1,364,039 E21s had been sold by 1983 and calls that the
+  company's most successful series up to that point. The driver-oriented
+  cockpit started with this generation. Bentley does not list an E21
+  service manual on its 3 Series index. Haynes does list a four-cylinder
+  1975-1983 manual.
+gaps:
+  - "Engine family codes (commonly discussed as M10 and M20) are not stated on the BMW Group or Classic pages used here, so they are omitted."
+  - "No public torque table or fluid capacity was verified for the E21."
+  - "No generation-specific owner's manual URL was verified for warning-lamp wording."
+source_ids:
+  - bmw.3.e21.classic
+  - bmw.3.bmwgroup-50-jahre
+  - bmw.3.newsroom-50-years-production
+  - bmw.3.haynes-collection

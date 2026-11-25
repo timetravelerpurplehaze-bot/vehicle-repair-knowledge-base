@@ -1,0 +1,283 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e90
+procedures:
+  - id: bmw.3.e90.oil-change
+    name: Engine oil and filter change
+    summary: >
+      Filter-housing and sump service on the E90 family. Pelican’s article
+      says to loosen the filter cap first so housing oil drains into the
+      sump, then drain the pan, fit a new washer, and torque both the drain
+      plug and the filter cover to 25 Nm. The same page states capacity as
+      6.5 liters for the models it covers. Oil level on these cars is read
+      from the instrument cluster, not a dipstick. The BMW specification
+      itself is in the owner’s manual, which the article points to.
+    difficulty: easy
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+      year_from: 2006
+      year_to: 2013
+    tools:
+      - 17 mm socket
+      - Oil-filter socket
+      - Torque wrench
+      - Drain pan of at least 10 liters
+    torque_specs:
+      - fastener: Oil drain plug
+        value: 25
+        unit: Nm
+        notes: Pelican also prints 18 ft-lb. Use a new sealing washer.
+        source_id: bmw.3.e90.pelican-oil
+      - fastener: Oil filter housing cover
+        value: 25
+        unit: Nm
+        notes: Stated with the new O-rings and filter installed.
+        source_id: bmw.3.e90.pelican-oil
+    fluids:
+      - item: Engine oil capacity
+        spec: "6.5 liters (7 US quarts), stated by Pelican for the E90 models on that article"
+        source_id: bmw.3.e90.pelican-oil
+    safety_notes:
+      - Support the car. The drain stream moves as the level drops.
+      - Confirm the oil meets the spec in the driver’s guide before choosing a brand.
+    source_ids: [bmw.3.e90.pelican-oil, bmw.3.e90.bentley]
+    video_ids: [bmw.3.e90.video-fcp-oil]
+
+  - id: bmw.3.e90.ofhg
+    name: Oil filter housing gasket
+    summary: >
+      The housing gasket on the N51, N52, N54, and N55 leaks externally and
+      can also mix oil and coolant. FCP Euro’s reason to treat it as urgent
+      is the belt, which can be thrown inward off the crank pulley and drawn
+      through the front seal. N54 and N55 need the intake manifold off to
+      reach the rear bolt. Plan a coolant drain and an electric-pump bleed
+      afterward. Part numbers quoted on E90Post (11427537293, and later
+      11428637821) need a RealOEM check against the VIN.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+      engines: [N51, N52, N52KP, N54, N55]
+    tools:
+      - E10 external Torx
+      - Coolant drain pan
+      - New housing gasket and, when fitted, oil-cooler gasket
+    parts:
+      - name: Oil filter housing gasket
+        part_number: "11427537293"
+        notes: Number stated by the 2012 E90Post DIY as taken from RealOEM. Confirm for the VIN.
+        source_id: bmw.3.e90.e90post-ofhg
+      - name: Later oil filter housing gasket
+        part_number: "11428637821"
+        notes: Number a later reply says they installed as the updated part. Confirm for the VIN.
+        source_id: bmw.3.e90.e90post-ofhg
+    safety_notes:
+      - Keep oil off the belt and pulleys. Cover the alternator before the housing comes off.
+      - Do not open a hot cooling system.
+    source_ids:
+      - bmw.3.e90.fcp-ofhg
+      - bmw.3.e90.e90post-ofhg
+      - bmw.3.e90.ia-euro-ofhg
+      - bmw.3.e90.fcp-n54
+    video_ids: [bmw.3.e90.video-ofhg-de, bmw.3.f30.video-ofhg]
+
+  - id: bmw.3.e90.cooling-pump
+    name: Electric water pump and thermostat
+    summary: >
+      The E90 uses an electric pump rather than the belt-driven E46 pump.
+      Pelican associates failure with overheating in traffic, a coolant-pump
+      volume fault, and corroded pumps that were stored dry. Aluminum bolts
+      are replaced, not reused. FCP Euro’s N54 guide treats the pump as a
+      wear item around 60,000 to 80,000 miles and the thermostat as something
+      to do at least every other pump. Bleed with the electric pump’s vent
+      routine after filling. All-wheel-drive cars need more disassembly.
+    difficulty: difficult
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+      engines: [N51, N52, N52KP, N54, N55]
+    tools:
+      - Drain pan
+      - Torx and socket set
+      - New aluminum pump bolts
+      - Coolant that meets the BMW spec for the car
+    safety_notes:
+      - The pump can run with the engine off during a bleed. Keep hands and clothing clear.
+      - A pump that quit can overheat the engine within a short drive. Do not nurse it home if the temperature is already high.
+    source_ids:
+      - bmw.3.e90.pelican-water-pump
+      - bmw.3.e90.fcp-n54
+      - bmw.3.e90.bentley
+    video_ids:
+      - bmw.3.e90.video-n52-water-pump
+      - bmw.3.e90.video-n55-water-pump
+
+  - id: bmw.3.e90.vanos-solenoids
+    name: VANOS solenoid replacement
+    summary: >
+      Intake and exhaust VANOS solenoids sit at the front of the cylinder
+      head and meter oil to the cam actuators. Pelican treats a front-of-head
+      oil leak as a failed solenoid O-ring and recommends replacing both
+      solenoids once testing shows one is at fault. Fault codes they list
+      include cam-correlation and “VANOS jammed” codes. This is a different
+      job from the E46 actuator overhaul. Bentley's manual is the source for
+      the factory VANOS procedure and torques.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+      engines: [N51, N52, N52KP, N54, N55]
+    tools:
+      - Scan tool
+      - New solenoid O-rings and bolts
+    safety_notes:
+      - A rough idle has several causes. Read the codes before buying solenoids.
+    source_ids: [bmw.3.e90.pelican-vanos, bmw.3.e90.bentley]
+    related_procedure_ids: [bmw.3.e46.vanos, bmw.common.read-fault-codes]
+
+  - id: bmw.3.e90.valve-cover
+    name: N52 and N51 valve cover gasket
+    summary: >
+      Oil smell and leaks at the spark-plug tubes on the later plastic N52N
+      and N51 covers are a gasket and seal job. FCP Euro’s kit page for
+      11127582245KT1 says not to use chemical sealant on those plastic covers,
+      torques the Valvetronic actuator screws to 10 Nm, and torques the
+      perimeter screws to 9 Nm. The same page says that kit is not the N51
+      kit and that early magnesium covers use different torque-to-yield
+      fasteners. Match the cover before using those numbers.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+      engines: [N51, N52, N52KP]
+    tools:
+      - Torque wrench in the 9 to 10 Nm range
+      - Socket set
+    torque_specs:
+      - fastener: Valvetronic actuator Torx screws
+        value: 10
+        unit: Nm
+        notes: FCP Euro figure for the plastic N52N/N51 style cover. Also printed as 88 in-lb.
+        source_id: bmw.3.e90.fcp-n52-valve-cover
+      - fastener: Valve cover perimeter screws
+        value: 9
+        unit: Nm
+        notes: FCP Euro figure for the same plastic covers. Also printed as 80 in-lb.
+        source_id: bmw.3.e90.fcp-n52-valve-cover
+    safety_notes:
+      - Do not transfer the magnesium-cover bolt spec onto a plastic cover, or the reverse.
+    source_ids: [bmw.3.e90.fcp-n52-valve-cover, bmw.3.e90.bentley]
+
+  - id: bmw.3.e90.hpfp
+    name: N54 high-pressure fuel pump
+    summary: >
+      The N54 HPFP is a known failure. FCP Euro describes limp mode, long
+      crank, and stalling, and notes BMW’s extended coverage on the pump.
+      The intake manifold and throttle body come off, so the manifold and
+      throttle gaskets are replaced with the pump. Early N55 pumps are
+      mentioned in the same article. Depressurize the fuel system and keep
+      fuel off hot parts. This is not a job to finish with a fuel leak.
+    difficulty: difficult
+    applies_to:
+      chassis_codes: [E90, E92, E93]
+      engines: [N54, N55]
+    tools:
+      - Fuel-line tools
+      - Intake-manifold gaskets
+      - Fire extinguisher rated for fuel
+    safety_notes:
+      - Relieve fuel pressure and avoid sparks. Direct-injection pressure is high even after the engine stops.
+      - A car that stalls in traffic should be towed, not restarted repeatedly.
+    source_ids: [bmw.3.e90.fcp-hpfp, bmw.3.e90.fcp-n54, bmw.3.e90.bentley]
+
+  - id: bmw.3.e90.injectors
+    name: N54 injector replacement and calibration
+    summary: >
+      N54 injectors are piezo units and were revised several times. FCP Euro
+      says an injector at index 10 or lower on a bank means the whole bank
+      is replaced with the later parts, because old and new indexes are not
+      mixed. Each new injector’s calibration numbers are entered in the DME
+      with ISTA or a tool that supports the calibration. The engine may start
+      before that step and still run poorly until it is done.
+    difficulty: expert
+    applies_to:
+      engines: [N54]
+      chassis_codes: [E90, E92, E93]
+    tools:
+      - ISTA or a scan tool that can write N54 injector calibration
+      - Injector decoupling elements
+    safety_notes:
+      - The fuel rail is high pressure. Do not crack a line on a hot engine.
+      - Record which calibration pair goes to which cylinder.
+    source_ids:
+      - bmw.3.e90.fcp-injectors
+      - bmw.3.e90.fcp-injector-code
+      - bmw.common.tis
+    related_procedure_ids: [bmw.3.e90.hpfp]
+
+  - id: bmw.3.e90.battery
+    name: Battery replacement and registration
+    summary: >
+      E90-family cars with an intelligent battery sensor need the new battery
+      registered so the charging profile starts over. Changing between flooded
+      and AGM, or changing capacity, also has to be coded. The E90Post guide
+      says cars without an IBS will not accept the registration. BMW’s
+      official tool for the service function is ISTA. The community video
+      only helps decide whether the car has the sensor.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+    tools:
+      - Memory saver if modules must stay awake
+      - ISTA or equivalent battery-registration function
+    safety_notes:
+      - Do not short the trunk-mounted battery.
+      - Match the battery type the car is coded for, or change the coding with the battery.
+    source_ids:
+      - bmw.3.e90.e90post-battery
+      - bmw.common.tis
+      - bmw.3.e90.bentley
+    video_ids: [bmw.3.e90.video-battery]
+    related_procedure_ids: [bmw.common.register-battery]
+
+  - id: bmw.3.e90.ignition
+    name: Ignition coils and spark plugs
+    summary: >
+      Misfires on the N52 and N54 show up as a flashing or steady emissions
+      lamp and as coil or combustion faults. Bentley’s E90 manual is the
+      cited source for the ignition-system diagrams and the plug procedure.
+      Oil in a plug well from a valve-cover leak will kill a coil boot, so
+      fix the leak in the same visit. Plug torque is in the manual and is
+      not copied here because a public figure was not extracted.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+      engines: [N51, N52, N52KP, N54, N55]
+    tools:
+      - Spark-plug socket
+      - Torque wrench
+      - Dielectric grease only if the plug maker calls for it
+    safety_notes:
+      - Pull a coil only when the engine is off. Ignition voltage is enough to hurt.
+    source_ids: [bmw.3.e90.bentley, bmw.3.e90.fcp-n52-valve-cover]
+    video_ids: [bmw.3.e90.video-fcp-plugs, bmw.3.e90.video-plugs-buice]
+    related_procedure_ids: [bmw.3.e90.valve-cover, bmw.common.read-fault-codes]
+
+  - id: bmw.3.e90.brakes
+    name: Brake pad and rotor service
+    summary: >
+      Pad and rotor replacement, wear-sensor replacement, and brake-fluid
+      service are in the Bentley E90 manual’s maintenance and brake chapters.
+      A public wear-thickness number comparable to the E46 Pelican article
+      was not verified for the E90, so none is recorded. CBS on later BMW
+      literature forecasts pad life, but the sensor still only samples the
+      system. Inspect both sides of the axle.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+    tools:
+      - Jack stands
+      - Piston tool
+      - Torque wrench
+    safety_notes:
+      - Do not hang the caliper by the hose.
+      - Bed new pads before an emergency stop.
+    source_ids: [bmw.3.e90.bentley, bmw.common.maintenance-2015]
+    video_ids: [bmw.3.e90.video-fcp-front-brakes, bmw.3.e90.video-fcp-rear-brakes, bmw.3.e90.video-50skid-brakes]

@@ -1,0 +1,94 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e36
+procedures:
+  - id: bmw.3.e36.oil-service
+    name: Engine oil and filter service
+    summary: >
+      Scheduled oil and filter service for the 1992-1998 cars covered by the
+      Bentley E36 manual, including the service-indicator reset that manual
+      says it documents. Fill quantity and drain-plug torque stay in the
+      manual. Diesels named by BMW Group are outside that US book.
+    difficulty: easy
+    applies_to:
+      chassis_codes: [E36]
+      year_from: 1992
+      year_to: 1998
+    tools:
+      - Drain pan
+      - Filter wrench
+      - Torque wrench
+    safety_notes:
+      - Support the car before draining the sump.
+    source_ids: [bmw.3.e36.bentley]
+
+  - id: bmw.3.e36.cooling-pump
+    name: Water pump and thermostat replacement
+    summary: >
+      Replace the belt-driven water pump when the impeller, bearing, or
+      seal is failing, and replace the thermostat at the same time. Pelican's
+      E30/E36 article contrasts the brittle plastic impeller with the later
+      metal impeller and gives 8 ft-lb for the four nuts on the pump they
+      install. Overheating on these engines is a known path to a much larger
+      repair, which is why the article treats a known plastic impeller as
+      something to change before it fails.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E36]
+      engines: [M50, M52]
+    tools:
+      - Fan removal tools
+      - Drain pan
+      - Torque wrench
+    torque_specs:
+      - fastener: Water pump to block nuts
+        value: 8
+        unit: ft-lb
+        notes: Stated by Pelican for the pump in the E30/E36 article. Do not exceed it.
+        source_id: bmw.3.e36.pelican-water-pump
+    safety_notes:
+      - Drain and open the cooling system only when cold.
+      - Do not keep driving a car that is overheating.
+    source_ids: [bmw.3.e36.pelican-water-pump, bmw.3.e36.bentley]
+    related_procedure_ids: [bmw.3.e30.cooling-pump]
+
+  - id: bmw.3.e36.vanos
+    name: VANOS service on the six-cylinder engines
+    summary: >
+      Variable camshaft timing (VANOS) is part of six-cylinder E36 service.
+      Bentley says its E36 manual contains the theory and repair information.
+      BMW Group dates the production introduction to the 1992 M3, then the
+      system spread. This record only points at those sources. It does not
+      restate the timing procedure.
+    difficulty: difficult
+    applies_to:
+      chassis_codes: [E36]
+      engines: [M50, M52, S50US, S52US]
+    tools:
+      - BMW timing and VANOS tools specified in the service manual
+      - Torque wrench
+    safety_notes:
+      - Incorrect cam timing can bend valves. This is not a first DIY.
+    source_ids: [bmw.3.e36.bentley, bmw.3.bmwgroup-50-jahre]
+
+  - id: bmw.3.e36.brakes
+    name: Brake pad and fluid service
+    summary: >
+      Disc-brake service for the E36 cars in the Bentley manual, which lists
+      maintenance from brake-fluid changes through the service indicator.
+      Wear limits and caliper torque are in the manual. There is no CBS pad
+      forecast on this generation.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E36]
+      year_from: 1992
+      year_to: 1998
+    tools:
+      - Jack stands
+      - Caliper tool
+      - Brake fluid
+    safety_notes:
+      - Replace pads on an axle together.
+      - Do not hang the caliper from the hose.
+    source_ids: [bmw.3.e36.bentley, bmw.3.haynes-collection]

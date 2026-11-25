@@ -1,0 +1,256 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: f30
+sources:
+  - id: bmw.3.f30.owners-manual-2015
+    title: "2015 BMW 3 Series sedan owner's manual"
+    url: https://cdn-sth1.bama.ir/uploads/BamaImages/News/171755d9-9212-43c0-9ec3-453ae6b796a9/bmw-3-series-f30.pdf
+    source_type: owners_manual
+    tier: official_oem
+    publisher: BMW AG
+    published: "2015"
+    accessed: "2026-11-25"
+    language: en
+    topics: [warning-lights, check-control, owners-manual]
+    applies_to:
+      chassis_codes: [F30]
+      year_from: 2015
+      year_to: 2015
+      markets: [USA]
+    summary: >
+      US English 3 Series sedan owner's manual, online edition II/15,
+      copyright 2015 BMW AG. The indicator section groups lamps into red,
+      orange, yellow, green, and blue and is the source for the F30 lamp
+      records. The file is on a third-party CDN, not bmw.com.
+    license:
+      status: third_party_host
+      note: >
+        Copyright BMW AG. The host is not BMW. The catalog paraphrases
+        the lamp actions and does not store the manual.
+
+  - id: bmw.3.f30.bentley
+    title: "BMW 3 Series (F30, F31, F34) Service Manual 2012-2015"
+    url: https://bentleypubs.com/product/b315/
+    source_type: repair_manual
+    tier: professional_publisher
+    publisher: Bentley Publishers
+    accessed: "2026-11-25"
+    language: en
+    topics: [repair-manual, cbs, battery, cooling, vanos, obd]
+    identifiers:
+      isbn13: "978-0-8376-1752-7"
+      sku: B315
+    applies_to:
+      chassis_codes: [F30, F31, F34]
+      engines: [N20, N26, N55, N47]
+      year_from: 2012
+      year_to: 2015
+    summary: >
+      Bentley service manual, 1,078 pages, for 320i, 328i, 328d, and 335i
+      including xDrive. Engines named are N20, N26, N55, and N47. Gearboxes
+      named are GS6-17BG, GS6-45BZ, GS6X-45BZ, and ZF GA8HP45Z. The publisher
+      says the book includes battery registration, CBS reset with iDrive,
+      cooling service, VANOS, injector quantity compensation, and factory torques.
+    license:
+      status: copyrighted_metadata_only
+      note: Publisher listing. Procedures and torque tables are not copied.
+
+  - id: bmw.3.f30.bentley-library
+    title: "Bentley online library introduction, F30/F31/F34"
+    url: https://bentleypubs.com/bmw/3-series/f30/
+    source_type: repair_manual
+    tier: professional_publisher
+    publisher: Bentley Publishers
+    accessed: "2026-11-25"
+    language: en
+    topics: [repair-manual]
+    applies_to:
+      chassis_codes: [F30, F31, F34]
+      year_from: 2012
+      year_to: 2015
+    summary: >
+      Bentley’s own statement that F30 is the sedan, F31 the sports wagon,
+      and F34 the Gran Turismo for the 2012-2015 online library.
+    license:
+      status: copyrighted_metadata_only
+      note: Publisher page. The paid library is not mirrored.
+
+  - id: bmw.3.f30.realoem-335i
+    title: "RealOEM F30 335i, US, 08/2013"
+    url: https://www.realoem.com/bmw/enUS/partgrp?id=3A93-USA-08-2013-F30-BMW-335i
+    source_type: parts_catalog
+    tier: specialist
+    publisher: RealOEM
+    accessed: "2026-11-25"
+    language: en
+    topics: [parts]
+    applies_to:
+      chassis_codes: [F30]
+      engines: [N55]
+      markets: [USA]
+      year_from: 2013
+      year_to: 2013
+    summary: >
+      RealOEM catalog for a US August 2013 F30 335i sedan. The page labels
+      the engine N55. Select the car’s own production month before ordering.
+    license:
+      status: public_webpage
+      note: Parts catalog entry. Diagrams are not copied.
+
+  - id: bmw.3.f30.realoem-320ix
+    title: "RealOEM F30 320iX, US"
+    url: https://www.realoem.com/bmw/enUS/partgrp?id=3C37-USA---F30-BMW-320iX
+    source_type: parts_catalog
+    tier: specialist
+    publisher: RealOEM
+    accessed: "2026-11-25"
+    language: en
+    topics: [parts]
+    applies_to:
+      chassis_codes: [F30]
+      engines: [N20]
+      markets: [USA]
+    summary: >
+      RealOEM catalog for a US F30 320iX. The page labels the engine N20
+      and the body as a sedan. The production month on this particular URL
+      is blank, so confirm the build date in the selector.
+    license:
+      status: public_webpage
+      note: Parts catalog entry.
+
+  - id: bmw.3.f30.pelican-index
+    title: "Pelican F30 technical articles"
+    url: https://www.pelicanparts.com/techarticles/BMW_F30_Tech.htm
+    source_type: web_article
+    tier: specialist
+    publisher: Pelican Parts
+    accessed: "2026-11-25"
+    language: en
+    topics: [diy, air-filter, ignition]
+    applies_to:
+      chassis_codes: [F30]
+      year_from: 2012
+      year_to: 2016
+    summary: >
+      Pelican’s F30 article index for 2012-2016. Visible topics include the
+      engine air filter, engine cover, MAF sensor, and spark plug and coil
+      replacement. It is a directory. Child articles were not all given
+      stable URLs in this catalog.
+    license:
+      status: public_webpage
+      note: Directory page. Individual articles remain Pelican’s copyright.
+
+  - id: bmw.3.f30.fcp-brakes
+    title: "F30 front brake pads and discs"
+    url: https://www.fcpeuro.com/blog/how-to-replace-bmw-f30-front-brake-pad-disc-bmw-2-series-3-series-4-series
+    source_type: web_article
+    tier: specialist
+    publisher: FCP Euro
+    published: "2021-06-03"
+    accessed: "2026-11-25"
+    language: en
+    topics: [brakes]
+    applies_to:
+      chassis_codes: [F30, F31, F34]
+      notes: FCP Euro says the same job also covers related 2 Series and 4 Series cars.
+    summary: >
+      FCP Euro front-brake DIY by Christian Schaefer for the F30 and the
+      related 2 and 4 Series. Symptoms listed are grinding, judder, and
+      grooved rotors. The article names a 17 mm wheel bolt, a 6 mm rotor
+      set screw, and an 8 mm hex for the guide pins. A wear sensor is used
+      on the inner pad of one side. Torque figures were not taken from this
+      page because they were not in the text retrieved for the catalog.
+    license:
+      status: public_webpage
+      note: FCP Euro article. Steps are not copied.
+
+  - id: bmw.3.f30.fcp-n55-valve-cover
+    title: "N55 valve cover replacement"
+    url: https://www.fcpeuro.com/blog/how-to-replace-valve-cover-bmw-n55-engine-x5-x3-335i
+    source_type: web_article
+    tier: specialist
+    publisher: FCP Euro
+    published: "2022-02-18"
+    accessed: "2026-11-25"
+    language: en
+    topics: [valve-cover, n55]
+    applies_to:
+      engines: [N55]
+      notes: Article says the DIY applies to N55 cars generally. The worked example is not only a 3 Series.
+    summary: >
+      FCP Euro guide, with Gareth Foley, for replacing the N55 valve cover
+      and its integrated PCV separator. Symptoms they list are oil leaks,
+      a burning-oil smell, and a cracked cover. They suggest planning about
+      half a day and disconnecting the battery before the engine-bay leads.
+      The 335i is named in the title along with X3 and X5.
+    license:
+      status: public_webpage
+      note: FCP Euro article. Procedure text is not copied.
+
+  - id: bmw.3.f30.fcp-n55-cover-part
+    title: "Genuine N55 valve cover 11127570292"
+    url: https://www.fcpeuro.com/products/bmw-engine-valve-cover-11127570292
+    source_type: web_article
+    tier: specialist
+    publisher: FCP Euro
+    accessed: "2026-11-25"
+    language: en
+    topics: [valve-cover, n55, parts]
+    applies_to:
+      engines: [N55]
+    summary: >
+      FCP Euro listing for BMW valve cover 11127570292. The page says the
+      cover includes the gasket, bolts, and the integrated oil separator,
+      and that the PCV valve is the part of the cover that fails. Fitment
+      notes on the page include 335i applications. Confirm the number in
+      RealOEM for the VIN.
+    license:
+      status: public_webpage
+      note: Retail listing of a BMW part number. Not a license to reproduce BMW art.
+
+  - id: bmw.3.f30.s55-training
+    title: "S55 engine technical training product information"
+    url: http://s3.bimmerfile.com.s3.amazonaws.com/wp-content/uploads/2015/01/S55-Engine.pdf
+    source_type: technical_training
+    tier: official_oem
+    publisher: BMW Group
+    published: "2014-03"
+    accessed: "2026-11-25"
+    language: en
+    topics: [s55, m3, engine]
+    applies_to:
+      chassis_codes: [F80]
+      engines: [S55]
+    summary: >
+      BMW Group technical-training product information for the S55, dated
+      March 2014 in the document, republished by BimmerFile. It identifies
+      the engine as S55B30T0, successor to the S65 and based on the N55,
+      with the displacement, output, torque, and electronics cited on the
+      F80 generation record. The document says reprints require BMW AG’s
+      written approval.
+    license:
+      status: third_party_host
+      note: >
+        Copyright BMW AG. BimmerFile’s copy is not an official distribution
+        channel. The catalog cites specifications and does not store the PDF.
+
+  - id: bmw.3.f30.bimmerpost-b58-oil
+    title: "F30Post thread on FCP Euro B58 oil changes"
+    url: https://f30.bimmerpost.com/forums/showthread.php?t=1945605
+    source_type: forum_thread
+    tier: community
+    publisher: F30Post
+    published: "2022-08-10"
+    accessed: "2026-11-25"
+    language: en
+    topics: [oil-change, b58]
+    applies_to:
+      engines: [B58]
+    summary: >
+      Community thread pointing at FCP Euro’s lifetime-replacement program
+      for oil, filters, and plugs, and at a member DIY for a B58 oil change.
+      It is a pointer to owner practice, not a BMW service schedule.
+    license:
+      status: public_webpage
+      note: Forum thread. The linked DIY was not copied.

@@ -1,0 +1,268 @@
+schema_version: "1.0.0"
+id: bmw.3.g20
+make: BMW
+model: 3 Series
+generation_code: g20
+chassis_codes: [G20, G21, G80, G28]
+generation_number: 7
+name: "BMW 3 Series (G20/G21/G80)"
+production:
+  start_year: 2018
+  end_year: null
+  ongoing: true
+  notes: >
+    The Newsroom production table lists the seventh generation as since 2018,
+    with sedan, Touring, M3 sedan and Touring, and a China-only fully electric
+    i3. AOS lists G20 from 07/2018, G20 PHEV since 03/2019, and G28 BEVE
+    since 05/2022. BMW Group dates the first M3 Touring to 2022.
+assembly_plants:
+  - Munich
+  - "Tiexi (China)"
+  - "San Luis Potosí (Mexico)"
+body_styles:
+  - code: G20
+    name: Sedan
+    production_notes: Newsroom and the 2019 US press materials. AOS start 07/2018.
+    source_ids: [bmw.3.newsroom-50-years-production, bmw.3.aos-rescue-sedan]
+  - code: G21
+    name: Touring
+    production_notes: M340i xDrive Touring market launch covered by BMW Group Newsroom in October 2019.
+    source_ids: [bmw.3.g20.newsroom-m340i]
+  - code: G80
+    name: M3 sedan
+    production_notes: Canada Newsroom unveiled the G80-generation M3 sedan in September 2020 for a March market launch.
+    source_ids: [bmw.3.g20.newsroom-m3]
+  - name: M3 Touring
+    production_notes: >
+      BMW Group’s 50-year feature says the first M3 Touring arrived in 2022.
+      The chassis code for that body was not printed on the page used here,
+      so it is not recorded.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+  - code: G28
+    name: Long-wheelbase sedan, including China BEV
+    production_notes: AOS lists G28 BEVE rescue data since 05/2022. The Newsroom calls the China electric car an i3.
+    source_ids: [bmw.3.aos-rescue-sedan, bmw.3.newsroom-50-years-production]
+markets:
+  - region: USA
+    notes: >
+      The 2019 US press specification hosted by Bimmerpost lists the 330i
+      and 330i xDrive at 255 hp, engine type B46, with an 8-speed automatic.
+      It announces M340i and M340i xDrive at 382 hp and 369 lb-ft.
+  - region: Europe
+    notes: >
+      Newsroom’s M340i xDrive launch quotes 275 kW/374 hp and 500 Nm.
+      The 2018 sedan press release says launch engines ran from 110 kW/150 hp
+      to 195 kW/265 hp before the six-cylinder petrol M Performance car.
+  - region: Australia
+    notes: >
+      BMW Australia’s 2021 G20 specification guide lists 320i, 330i, 330e,
+      and M340i xDrive with the outputs recorded on the engine entries.
+variants:
+  - name: "330i / 330i xDrive"
+    chassis_codes: [G20]
+    engine_codes: [B46, B48]
+    markets: [USA]
+    notes: >
+      US press table labels the engine type B46. RealOEM labels a December
+      2019 US 330i as B46D. BMW Group’s European sedan press material refers
+      to the B48 four-cylinder petrol.
+    source_ids: [bmw.3.g20.us-press, bmw.3.g20.realoem-330i, bmw.3.g20.newsroom-sedan]
+  - name: "320i"
+    chassis_codes: [G20]
+    notes: >
+      Australia 2021 guide lists a 320i at 135 kW and 300 Nm, 1,998 cc,
+      8-speed Steptronic. The US 2019 sedan press used here does not list a 320i.
+    source_ids: [bmw.3.g20.au-spec]
+  - name: "330e"
+    chassis_codes: [G20, G21]
+    notes: >
+      Plug-in hybrid. Australia guide lists 215 kW system output. AOS has
+      listed G20 PHEV rescue data since 03/2019. A 2024 PressClub kit describes
+      a later high-voltage battery.
+    source_ids: [bmw.3.g20.au-spec, bmw.3.aos-rescue-sedan, bmw.3.g20.press-lci]
+  - name: "M340i / M340i xDrive"
+    chassis_codes: [G20, G21]
+    engine_codes: [B58]
+    notes: US press 382 hp. European Newsroom 275 kW/374 hp and 500 Nm. RealOEM labels a 2025 US LCI M340i as B58N.
+    source_ids: [bmw.3.g20.us-press, bmw.3.g20.newsroom-m340i, bmw.3.g20.realoem-m340i]
+  - name: "M3 / M3 Competition"
+    chassis_codes: [G80]
+    engine_codes: [S58]
+    notes: S58. Manual on the standard car and automatic on Competition at the Canada launch. M xDrive added later for Competition.
+    source_ids: [bmw.3.g20.newsroom-m3, bmw.3.g20.my-brochure]
+engines:
+  - engine_code: B46
+    name: "US 330i 2.0 turbo"
+    displacement_cc: 1998
+    cylinders: 4
+    fuel: gasoline
+    aspiration: turbo
+    power:
+      - value: 255
+        unit: hp
+        condition: "5000-6500 rpm"
+        source_id: bmw.3.g20.us-press
+    torque:
+      - value: 295
+        unit: lb-ft
+        condition: "1550-4400 rpm"
+        source_id: bmw.3.g20.us-press
+    used_in: ["330i", "330i xDrive"]
+    notes: >
+      US press table also lists bore 82 mm, stroke 94.6 mm, compression 10.2:1,
+      and engine-oil capacity 5.5 quarts for the 330i. RealOEM’s December 2019
+      US 330i page labels the engine B46D.
+    source_ids: [bmw.3.g20.us-press, bmw.3.g20.realoem-330i]
+  - engine_code: B48
+    name: "European four-cylinder petrol"
+    fuel: gasoline
+    aspiration: turbo
+    cylinders: 4
+    notes: >
+      The all-new 3 Series sedan Newsroom page identifies the four-cylinder
+      petrol as B48. US SULEV cars in the 2019 press table are labeled B46
+      instead. Treat B46 and B48 as the market variants named by those sources,
+      not as interchangeable part numbers.
+    source_ids: [bmw.3.g20.newsroom-sedan]
+  - engine_code: B58
+    name: "M340i 3.0 turbo"
+    displacement_cc: 2998
+    cylinders: 6
+    fuel: gasoline
+    aspiration: turbo
+    power:
+      - value: 382
+        unit: hp
+        source_id: bmw.3.g20.us-press
+        notes: US press announcement for the M340i.
+      - value: 275
+        unit: kW
+        source_id: bmw.3.g20.newsroom-m340i
+        notes: European Newsroom figure, also stated as 374 hp.
+      - value: 285
+        unit: kW
+        source_id: bmw.3.g20.au-spec
+        notes: Australia 2021 M340i xDrive guide figure, with 500 Nm.
+    torque:
+      - value: 369
+        unit: lb-ft
+        source_id: bmw.3.g20.us-press
+      - value: 500
+        unit: Nm
+        source_id: bmw.3.g20.newsroom-m340i
+    used_in: ["M340i", "M340i xDrive"]
+    notes: >
+      Newsroom describes a closed-deck aluminum block, twin-scroll turbo,
+      Valvetronic, and Double VANOS, with direct injection raised to 350 bar.
+      RealOEM labels a March 2025 US G20 LCI M340i as B58N. BimmerWorld’s
+      oil kit says B58 capacity is close to 6.9 quarts.
+    source_ids: [bmw.3.g20.us-press, bmw.3.g20.newsroom-m340i, bmw.3.g20.realoem-m340i, bmw.3.g20.bimmerworld-oil, bmw.3.g20.au-spec]
+  - engine_code: S58
+    name: "G80/G81 M3"
+    displacement_cc: 2993
+    cylinders: 6
+    fuel: gasoline
+    aspiration: twin_turbo
+    power:
+      - value: 473
+        unit: hp
+        condition: "6250 rpm"
+        source_id: bmw.3.g20.newsroom-m3
+        notes: Canada launch figure for the standard M3. Torque on that page is 406 lb-ft from 2650 to 6130 rpm.
+      - value: 503
+        unit: hp
+        condition: "6250 rpm"
+        source_id: bmw.3.g20.newsroom-m3
+        notes: Canada Competition figure. Torque on that page is 479 lb-ft from 2750 to 5500 rpm.
+      - value: 353
+        unit: kW
+        condition: "6250 rpm"
+        source_id: bmw.3.g20.my-brochure
+        notes: Malaysia brochure prints 353 kW (480 hp) and 550 Nm for the M3 sedan.
+      - value: 375
+        unit: kW
+        condition: "6250 rpm"
+        source_id: bmw.3.g20.my-brochure
+        notes: Malaysia brochure Competition figure, 375 kW (510 hp) and 650 Nm.
+    used_in: ["M3", "M3 Competition"]
+    notes: >
+      Canada Newsroom calls the engine S58, quotes a 7,200 rpm redline, and
+      describes a closed-deck block, two mono-scroll turbos, Valvetronic, and
+      Double VANOS. BMW M’s own engine page also confirms Valvetronic and the
+      7,200 rpm redline. 0-100 km/h on the Canada page is 4.2 seconds for the
+      standard car and 3.9 seconds for Competition.
+    source_ids: [bmw.3.g20.newsroom-m3, bmw.3.g20.my-brochure, bmw.3.g20.m-engine]
+transmissions:
+  - code: 8HP
+    name: 8-speed automatic
+    type: automatic
+    notes: >
+      The 2019 US 330i specification table labels the transmission 8HP and
+      lists a 5.25 first gear. Australia’s guide calls the 3 Series gearbox
+      an 8-speed Steptronic.
+    source_ids: [bmw.3.g20.us-press, bmw.3.g20.au-spec]
+  - name: Six-speed manual
+    type: manual
+    notes: Canada M3 launch offers a manual on the standard rear-wheel-drive M3, not as the Competition transmission.
+    source_ids: [bmw.3.g20.newsroom-m3]
+  - name: M Steptronic
+    type: automatic
+    notes: Competition M3 transmission at the Canada launch, and the M xDrive models that followed.
+    source_ids: [bmw.3.g20.newsroom-m3]
+drivetrains: ["RWD", "AWD"]
+dimensions:
+  - name: length
+    value: 185.7
+    unit: in
+    applies_to: "2019 US 330i and 330i xDrive sedan"
+    source_id: bmw.3.g20.us-press
+  - name: width
+    value: 71.9
+    unit: in
+    applies_to: "2019 US 330i sedan, without mirrors"
+    source_id: bmw.3.g20.us-press
+  - name: height
+    value: 56.8
+    unit: in
+    applies_to: "2019 US 330i sedan"
+    source_id: bmw.3.g20.us-press
+  - name: wheelbase
+    value: 112.2
+    unit: in
+    applies_to: "2019 US 330i sedan"
+    source_id: bmw.3.g20.us-press
+  - name: trunk_volume
+    value: 17.0
+    unit: cu_ft
+    applies_to: "2019 US 330i sedan, SAE"
+    source_id: bmw.3.g20.us-press
+  - name: fuel_tank
+    value: 15.6
+    unit: gal
+    applies_to: "2019 US 330i sedan"
+    source_id: bmw.3.g20.us-press
+notes: >
+  There is no Bentley G20 service manual on the publisher’s 3 Series index,
+  which stops at the F30. Repair information for this generation is the
+  official ISTA/TIS subscription plus the driver’s guide. Market horsepower
+  figures above are copied in the units each source prints. They are not
+  converted into a single number.
+gaps:
+  - "No Bentley or Haynes procedure book for the G20 was found on the publisher indexes used here."
+  - "A public cooling-system or brake DIY with verified torque for the G20 was not cataloged."
+  - "The 2022 M3 Touring is named by BMW Group, but the chassis code was not on that page, so it is omitted."
+  - "China market i3/G28 equipment is only as detailed as the Newsroom and AOS lines."
+source_ids:
+  - bmw.3.g20.us-press
+  - bmw.3.g20.newsroom-sedan
+  - bmw.3.g20.newsroom-m340i
+  - bmw.3.g20.newsroom-m3
+  - bmw.3.g20.my-brochure
+  - bmw.3.g20.m-engine
+  - bmw.3.g20.au-spec
+  - bmw.3.g20.realoem-330i
+  - bmw.3.g20.realoem-m340i
+  - bmw.3.newsroom-50-years-production
+  - bmw.3.bmwgroup-50-jahre
+  - bmw.3.aos-rescue-sedan
+  - bmw.3.bentley-index

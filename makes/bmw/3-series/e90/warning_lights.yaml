@@ -1,0 +1,246 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e90
+inherits:
+  - makes/bmw/common/warning_lights.yaml
+  - makes/bmw/3-series/warning_lights.yaml
+notes: >
+  Paraphrased from the 2009 3 Series owner's manual. That edition explains
+  lamps in the system chapters rather than in one color-coded gallery, so
+  each record cites the behavior the manual states. CBS items for this car
+  are engine oil, front and rear brake pads, brake fluid, vehicle check,
+  and legally required inspections.
+warning_lights:
+  - id: bmw.3.e90.wl.check-control
+    name: Stored Check Control message
+    symbol_description: Cluster symbol that Check Control messages are stored.
+    colors: [unspecified]
+    category: check_control
+    meaning: >
+      The 2009 manual says Check Control uses the cluster lamps, a chime
+      when one applies, and text on the Control Display. Stored messages
+      are read from the turn-signal stalk until CHECK CONTROL appears, or
+      in iDrive under Vehicle Info, Vehicle status, Check Control.
+    severity: informational
+    can_drive: true
+    can_drive_notes: The symbol only means a message exists. The text decides whether to stop.
+    recommended_action: Open the stored message and follow that text.
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+      year_from: 2009
+      year_to: 2009
+    source_ids: [bmw.3.e90.owners-manual-2009]
+
+  - id: bmw.3.e90.wl.parking-brake
+    name: Parking brake applied
+    symbol_description: Parking-brake lamp that stays lit, with a chime if you drive off.
+    colors: [red]
+    category: indicator
+    meaning: >
+      The manual says the indicator is lit, and an acoustic signal sounds
+      in addition when you drive off, while the parking brake is still applied.
+    severity: status
+    can_drive: false
+    can_drive_notes: Release the brake. The lamp and chime are the reminder.
+    recommended_action: Release the parking-brake lever before driving.
+    applies_to:
+      chassis_codes: [E90]
+    source_ids: [bmw.3.e90.owners-manual-2009]
+
+  - id: bmw.3.e90.wl.dsc
+    name: DSC regulating or switched off
+    symbol_description: DSC lamp, flashing while it works or steady when it is off.
+    colors: [yellow]
+    category: indicator
+    meaning: >
+      The manual says a flashing indicator means DSC is controlling drive
+      and brake forces. Indicator lamps that stay on mean DSC is deactivated.
+      Pressing the button for at least three seconds switches DTC and DSC off
+      together.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: Flashing in a slide is normal control. Lamps left on mean you are without that help.
+    recommended_action: Slow down if it is flashing. Switch DSC back on when the road no longer needs DTC.
+    applies_to:
+      chassis_codes: [E90]
+    source_ids: [bmw.3.e90.owners-manual-2009]
+
+  - id: bmw.3.e90.wl.dtc
+    name: Dynamic Traction Control
+    symbol_description: DTC lamps on while the reduced-stability mode is selected.
+    colors: [yellow]
+    category: indicator
+    meaning: >
+      The manual describes DTC as a DSC mode with more drive output and less
+      stability, for snow, slush, or rocking the car free. The indicator
+      lamps come on when it is activated. A flashing lamp means DTC is
+      regulating.
+    severity: status
+    can_drive: true
+    can_drive_notes: This mode is intentional. Leave it on only for the conditions the handbook lists.
+    recommended_action: Press the button again to return to full DSC.
+    applies_to:
+      chassis_codes: [E90]
+    source_ids: [bmw.3.e90.owners-manual-2009]
+
+  - id: bmw.3.e90.wl.ftm
+    name: Flat Tire Monitor
+    symbol_description: Yellow flat-tire warning lamps, with a Control Display message.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      The manual says the monitor compares wheel speeds and reports a
+      pressure loss. On a warning, reduce speed carefully to below 50 mph
+      or 80 km/h and avoid sudden braking or steering. If the car does not
+      have run-flat tires, the manual says not to continue driving. A
+      malfunction turns the warning lamps yellow and asks for a check.
+    severity: stop_safely
+    can_drive: false
+    can_drive_notes: >
+      Run-flat cars may continue at reduced speed for the distance the
+      handbook allows. Standard tires are a stop condition in this edition.
+    recommended_action: Stop, check all four pressures, and repair the tire. Reinitialize the monitor after a pressure correction.
+    applies_to:
+      chassis_codes: [E90]
+    source_ids: [bmw.3.e90.owners-manual-2009]
+
+  - id: bmw.3.e90.wl.coolant
+    name: Coolant temperature
+    symbol_description: Coolant-temperature warning lamp plus a Control Display message.
+    colors: [red]
+    category: warning
+    meaning: >
+      The manual says a warning lamp comes on if the coolant, and therefore
+      the engine, becomes too hot, with a message on the Control Display.
+      The instruction is to check the coolant level.
+    severity: stop_safely
+    can_drive: false
+    can_drive_notes: Do not keep driving a hot engine, and do not open the cooling system until it has cooled.
+    recommended_action: Stop, let the engine cool, check the level, and find the leak or the failed pump before restarting a hot engine.
+    applies_to:
+      chassis_codes: [E90]
+    source_ids: [bmw.3.e90.owners-manual-2009]
+
+  - id: bmw.3.e90.wl.oil-temp
+    name: Engine oil temperature too high
+    symbol_description: Oil-temperature message on the Control Display when the gauge is above the normal band.
+    colors: [unspecified]
+    category: warning
+    meaning: >
+      The manual says normal oil temperature sits roughly in the middle of
+      the gauge, and a message appears on the Control Display if the oil
+      temperature is too high.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: Ease off. A message that returns in ordinary driving needs a cooling and oil check.
+    recommended_action: Reduce load until the temperature falls. Have the car checked if it happens again.
+    applies_to:
+      chassis_codes: [E90]
+    source_ids: [bmw.3.e90.owners-manual-2009]
+
+  - id: bmw.3.e90.wl.oil-level-low
+    name: Engine oil level below minimum
+    symbol_description: iDrive or cluster message that the oil level is below minimum.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      The manual's oil-level messages include "Engine oil level below
+      minimum. Add 1 quart." It says to add oil as soon as possible, and
+      not more than 1 US quart or 1 liter, because a level below the
+      minimum can damage the engine.
+    severity: service_soon
+    can_drive: true
+    can_drive_notes: Add oil before a long drive. This is a level message, not a pressure-failure lamp.
+    recommended_action: Add no more than one quart of the specified oil, then let the level measurement finish before adding more.
+    applies_to:
+      chassis_codes: [E90]
+    source_ids: [bmw.3.e90.owners-manual-2009]
+
+  - id: bmw.3.e90.wl.oil-level-high
+    name: Engine oil level too high
+    symbol_description: Message that the oil level is too high.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      The manual says too much oil will harm the engine and to have the
+      vehicle checked without delay. It also says not to add oil when the
+      level sensor is reported defective.
+    severity: service_immediately
+    can_drive: true
+    can_drive_notes: Overfilling can damage the engine. Do not keep adding oil to "be safe."
+    recommended_action: Have the excess oil removed. Do not add oil if the sensor is reported inactive.
+    applies_to:
+      chassis_codes: [E90]
+    source_ids: [bmw.3.e90.owners-manual-2009]
+
+  - id: bmw.3.e90.wl.airbag
+    name: Airbag system malfunction
+    symbol_description: Airbag warning lamp that fails the start-up check or stays on.
+    colors: [red]
+    category: warning
+    meaning: >
+      The manual says the airbag warning lamp comes on briefly at radio
+      readiness to show the system and belt tensioners are operational.
+      A malfunction is the lamp not lighting at that check, or remaining
+      on. Have it checked without delay because the system may not work
+      in a crash.
+    severity: service_immediately
+    can_drive: true
+    can_drive_notes: The car will drive. The restraint system may not.
+    recommended_action: Have the airbag system checked before the next trip if the lamp stays on.
+    applies_to:
+      chassis_codes: [E90]
+    source_ids: [bmw.3.e90.owners-manual-2009]
+
+  - id: bmw.3.e90.wl.passenger-airbag
+    name: Front passenger airbag status
+    symbol_description: Passenger-airbag indicator that shows whether those bags are switched off.
+    colors: [yellow]
+    category: indicator
+    meaning: >
+      The manual says this lamp shows whether the front passenger front
+      and side airbags are active. It lights when a child restraint is
+      detected and those bags are off. It stays off for an adult sitting
+      correctly, and for an empty seat.
+    severity: status
+    can_drive: true
+    can_drive_notes: After fitting a child seat, the lamp should be on. An adult should not ride with the bags switched off.
+    recommended_action: Confirm the lamp matches the occupant. Move the passenger if a correct adult is being read as a child seat.
+    applies_to:
+      chassis_codes: [E90]
+    source_ids: [bmw.3.e90.owners-manual-2009]
+
+  - id: bmw.3.e90.wl.pdc
+    name: Park Distance Control malfunction
+    symbol_description: PDC indicator in the cluster when the parking sensors fail.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      The manual says the indicator comes on, with a Control Display
+      message, when PDC is malfunctioning. Dirt, ice, or a pressure washer
+      aimed at the sensors can cause it.
+    severity: service_soon
+    can_drive: true
+    can_drive_notes: Parking aid only. The brakes are not this lamp.
+    recommended_action: Clean the sensors. Have the system checked if the lamp returns with clean sensors.
+    applies_to:
+      chassis_codes: [E90]
+    source_ids: [bmw.3.e90.owners-manual-2009]
+
+  - id: bmw.3.e90.wl.cbs
+    name: Condition Based Service items
+    symbol_description: Service display listing remaining distance or time for each maintenance item.
+    colors: [unspecified]
+    category: service
+    meaning: >
+      The 2009 manual says CBS shows remaining time or distance for engine
+      oil, front and rear brake pads separately, brake fluid, the vehicle
+      check, and legally mandated inspections.
+    severity: service_soon
+    can_drive: true
+    can_drive_notes: A due service item is not a red warning lamp.
+    recommended_action: Perform the named service when the display reaches it. Read the status under Vehicle Info.
+    applies_to:
+      chassis_codes: [E90]
+    source_ids: [bmw.3.e90.owners-manual-2009]

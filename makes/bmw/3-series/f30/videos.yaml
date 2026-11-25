@@ -1,0 +1,378 @@
+schema_version: 1.0.0
+make: BMW
+model: 3 Series
+scope: f30
+notes: Titles and channels were confirmed with YouTube oEmbed on 2026-11-25. Duration is omitted because
+  oEmbed does not return it. Shorts and untitled clips were left out.
+videos:
+- id: bmw.3.f30.video-ofhg
+  title: How To BMW Oil Filter Housing Gasket N55 N54 F30 335i
+  url: https://www.youtube.com/watch?v=Fqh6RphSpMo
+  channel: EatSleepDrive
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: 'Independent BMW DIY channel, not FCP Euro and not BMW. The title names the oil-filter-housing
+    gasket on N55 and N54 engines and an F30 335i, so it is a relevant community walkthrough. Pair it
+    with the FCP Euro written warning about belt ingestion.
+
+    '
+  applies_to:
+    chassis_codes:
+    - F30
+    engines:
+    - N54
+    - N55
+    notes: Title names an F30 335i. The N54 is the previous turbo six, shared with the E90 335i.
+  procedure_tags:
+  - ofhg
+  summary: 'Community video of an N55/N54 oil-filter-housing gasket on an F30 335i. The spoken steps are
+    not transcribed.
+
+    '
+  license:
+    status: public_webpage
+    note: YouTube video. Watch URL only.
+- id: bmw.3.f30.video-n55-valve-cover
+  title: How To Replace The Valve Cover On A BMW N55 Engine (X5, 335i, & More) - DIY, Diagnosis, and Repair
+  url: https://www.youtube.com/watch?v=4pWXj8Hy4Io
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: 'Official upload on the FCP Euro channel, which is a specialist BMW parts retailer with
+    its own technicians. The title names the N55 and the 335i. The worked car in the companion article
+    is not exclusively a 3 Series, and the channel presents the job as common to N55 engines.
+
+    '
+  applies_to:
+    engines:
+    - N55
+    notes: Applies to N55 335i cars in E90 late production and F30, and to other N55 chassis.
+  procedure_tags:
+  - valve-cover
+  - pcv
+  summary: 'FCP Euro’s N55 valve-cover video, matching their written guide. It covers diagnosis and replacement
+    of the cover with the integrated separator. Not a BMW Group training film.
+
+    '
+  license:
+    status: public_webpage
+    note: FCP Euro owns the video. The catalog does not download it.
+- id: bmw.3.f30.video-fcp-oil
+  title: BMW F30 Oil Change DIY - (BMW 320i, 328i, 335i, & More)
+  url: https://www.youtube.com/watch?v=hdJMKjp0AsU
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - oil-change
+  summary: FCP Euro oil change covering F30 320i, 328i, and 335i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+    - F31
+    - F34
+- id: bmw.3.f30.video-fcp-pump
+  title: BMW F30 N20/N26 Water Pump & Thermostat DIY (328xi, 328i, 528i, Z4, X1, X3, 428i, 228i & more)
+  url: https://www.youtube.com/watch?v=OXUP_OMi0oY
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - cooling
+  - water-pump
+  - thermostat
+  summary: FCP Euro electric water pump and thermostat on N20 and N26 engines, including the F30 328i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+    - F31
+    engines:
+    - N20
+    - N26
+- id: bmw.3.f30.video-fcp-valve-cover
+  title: BMW F30 Valve Cover Gasket Replacement DIY (BMW N20/N26 Engine)
+  url: https://www.youtube.com/watch?v=A3vJicPOKKk
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - valve-cover
+  summary: FCP Euro valve-cover gasket on an F30 328i with the N20 or N26.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+    - F31
+    engines:
+    - N20
+    - N26
+- id: bmw.3.f30.video-fcp-front-brakes
+  title: BMW F30 Front Brake Pad & Disc Replacement DIY (BMW 2-Series, 3-Series, & 4-Series)
+  url: https://www.youtube.com/watch?v=HZSJ1j21un8
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - brakes
+  summary: FCP Euro front pads and discs on the F30 and the related 2 Series and 4 Series.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+    - F31
+    - F34
+- id: bmw.3.f30.video-fcp-rear-brakes
+  title: BMW F30 Rear Brake Pad & Disc Replacement DIY (228i, 328i, 430i, & More)
+  url: https://www.youtube.com/watch?v=hcdGiJo_Mno
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - brakes
+  summary: FCP Euro rear pads and discs on F30 328i and related cars.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+    - F31
+- id: bmw.3.f30.video-fcp-msport-front
+  title: BMW F30 Front Brake Pad & Disc Replacement DIY (Brembo M-Sport 2, 3, & 4-Series)
+  url: https://www.youtube.com/watch?v=b_StUoEQPnE
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - brakes
+  summary: FCP Euro front brake job for the Brembo M Sport calipers used on some F30 cars.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+    - F31
+    - F34
+- id: bmw.3.f30.video-fcp-msport-rear
+  title: BMW F30 Rear Brake Pad & Disc Replacement DIY (Brembo M-Sport 2, 3, & 4-Series)
+  url: https://www.youtube.com/watch?v=3UztrB1TfGw
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - brakes
+  summary: FCP Euro rear brake job for Brembo M Sport calipers on the F30.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+    - F31
+    - F34
+- id: bmw.3.f30.video-fcp-b48
+  title: 'BMW B48 Engine: Everything You Need To Know - BMW F30 330i, G20 330i, G01 X3 xDrive30i Engine
+    Guide'
+  url: https://www.youtube.com/watch?v=4sIfzGzNNMA
+  channel: FCP Euro Media
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - engine
+  - ofhg
+  - pcv
+  summary: FCP Euro engine guide for the B48, filmed with an F30 330i and a G20 330i. It covers the plastic
+    oil-filter housing and the integrated PCV.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+    - G20
+    engines:
+    - B46
+    - B48
+    notes: Late F30 330i and G20 330i. The presenter says the B46 and B48 share maintenance parts.
+- id: bmw.3.f30.video-arg-valve-cover
+  title: BMW VALVE COVER GASKET REPLACEMENT BMW F30 F31 F34, OIL LEAK FIX BMW 320i 328i
+  url: https://www.youtube.com/watch?v=aaWWbuS9EAQ
+  channel: Auto Repair Guys
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - valve-cover
+  summary: Valve-cover gasket on F30, F31, and F34 320i and 328i cars.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+    - F31
+    - F34
+    engines:
+    - N20
+    - N26
+- id: bmw.3.f30.video-tuned-ofhg
+  title: F30/F32/N55 Oil Filter Housing Gasket DIY
+  url: https://www.youtube.com/watch?v=YiqJzGvPQec
+  channel: Tuned Auto
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - ofhg
+  summary: N55 oil-filter-housing gasket on F30 and F32 cars.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+    engines:
+    - N55
+- id: bmw.3.f30.video-udiy-pump
+  title: 2012-2017 BMW F30 328i Thermostat, Water pump, & Flange Replacement. Fixing P0597
+  url: https://www.youtube.com/watch?v=OU5Dxro2gsY
+  channel: Ultimate DIY Guy
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - cooling
+  - water-pump
+  - thermostat
+  summary: Thermostat, water pump, and coolant flange on a 2012-2017 F30 328i, including fault P0597.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+    engines:
+    - N20
+    - N26
+    notes: 2012-2017.
+- id: bmw.3.f30.video-kiefer-oil
+  title: BMW F30 328i Oil and Oil Filter Change (KIES 2024 UPDATE)
+  url: https://www.youtube.com/watch?v=ngVXMIvGr18
+  channel: Bryan Kiefer
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - oil-change
+  summary: F30 328i oil and filter change, updated with a Kies Motorsports reference.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+    engines:
+    - N20
+- id: bmw.3.f30.video-kies-brakes
+  title: F30 BMW Brembo Brake Flush and Bleed (Getting Ready for the Track!)
+  url: https://www.youtube.com/watch?v=mbK6zB2yglM
+  channel: Kies Motorsports
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - brakes
+  - brake-fluid
+  summary: Kies Motorsports brake flush and bleed on an F30 with Brembo calipers.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+- id: bmw.3.f30.video-coolant-bleed
+  title: 'F30 BMW Coolant bleeding procedure. #automobile #mechanic #helpful #bmw #f30'
+  url: https://www.youtube.com/watch?v=nC_oPvXj9HI
+  channel: GZ Customs
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - cooling
+  summary: Coolant bleed procedure demonstrated on an F30.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+- id: bmw.3.f30.video-euroworks-ofhg
+  title: 2013 BMW F30 328i in for oil filter housing and oil cooler gaskets, belt and oil change.
+  url: https://www.youtube.com/watch?v=wTTqS-LI1kw
+  channel: DE Euroworks
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - ofhg
+  - oil-change
+  summary: Independent shop oil-filter-housing and oil-cooler gaskets, belt, and oil change on a 2013
+    F30 328i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - F30
+    engines:
+    - N20
+    notes: 2013 328i.

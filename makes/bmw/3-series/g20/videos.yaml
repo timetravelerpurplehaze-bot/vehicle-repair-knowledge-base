@@ -1,0 +1,378 @@
+schema_version: 1.0.0
+make: BMW
+model: 3 Series
+scope: g20
+notes: Titles and channels were confirmed with YouTube oEmbed on 2026-11-25. Duration is omitted because
+  oEmbed does not return it. Shorts and untitled clips were left out.
+videos:
+- id: bmw.3.g20.video-b58-plugs
+  title: B58 Spark Plug Replacement DIY & How to Read Your Plugs
+  url: https://www.youtube.com/watch?v=kuOUJWBqZxg
+  channel: kern417
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: 'Independent owner channel, not FCP Euro or BMW. The car shown is a 440i, so the video
+    is included only for the shared B58 plug and coil layout. The presenter is working on a modified engine.
+    Do not treat the plug brand choice as a BMW service spec.
+
+    '
+  applies_to:
+    engines:
+    - B58
+    chassis_codes:
+    - G20
+    - F30
+    - F31
+    - F34
+    notes: Filmed on a 440i. Title and narration are about B58 coils and plugs, which the M340i and F30
+      340i share.
+  procedure_tags:
+  - ignition
+  - spark-plugs
+  summary: 'Community B58 spark-plug replacement. The presenter pulls one plug at a time, notes that the
+    rear cylinders are tighter, and says they leave the factory gap on an OEM-style plug. Useful as a
+    visual of coil access. Confirm the plug part and torque in ISTA or the driver’s technical data for
+    the VIN.
+
+    '
+  license:
+    status: public_webpage
+    note: YouTube video by an individual. URL and a short description only.
+- id: bmw.3.g20.video-fcp-oil
+  title: BMW 330i Oil Change & Filter Replacement DIY (2019-Present BMW G20 330i, 330e, B48 Engine)
+  url: https://www.youtube.com/watch?v=e9Tef0Tr9yk
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - oil-change
+  summary: FCP Euro oil and filter change on the 2019-on G20 330i and 330e with the B48.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    engines:
+    - B46
+    - B48
+    notes: 2019-present 330i and 330e.
+- id: bmw.3.g20.video-fcp-battery
+  title: BMW 330i Battery Replacement DIY (2019-Present BMW G20 330i, M340i, G22 430i, M440i)
+  url: https://www.youtube.com/watch?v=uCj6WDP1jy8
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - battery
+  summary: FCP Euro 12-volt battery replacement on the G20 330i and M340i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    engines:
+    - B46
+    - B48
+    - B58
+- id: bmw.3.g20.video-fcp-front-brakes
+  title: BMW 330i Front Brake Rotor & Pad Replacement DIY (2019-Present BMW G20 330i, 330e, G22 430i,
+    xDrive)
+  url: https://www.youtube.com/watch?v=3uebF_sHgYw
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - brakes
+  summary: FCP Euro front pads and rotors on the G20 330i and 330e.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    engines:
+    - B46
+    - B48
+- id: bmw.3.g20.video-fcp-rear-brakes
+  title: BMW 330i Rear Brake Rotor & Pad Replacement DIY (2019-Present BMW G20 330i, 330e, G22 430i, xDrive)
+  url: https://www.youtube.com/watch?v=FAevqHOCmtk
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - brakes
+  summary: FCP Euro rear pads and rotors on the G20 330i and 330e. The rear axle uses the electronic parking
+    brake.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    engines:
+    - B46
+    - B48
+- id: bmw.3.g20.video-fcp-cabin
+  title: BMW 330i Cabin Filter Replacement DIY (2019-Present BMW G20 330i, 330e, 340i, M340i)
+  url: https://www.youtube.com/watch?v=1sMfRYGuWH8
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - cabin-filter
+  summary: FCP Euro cabin-filter replacement on G20 330i, 330e, and M340i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    engines:
+    - B46
+    - B48
+    - B58
+- id: bmw.3.g20.video-ecs-oil-pump
+  title: BMW G20 M340i B58 Oil Pump Replacement | ECS DIY
+  url: https://www.youtube.com/watch?v=6veoT50tsSQ
+  channel: ECS Tuning
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - oil-pump
+  summary: ECS Tuning oil-pump replacement on a G20 M340i with the B58. The presenter notes xDrive access
+    differs.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    engines:
+    - B58
+- id: bmw.3.g20.video-kiefer-oil
+  title: 'HOW TO: OIL CHANGE + OIL FILTER in a BMW 330i (B48/B46) + RESET OIL LIGHT'
+  url: https://www.youtube.com/watch?v=aflXu4eTPIc
+  channel: Bryan Kiefer
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - oil-change
+  - cbs
+  summary: Oil and filter change plus the service-light reset on a 330i, with the title naming both B48
+    and B46.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    engines:
+    - B46
+    - B48
+- id: bmw.3.g20.video-mastertech-brakes
+  title: How to replace front brake pads and reset brake light on 2019 and up BMW 330i (G20)
+  url: https://www.youtube.com/watch?v=spZrHD2TqyM
+  channel: Master Tech
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - brakes
+  - cbs
+  summary: Front pads on a 2019-up G20 330i, including the brake-pad warning reset.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    engines:
+    - B46
+    - B48
+    notes: 2019 and newer.
+- id: bmw.3.g20.video-redbeard-brakes
+  title: BMW 330i Front Brake Pads & Rotors Replacement | 2019–2025 G20 DIY
+  url: https://www.youtube.com/watch?v=47KO4ZxT4AI
+  channel: Red Beard Auto Hub
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - brakes
+  summary: Front pads and rotors on 2019-2025 G20 330i cars.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    notes: 2019-2025.
+- id: bmw.3.g20.video-brakeboss-rear
+  title: 2020 BMW 330i  Rear Brakes
+  url: https://www.youtube.com/watch?v=wWmAxyfIX_M
+  channel: Brake Boss Garage
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - brakes
+  summary: Rear brake service on a 2020 330i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    notes: 2020 330i.
+- id: bmw.3.g20.video-lush-brakes
+  title: BMW 430i & 330i Brake Pad Replacement (2019–2025) | Highly Detailed Footage
+  url: https://www.youtube.com/watch?v=o3bhkBApCNI
+  channel: lushm3
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - brakes
+  summary: Detailed pad replacement covering 2019-2025 330i and 430i cars.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    notes: 2019-2025. Also shows the related 430i.
+- id: bmw.3.g20.video-jason-oil
+  title: How to Change the Oil on a 2025 BMW 330i | DIY Oil Change
+  url: https://www.youtube.com/watch?v=api4oxB7jqo
+  channel: Jason Bimmer Repairs
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - oil-change
+  summary: Oil change on a 2025 330i, which is the later G20.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    engines:
+    - B46
+    - B48
+    notes: 2025 330i.
+- id: bmw.3.g20.video-b58-oil
+  title: BMW M340i/330i B58/B48 Oil Change 🔧 Quick DIY Maintenance
+  url: https://www.youtube.com/watch?v=2yjUX4HvbwE
+  channel: vykkk
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - oil-change
+  summary: Oil change shown for both the B58 M340i and the B48 330i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    engines:
+    - B48
+    - B58
+- id: bmw.3.g20.video-alper-oil
+  title: 'DIY | BMW 330i G20 Oil Change and Engine Air Filter Change | #g20alper #bmw #fyp #g20 #oilchange'
+  url: https://www.youtube.com/watch?v=v5xwVSCaVV0
+  channel: Alper’s Whip
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - oil-change
+  - air-filter
+  summary: G20 330i oil change and engine air filter.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    engines:
+    - B46
+    - B48
+- id: bmw.3.g20.video-blu-cabin
+  title: BMW G20/G21 Replace Cabin Air Filter 3 Series (2019-2023) 330 340
+  url: https://www.youtube.com/watch?v=TwCk2niE08s
+  channel: Blu-TSX
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - cabin-filter
+  summary: Cabin filter on G20 and G21 330 and 340 cars, 2019-2023.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    - G21
+    notes: 2019-2023.
+- id: bmw.3.g20.video-friendly-cabin
+  title: BMW G20 3 series Cabin Air Filter Replacement Complete Guide 2019+
+  url: https://www.youtube.com/watch?v=0XzEwl6eUnA
+  channel: Friendly Mechanic
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - cabin-filter
+  summary: Cabin-filter guide for the G20 from 2019 onward.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - G20
+    notes: 2019 and newer.
