@@ -8,13 +8,14 @@ The books are copyrighted BMW AG works. This folder keeps citations and the spec
 
 | Chassis | What is missing |
 | --- | --- |
-| E12 | No owner's manual, Driver's Guide, or Betriebsanleitung. Archive.org searches for an E12 owner's manual and for an E12 Betriebsanleitung returned nothing. A translated starting note names two lamps and is filed under vision-and-vin, not as a manual. |
-| E92, E93 | The US 10/08 book covers the sedan and the Sports Wagon (E90/E91). No coupe or convertible book was found. |
-| F31, F34 | Only a 2016 F30 sedan viewer was found. No Touring and no Gran Turismo book. |
-| F07, F11 | Only a VI/16 F10 sedan book was found. No Gran Turismo and no Touring book. |
-| G21, G31 | The VI/21 books are sedan only. No Touring book. |
-| G60, G61 | Archive.org search for a G60 owner's manual returned nothing. The US portal is VIN-gated and was not bulk-downloaded. |
-| Navigation, iDrive, quick reference as separate files | No supplement PDF was found. Where a quick reference exists, it is a section of the owner's manual. |
+| E12 | A 1977 Italian user's manual for the 518, 520, 525, and 528i is listed at bmw-club.cz. The PDF was not retrieved, and the index row has no part number. German paper handbooks from 1975 and 08/1976 are sold as print copies. Archive.org still has no E12 owner's manual. |
+| F11 | No 5 Series Touring handbook was found. |
+| G21 | No Touring owner's manual. The X/19 navigation handbook, part 01402914002, lists G20 and G21 together. |
+| G31 | No Touring handbook. A VI/18 file grouped by the host under G30/G31 is titled 5 Series Saloon, part 01402722603. |
+| G60 | No sedan handbook. The VI/24 file part 01405B491C1 is titled 5 Series Touring. |
+| Australia, Canada | No AU or CA handbook was identified on this pass. A Canadian French F30 part number, 01 40 2 608 634, is listed in the BMW ETK mirror at bmwfans.info and was not retrieved as a file. |
+
+Official BMW USA and Driver's Guide pages still ask for a VIN. They did not yield a per-model PDF.
 
 Year coverage is one or a few editions per chassis. It is not one official book for every model year and every market.
 
@@ -37,7 +38,7 @@ Year coverage is one or a few editions per chassis. It is not one official book 
 ## Tables the request asked for
 
 - Warning lamps. Headings and colors are in `datasets/vision-and-vin/vision/warning_lamp_icons.jsonl`. E12 has no lamp glossary. The F30 list is missing the page between 78 and 80. E30 and E28 headings are OCR.
-- Maintenance schedules. The books that were read describe the BMW Maintenance System or Condition Based Service and, for US cars, point to a separate Maintenance Booklet. Fixed-mileage charts were not in those chapters. The BMW USA MY2026 maintenance booklet URL is in `manuals.jsonl`. Its HEAD timed out, so its interval tables were not read. The E39 M5 book does state a 1,200 mile oil service for the manual transmission and differential, and several books state that the transmission fluid is a lifetime fill. Those statements are in `specs.jsonl`.
+- Maintenance schedules. Owner's manuals that were read describe Condition Based Service and point US cars to a separate booklet. The MY2026 booklet downloaded on 2026-11-25 (32 pages, 947,562 bytes). Interval rows for the 3 Series and 5 Series are in `specs.jsonl`: oil and filter at each oil service, microfilter and key battery about every 20,000 miles, air filter about every 30,000 miles, spark plugs about every 60,000 miles, oxygen sensor at 150,000 miles, and a 1,200 mile running-in service for the M5. Brake fluid stays on Condition Based Service with no fixed mileage in that row. The booklet PDF is not in the repository. The full task checklist for every model column was not copied.
 - Fluid capacities. Present for the books marked `specs_extracted` in `manuals.jsonl`. Missing for the E30 English scan, the E28 scan, the F30 viewer, the E39 2000 and 2003 US books, and the G20/G30 oil fill quantity.
 - Fuse charts. Locations and page numbers are stored where they were read. Amp ratings are printed as a diagram or published at www.bmw.com/fusecard. Neither chart was copied.
 - Bulb specs. Stored for E30 German, E36, one E46 book, E90, and the US E60 book. Other books were not given a bulb table on this pass.
