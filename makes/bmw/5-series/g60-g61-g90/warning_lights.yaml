@@ -1,0 +1,92 @@
+warning_lights:
+  - id: g60-parking-brake-set
+    name: Parking brake set
+    symbol_description: The control is called the (P) switch. The lamp shape is not described.
+    color: red
+    meaning: With the car stationary, a red cluster indicator means the parking brake is set.
+    severity: info
+    recommended_action: Release it in drive-ready state with the brake pedal pressed, or drive off so it releases.
+    applies_to:
+      generation: [G60]
+      years: ""
+      models: []
+      engines: []
+    source_ids: [g60-faq-parking-brake]
+  - id: g60-parking-brake-fault
+    name: Parking brake malfunction
+    symbol_description: not described
+    color: not stated
+    meaning: A Check Control message means the parking brake has failed or malfunctioned.
+    severity: stop_now
+    recommended_action: Secure the car so it cannot roll, then have the system checked.
+    applies_to:
+      generation: [G60]
+      years: ""
+      models: []
+      engines: []
+    source_ids: [g60-faq-parking-brake]
+  - id: g60-parking-brake-failed-sib
+    name: Parking brake failed
+    symbol_description: not described
+    color: not stated
+    meaning: On the affected build, the right electromechanical parking-brake actuator cannot be applied or released. The bulletin says the other side and the transmission lock still hold the car.
+    severity: service_soon
+    recommended_action: When parking, secure the car against rolling and have the right actuator replaced under the service action. G60 5 Series and i5 sedans built 20 November 2024 through 19 February 2025.
+    applies_to:
+      generation: [G60]
+      years: "2024-11-20 to 2025-02-19"
+      models: ["5 Series", i5]
+      engines: []
+    source_ids: [g60-nhtsa-parking-brake]
+  - id: g60-lane-green
+    name: Lane Departure Warning active
+    symbol_description: A car symbol with a line, as named in the FAQ title.
+    color: green
+    meaning: Steady green means the system is on, a lane boundary is detected, and warnings will be issued. Flashing green means it is steering.
+    severity: info
+    recommended_action: No repair is indicated by the green light. Turn the system off in Driving settings if the warnings are not wanted. The FAQ is Operating System 7 and 8 and does not name the 5 Series.
+    applies_to:
+      generation: [G60, G30]
+      years: ""
+      models: []
+      engines: []
+    source_ids: [g60-faq-lane]
+  - id: g60-lane-930
+    name: Lane Departure Warning, Check Control 930
+    symbol_description: not described
+    color: not stated
+    meaning: The bulletin says this Lane Departure Warning message appears too often because of camera limits.
+    severity: info
+    recommended_action: Clean the windshield at the camera, then have the camera diagnosed if it continues. The G60 sedan is one of the models in the bulletin.
+    applies_to:
+      generation: [G60]
+      years: ""
+      models: []
+      engines: []
+    source_ids: [g60-nhtsa-lane]
+  - id: g60-550e-hv
+    name: High-voltage system
+    symbol_description: not described
+    color: not stated
+    meaning: The quoted line says driving can continue. The bulletin ties the message to a sporadic power-electronics reset and says there is no operational problem pending a software update.
+    severity: service_soon
+    recommended_action: The bulletin tells roadside assistance to disconnect the charging cable, let the car sleep, and restart. The repair is a software update. Listed for the G60 550e xDrive. The i5 is not in that bulletin.
+    applies_to:
+      generation: [G60]
+      years: ""
+      models: ["550e"]
+      engines: []
+    source_ids: [g60-nhtsa-hv]
+  - id: g60-charge-socket
+    name: Charging-socket status light
+    symbol_description: An LED at the charging socket, not a cluster icon.
+    color: "orange while initializing; blue flashing while charging; solid blue when paused or scheduled; green when full; red flashing for an error or a badly connected plug"
+    meaning: Red flashing means charging did not start correctly or the plug is incorrectly connected. The other colors are normal states.
+    severity: service_soon
+    recommended_action: Unplug the car and the wall plug, wait at least five seconds, reconnect, and see a BMW center if the red fault light continues. The 2024 i5 FAQ confirms a socket light but does not list these colors. The color list is the general BMW charging FAQ.
+    applies_to:
+      generation: [G60]
+      years: "2024"
+      models: [i5, "530e", "550e"]
+      engines: []
+    source_ids: [g60-faq-charge-colors, g60-faq-charge-fault, g60-faq-i5-socket]

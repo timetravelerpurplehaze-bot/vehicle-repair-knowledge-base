@@ -1,0 +1,57 @@
+sources:
+  - id: e12-classic
+    title: BMW 5 Series Sedan (E12)
+    url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1353-1.bmw-5-series-sedan-e12.html
+    publisher: BMW Group Classic
+    type: spec_sheet
+    applies_to:
+      generation: [E12]
+      years: "1972-1981"
+      models: []
+      engines: []
+    tier: oem
+    access: free
+    license_note: BMW Group page. Cite the production dates and the sedan description. Do not copy the page.
+    verified_at: "2026-11-25"
+  - id: e12-history-2010
+    title: Five Times Around. History of the BMW 5 Series.
+    url: https://newsroom.bmwgroup.com/global/five-times-around-history-of-the-bmw-5-series/
+    publisher: BMW Group
+    type: press_kit
+    applies_to:
+      generation: [E12, E28, E34, E39, E60]
+      years: "1972-2008"
+      models: ["520", "520i", "525", M535i]
+      engines: []
+    tier: oem
+    access: free
+    license_note: April 2010 BMW Group history. The E12 code is not printed. Use it for the 1972 launch figures only.
+    verified_at: "2026-11-25"
+  - id: e12-classic-parts
+    title: Spare Parts for your Classic BMW.
+    url: https://www.bmwgroup-classic.com/en/offers-and-services/bmw-classic-reproductions.html
+    publisher: BMW Group Classic
+    type: parts_catalog
+    applies_to:
+      generation: [E12, E28, E34]
+      years: "1972-1996"
+      models: ["518", "518i", "520", "520i", "525", "528", "528i", "530i", "535i"]
+      engines: []
+    tier: oem
+    access: free
+    license_note: Official reproduction-parts page. The E12 section names those models for summer 1972 to mid-1981.
+    verified_at: "2026-11-25"
+  - id: e12-realoem
+    title: RealOEM BMW parts catalog, model select
+    url: https://www.realoem.com/bmw/enUS/select
+    publisher: RealOEM
+    type: parts_catalog
+    applies_to:
+      generation: [E12]
+      years: ""
+      models: []
+      engines: []
+    tier: specialist
+    access: free
+    license_note: Third-party index of BMW parts diagrams. Older chassis sit in the Classic section. Diagrams are for identification, not a license to republish.
+    verified_at: "2026-11-25"

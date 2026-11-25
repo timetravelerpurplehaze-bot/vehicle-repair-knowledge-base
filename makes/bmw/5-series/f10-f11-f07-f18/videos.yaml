@@ -1,0 +1,155 @@
+videos:
+  - id: f10-n63-oil
+    title: BMW 5-Series Engine Oil & Filter Replacement DIY (2011-2018 BMW F10 550i, F06, F12, F13 650i, N63TU)
+    url: https://www.youtube.com/watch?v=6gMe5Hsqmn4
+    channel: FCP Euro
+    duration: "12:00"
+    applies_to:
+      generation: [F10, F06, F12, F13]
+      years: "2011-2018"
+      models: ["550i"]
+      engines: [N63TU]
+    procedure_tags: [oil_service]
+    tier: specialist
+    trust_rationale: FCP Euro oil-and-filter DIY titled for the F10 550i N63TU. The 2018 end date in the title runs past the F10 sedan’s usual end, so check the chassis.
+    verified_at: "2026-11-25"
+  - id: f10-n55-oil
+    title: BMW Oil Change DIY | N55 Engine (135i, 335i, 535i)
+    url: https://www.youtube.com/watch?v=P0a1IF4jHFg
+    channel: ECS Tuning
+    duration: "5:57"
+    applies_to:
+      generation: [F10]
+      years: ""
+      models: ["535i"]
+      engines: [N55]
+    procedure_tags: [oil_service]
+    tier: specialist
+    trust_rationale: ECS Tuning N55 oil change. The title includes the 535i and does not print F10. FCP’s N55 guide is the written source that names F10/F11/F07.
+    verified_at: "2026-11-25"
+  - id: f10-front-brakes
+    title: BMW 550i Front Brake Pad & Rotor Replacement DIY (2011-2016 BMW F10 550i, F12 650i, Gran Coupe)
+    url: https://www.youtube.com/watch?v=F44eUe_8jTE
+    channel: FCP Euro
+    duration: "23:20"
+    applies_to:
+      generation: [F10]
+      years: "2011-2016"
+      models: ["550i"]
+      engines: [N63]
+    procedure_tags: [brakes]
+    tier: specialist
+    trust_rationale: FCP Euro front pad and rotor DIY titled for the F10 550i.
+    verified_at: "2026-11-25"
+  - id: f10-rear-brakes
+    title: BMW 5-Series Rear Brake Pad & Rotor Replacement DIY (2011-2018 BMW F10 550i, F06, F12, F13 650i)
+    url: https://www.youtube.com/watch?v=M5e_po2mx7g
+    channel: FCP Euro
+    duration: "16:41"
+    applies_to:
+      generation: [F10]
+      years: "2011-2018"
+      models: ["550i"]
+      engines: [N63]
+    procedure_tags: [brakes]
+    tier: specialist
+    trust_rationale: FCP Euro rear brake DIY on the same F10 550i family as the front-brake film.
+    verified_at: "2026-11-25"
+  - id: f10-coils
+    title: F10 BMW 550i Ignition Coil & Spark Plug Replacement DIY (2011-2016 BMW F10 550i, M5)
+    url: https://www.youtube.com/watch?v=PyBfiOztX1c
+    channel: FCP Euro
+    duration: "12:59"
+    applies_to:
+      generation: [F10]
+      years: "2011-2016"
+      models: ["550i", M5]
+      engines: [N63, S63]
+    procedure_tags: [spark_plugs, ignition_coils]
+    tier: specialist
+    trust_rationale: FCP Euro coil and plug film that names the F10 550i and the M5. The two engines are not identical, so the title’s M5 claim needs a parts check.
+    verified_at: "2026-11-25"
+  - id: f10-cabin
+    title: BMW 535i Cabin Air Filter Replacement DIY (2010-2016 BMW F10 5-Series 535i, 550i, M5)
+    url: https://www.youtube.com/watch?v=xZ6Nx3g_aY0
+    channel: FCP Euro
+    duration: "8:41"
+    applies_to:
+      generation: [F10]
+      years: "2010-2016"
+      models: ["535i", "550i", M5]
+      engines: []
+    procedure_tags: [cabin_filter]
+    tier: specialist
+    trust_rationale: FCP Euro cabin-filter DIY that names the F10 535i, 550i, and M5.
+    verified_at: "2026-11-25"
+  - id: f10-n55-vcg
+    title: "Replace a BMW Valve Cover Gasket | N55 Engine  - 335i/435i/535i/x1/x3/x5/x6 + more | DIY ECS Tuning"
+    url: https://www.youtube.com/watch?v=vaSh88bV5CA
+    channel: ECS Tuning
+    duration: "35:38"
+    applies_to:
+      generation: [F10]
+      years: ""
+      models: ["535i"]
+      engines: [N55]
+    procedure_tags: [valve_cover_gasket]
+    tier: specialist
+    trust_rationale: ECS Tuning N55 valve-cover gasket DIY. The title lists the 535i and does not print F10.
+    verified_at: "2026-11-25"
+  - id: f10-n20-valvetronic
+    title: BMW N20 Valvetronic Actuator Replacement DIY (2012-2018 BMW F30 328i, F10 528i)
+    url: https://www.youtube.com/watch?v=CeiAcquJNiA
+    channel: FCP Euro
+    duration: "1:00:29"
+    applies_to:
+      generation: [F10, F30]
+      years: "2012-2018"
+      models: ["528i", "328i"]
+      engines: [N20]
+    procedure_tags: [valvetronic, vanos]
+    tier: specialist
+    trust_rationale: FCP Euro Valvetronic actuator replacement that names the F10 528i. The tag vanos is the related cam-timing system, not a claim that the actuator is a VANOS solenoid.
+    verified_at: "2026-11-25"
+  - id: f11-air-suspension
+    title: How To Change Air Suspension Under 1 Hour On BMW F11 [DIY]
+    url: https://www.youtube.com/watch?v=ng05xcdweAo
+    channel: MiroGT
+    duration: "11:39"
+    applies_to:
+      generation: [F11]
+      years: ""
+      models: []
+      engines: []
+    procedure_tags: [air_suspension]
+    tier: community
+    trust_rationale: The title is an F11 air-suspension replacement and claims under one hour. The channel is not FCP Euro, Pelican, or ECS. No factory procedure was found to check it against. The F07 is not in the title.
+    verified_at: "2026-11-25"
+  - id: f10-battery-registration
+    title: How to Change, Install, and REGISTER a BMW Battery with My Carly (BMW F30, F15, F25, and more!)
+    url: https://www.youtube.com/watch?v=6xncAmV_vEE
+    channel: Kies Motorsports
+    duration: "11:06"
+    applies_to:
+      generation: [F30, F15, F25]
+      years: ""
+      models: []
+      engines: []
+    procedure_tags: [battery_registration]
+    tier: specialist
+    trust_rationale: Kies Motorsports shows BMW battery registration with My Carly. The cars in the title are not 5 Series. The F10 uses the same registration idea, and the NHTSA bulletin names the ISTA test plan. Do not copy the scan-tool clicks onto an F10 without confirming the menu.
+    verified_at: "2026-11-25"
+  - id: f10-service-reset
+    title: How To Reset A BMW Service Light Without An OBDII Scanner
+    url: https://www.youtube.com/watch?v=pTpXFt-yCII
+    channel: FCP Euro
+    duration: "4:41"
+    applies_to:
+      generation: []
+      years: ""
+      models: []
+      engines: []
+    procedure_tags: [cbs_reset]
+    tier: specialist
+    trust_rationale: FCP Euro service-light reset with no chassis in the title. Included only as a generic CBS-reset reference. It may not match every F10 iDrive.
+    verified_at: "2026-11-25"

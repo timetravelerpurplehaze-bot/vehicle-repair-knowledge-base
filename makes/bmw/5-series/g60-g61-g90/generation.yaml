@@ -1,0 +1,100 @@
+chassis_codes:
+  - G60
+  - G61
+  - G90
+  - G99
+name: BMW 5 Series (G60 sedan, G61 Touring, i5) and G90/G99 M5
+years:
+  start: "2023-10"
+  end: null
+  notes: >-
+    Mexico PressClub, 24 May 2023: global market launch of the new 5 Series
+    sedan begins October 2023, built at Dingolfing. The English Super Bowl
+    release calls it the eighth generation and the first 5 Series with a fully
+    electric drivetrain, sold as the i5. The letters G60 and G61 were not
+    printed on the English pages opened here. The Italy price-list page prints
+    BMW M5 (G90) and BMW M5 Touring (G99).
+body_styles:
+  - name: Sedan
+    notes: "Launch body, October 2023. Mexico press, versus the previous sedan: length 5,060 mm, width 1,900 mm, height 1,515 mm, wheelbase 2,995 mm."
+  - name: Touring
+    notes: "Slovak PressClub attachment: sixth generation of the 5 Series Touring in that text’s counting, market start in Germany and other markets in May 2024 and further markets in June 2024. Same length and wheelbase as the sedan figures above. Boot 570 to 1,700 litres. The attachment does not print G61."
+  - name: i5 sedan and i5 Touring
+    notes: "Electric 5 Series, not a separate chassis on the pages opened. Built on the same Dingolfing line as the combustion and plug-in cars."
+model_variants:
+  - name: i5 eDrive40
+    years: "from October 2023"
+    engines: [eDrive]
+    body_styles: [Sedan, Touring]
+    notes: >-
+      Mexico sedan launch: rear drive, 250 kW/340 hp, up to 430 Nm with Sport
+      Boost or Launch Control, 0–100 km/h in 6.0 s, 193 km/h. Touring attachment:
+      0–100 km/h in 6.1 s. Usable battery 81.2 kWh. AC 11 kW standard, 22 kW
+      optional, DC up to 205 kW. WLTP consumption on the golf-event release:
+      18.9–15.9 kWh/100 km, range 497–582 km.
+  - name: i5 M60 xDrive
+    years: "from October 2023"
+    engines: [eDrive]
+    body_styles: [Sedan, Touring]
+    notes: >-
+      Mexico sedan: up to 442 kW/601 hp, front and rear drive units, up to 820 Nm
+      with M Sport Boost or M Launch Control, 0–100 km/h in 3.8 s, 230 km/h.
+      Touring: 0–100 km/h in 3.9 s. Same 81.2 kWh battery and charging rates.
+      Super Bowl release WLTP: 20.6–18.2 kWh/100 km, range 455–516 km.
+  - name: "520d / 520d xDrive Touring"
+    years: "from May 2024"
+    engines: []
+    body_styles: [Touring]
+    notes: "Slovak attachment: 48-volt mild hybrid, eight-speed Steptronic, 145 kW/197 hp, 400 Nm. An inline-six diesel plus 530e and 530e xDrive are promised for summer 2024 on that page. Engine codes are not printed."
+  - name: "550e xDrive"
+    years: "G60 sedan in SIB 61 03 26"
+    engines: []
+    body_styles: [Sedan]
+    notes: "NHTSA-hosted BMW bulletin for a high-voltage Check Control message after a power-electronics reset. The i5 is not in that model list. Power and battery figures are not in the bulletin extract used here."
+  - name: M5
+    years: "seventh M5 generation, on sale in Mexico; price list from 2026 production"
+    engines: []
+    body_styles: [Sedan]
+    notes: >-
+      Mexico press: seventh-generation M5, first M5 plug-in hybrid, 4.4-litre V8
+      plus an electric motor, 727 hp and 1,000 Nm system output, 0–100 km/h in
+      3.5 s, eight-speed M Steptronic, M xDrive. V8 585 hp and 750 Nm, to 7,200 rpm.
+      Electric motor 197 hp, effective 450 Nm at the transmission input. Usable
+      battery 18.6 kWh, WLTP electric range 67–69 km, AC up to 7.4 kW on that page.
+      Italy price list prints the code G90. The engine code S68 is not printed.
+  - name: M5 Touring
+    years: "public unveil August 2024, market launch November 2024"
+    engines: []
+    body_styles: [Touring]
+    notes: >-
+      English M5 Touring attachment: M Hybrid, system 535 kW/727 hp and 1,000 Nm,
+      0–100 km/h in 3.6 s, electric range up to 67 km, AC up to 11 kW, empty to
+      full in 2 hours 15 minutes, load space up to 1,630 litres. Built at
+      Dingolfing with the M5 sedan. Italy price list prints G99. The 11 kW
+      Touring charge rate and the 7.4 kW Mexico sedan rate are different pages
+      and are not reconciled here.
+engine_codes:
+  - code: eDrive fifth generation
+    notes: "UK i5 winter-test release: fifth-generation BMW eDrive, further upgraded for the i5. No motor code, battery chemistry, or chassis code on that page."
+  - code: "4.4-litre V8 M TwinPower Turbo"
+    notes: "G90/G99 M5. Pages print displacement class, 585 hp, and 750 Nm. They do not print S68. Left unnamed rather than guessed."
+transmissions:
+  - name: eight-speed Steptronic
+    type: automatic
+    notes: "520d Touring mild hybrid, Slovak attachment."
+  - name: eight-speed M Steptronic
+    type: automatic
+    notes: "M5 sedan and Touring. The electric motor is described in the transmission on the Touring attachment."
+xdrive:
+  available: true
+  notes: >-
+    i5 M60 xDrive, 520d xDrive Touring, 550e xDrive, and M5 M xDrive are
+    all-wheel drive on the pages above. i5 eDrive40 is rear-wheel drive.
+    M xDrive on the new M5 includes 4WD Sport and a 2WD mode with DSC off,
+    on the Mexico sedan page.
+market_notes:
+  - "Powertrains are market-specific. The Mexico launch text says electric cars worldwide, and petrol, diesel with 48-volt mild hybrid, and plug-in hybrids depending on market. Mexico’s own launch list was only i5 eDrive40 and i5 M60 xDrive."
+  - "Highway Assistant, hands-free up to 85 mph where conditions and speed limits allow, is described on the US Super Bowl release for the eighth-generation 5 Series."
+  - "Dingolfing builds the car and, for the i5, the electric motors and high-voltage batteries."
+  - "No G60/i5 mechanical repair article from FCP Euro, Pelican, or a named specialist was found. Public material is press, owner FAQ, and NHTSA service bulletins."
+  - "S68 is not catalogued. No opened page printed that code."

@@ -1,0 +1,71 @@
+videos:
+  - id: e60-550-vcg
+    title: BMW E60 550i Valve Cover Gasket DIY (Part 1)
+    url: https://www.youtube.com/watch?v=iZV-pParUNA
+    channel: ShopLifeTV
+    duration: "10:31"
+    applies_to:
+      generation: [E60]
+      years: ""
+      models: ["550i"]
+      engines: [N62]
+    procedure_tags: [valve_cover_gasket]
+    tier: specialist
+    trust_rationale: ShopLifeTV multi-part valve-cover job titled for the E60 550i. Part 1 is not the whole repair.
+    verified_at: "2026-11-25"
+  - id: e60-n54-ofhg
+    title: BMW N54 Oil Filter Housing Gasket E90/E60/335i/E92
+    url: https://www.youtube.com/watch?v=KYW3uId-IIM
+    channel: ShopLifeTV
+    duration: "20:05"
+    applies_to:
+      generation: [E60, E90, E92]
+      years: ""
+      models: ["535i"]
+      engines: [N54]
+    procedure_tags: [oil_filter_housing_gasket]
+    tier: specialist
+    trust_rationale: ShopLifeTV housing-gasket DIY that names the E60 among N54 chassis. The E60 535i is the N54 car in Bentley’s list.
+    verified_at: "2026-11-25"
+  - id: e60-6hp19
+    title: BMW 6HP19 Transmission Service - Prolong Your Transmission's Life (325, 328, 335, 525, 530, 740)
+    url: https://www.youtube.com/watch?v=5yRPO79meqQ
+    channel: FCP Euro
+    duration: "15:18"
+    applies_to:
+      generation: [E60]
+      years: ""
+      models: ["525", "530"]
+      engines: []
+    procedure_tags: [zf_fluid_service]
+    tier: specialist
+    trust_rationale: FCP Euro ZF 6HP19 service. The title lists 525 and 530, which matches the E60 cars that use GA6HP19Z. It also lists 3 Series and 7 Series, so the pan shape has to match the car.
+    verified_at: "2026-11-25"
+  - id: e60-zf-sleeves
+    title: How To Change ZF BMW Transmission Mechatronic Sleeves + Fluid/Filter
+    url: https://www.youtube.com/watch?v=2g-5uY_P7uA
+    channel: ShopLifeTV
+    duration: "20:33"
+    applies_to:
+      generation: [E60]
+      years: ""
+      models: []
+      engines: []
+    procedure_tags: [zf_fluid_service, mechatronic_sleeve]
+    tier: specialist
+    trust_rationale: ShopLifeTV ZF sleeve, fluid, and filter service. The title does not name a chassis. Use it only after the transmission code is confirmed as a ZF 6HP.
+    verified_at: "2026-11-25"
+  - id: e60-m54-vanos-shared
+    title: BMW E46 M54 Vanos Seals & Rattle Kit Replacement DIY
+    url: https://www.youtube.com/watch?v=gHuAtmxQRCE
+    channel: ShopLifeTV
+    duration: "31:27"
+    applies_to:
+      generation: [E46]
+      years: ""
+      models: []
+      engines: [M54]
+    procedure_tags: [vanos]
+    tier: specialist
+    trust_rationale: Filmed on an E46, not an E60. Catalogued because the early E60 525i and 530i use the same M54 and no E60-titled VANOS seal video was found from these channels.
+    verified_at: "2026-11-25"

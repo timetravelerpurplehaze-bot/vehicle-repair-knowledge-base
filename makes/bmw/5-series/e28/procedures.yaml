@@ -1,0 +1,21 @@
+procedures:
+  - id: e28-oil-service
+    name: Engine oil and filter service, M30
+    system: lubrication
+    difficulty: beginner
+    est_time: "9:23 video runtime; labor time is not stated"
+    tools: []
+    torque_specs: []
+    steps_summary: >-
+      BIMMER ZEIT’s video shows an oil and filter change on the E28 M30 in the
+      533i, 535i, and 535is. A written public torque for the drain plug was not
+      found. Bentley’s E28 service manual is the paid source for the factory
+      procedure and for the oil-service indicator reset. Do not reuse a crush
+      washer, and do not treat the video runtime as the book time.
+    source_ids: [e28-bentley]
+    video_ids: [e28-m30-oil]
+    applies_to:
+      generation: [E28]
+      years: "1982-1988"
+      models: ["533i", "535i", "535is"]
+      engines: [M30, B32, B34]

@@ -1,0 +1,113 @@
+sources:
+  - id: e34-classic
+    title: BMW 5 Series (E34)
+    url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-10-0.bmw-5-series-e34.html
+    publisher: BMW Group Classic
+    type: spec_sheet
+    applies_to:
+      generation: [E34]
+      years: "1987-1996"
+      models: []
+      engines: []
+    tier: oem
+    access: free
+    license_note: BMW Group Classic. Source for body styles, drivetrains, and production dates.
+    verified_at: "2026-11-25"
+  - id: e34-m5-315
+    title: BMW M5 (E34), 315 hp
+    url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-242-1.bmw-m5-e34-315-hp.html
+    publisher: BMW Group Classic
+    type: spec_sheet
+    applies_to:
+      generation: [E34]
+      years: "1988-1993"
+      models: [M5]
+      engines: [S38B36]
+    tier: oem
+    access: free
+    license_note: BMW Group Classic specification for the 3.5-litre M5.
+    verified_at: "2026-11-25"
+  - id: e34-m5-340
+    title: BMW M5 (E34), 340 hp
+    url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1525-1.bmw-m5-e34-340-hp.html
+    publisher: BMW Group Classic
+    type: spec_sheet
+    applies_to:
+      generation: [E34]
+      years: "1991-1995"
+      models: [M5]
+      engines: [S38B38]
+    tier: oem
+    access: free
+    license_note: BMW Group Classic specification for the 3.8-litre M5.
+    verified_at: "2026-11-25"
+  - id: e34-history-2010
+    title: Five Times Around. History of the BMW 5 Series.
+    url: https://newsroom.bmwgroup.com/global/five-times-around-history-of-the-bmw-5-series/
+    publisher: BMW Group
+    type: press_kit
+    applies_to:
+      generation: [E34]
+      years: "1988-1996"
+      models: ["520i", "525i", "530i", "535i", "524td", "518i", "540i", M5]
+      engines: []
+    tier: oem
+    access: free
+    license_note: Does not print the E34 code. Source for Touring, all-wheel drive, and the V8 introduction year.
+    verified_at: "2026-11-25"
+  - id: e34-bentley
+    title: "BMW 5 Series (E34) Service Manual: 1989–1995"
+    url: https://bentleypubs.com/product/b595/
+    publisher: Bentley Publishers
+    type: repair_manual
+    applies_to:
+      generation: [E34]
+      years: "1989-1995"
+      models: ["525i", "530i", "535i", "540i"]
+      engines: [M20, M50, M50TU, M30, M60]
+    tier: professional_publisher
+    access: paid
+    license_note: Paid manual. The product page says the book contains tightening torques. Those values are not printed on the page.
+    verified_at: "2026-11-25"
+  - id: e34-haynes-81-91
+    title: BMW 3- & 5-Series Petrol (81 - 91) Haynes Repair Manual
+    url: https://us.haynes.com/products/bmw-3-5-series-petrol-81-91-haynes-repair-manual
+    publisher: Haynes
+    type: repair_manual
+    applies_to:
+      generation: [E34]
+      years: "1988-1991"
+      models: ["518i", "520i", "525i", "530i", "535i"]
+      engines: []
+    tier: professional_publisher
+    access: paid
+    license_note: Early E34 only. Excludes DOHC, V8, diesel, and all-wheel drive.
+    verified_at: "2026-11-25"
+  - id: e34-bimmerforums
+    title: "Forum: 5 Series (E28, E34, E39, E60, E61, F10, G30)"
+    url: https://www.bimmerforums.com/forum/forumdisplay.php?31-5-Series-(E28-E34-E39-E60-E61-F10-G30)
+    publisher: Bimmerforums
+    type: forum
+    applies_to:
+      generation: [E34]
+      years: "1988-1996"
+      models: []
+      engines: []
+    tier: community
+    access: free
+    license_note: Community forum index. The E34 section is 1988–1996.
+    verified_at: "2026-11-25"
+  - id: e34-realoem
+    title: RealOEM BMW parts catalog, model select
+    url: https://www.realoem.com/bmw/enUS/select
+    publisher: RealOEM
+    type: parts_catalog
+    applies_to:
+      generation: [E34]
+      years: ""
+      models: []
+      engines: []
+    tier: specialist
+    access: free
+    license_note: Parts diagrams. Select the Classic E34 catalog rather than guessing a vehicle id.
+    verified_at: "2026-11-25"

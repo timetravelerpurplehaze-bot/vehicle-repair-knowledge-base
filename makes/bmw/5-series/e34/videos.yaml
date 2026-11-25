@@ -1,0 +1,15 @@
+videos:
+  - id: e34-m5-inspection
+    title: "Adventurous BMW E34 M5 Inspection & Drive @mgcharoudin"
+    url: https://www.youtube.com/watch?v=IXTzDduRXbM
+    channel: M539 Restorations
+    duration: "33:44"
+    applies_to:
+      generation: [E34]
+      years: ""
+      models: [M5]
+      engines: [S38]
+    procedure_tags: [inspection]
+    tier: specialist
+    trust_rationale: M539 Restorations is a known BMW shop channel. This film is an inspection and drive of an E34 M5, not a single repair procedure.
+    verified_at: "2026-11-25"

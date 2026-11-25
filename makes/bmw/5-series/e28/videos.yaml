@@ -1,0 +1,15 @@
+videos:
+  - id: e28-m30-oil
+    title: How to Change the Oil and Filter in an E28 BMW M30 533i 535i 535is
+    url: https://www.youtube.com/watch?v=8aLSbbrgWxs
+    channel: BIMMER ZEIT
+    duration: "9:23"
+    applies_to:
+      generation: [E28]
+      years: ""
+      models: ["533i", "535i", "535is"]
+      engines: [M30]
+    procedure_tags: [oil_service]
+    tier: community
+    trust_rationale: The title names the E28 and the M30 533i, 535i, and 535is. The channel is a small specialist rather than FCP Euro or Pelican. No text torque was captured from the video.
+    verified_at: "2026-11-25"

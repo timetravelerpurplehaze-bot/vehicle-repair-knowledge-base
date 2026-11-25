@@ -1,0 +1,53 @@
+chassis_codes:
+  - E12
+name: BMW 5 Series (E12)
+years:
+  start: "1972-06"
+  end: "1981-07"
+  notes: >-
+    BMW Group Classic dates E12 sedan production 06/1972–07/1981 and calls it
+    the first 5 Series, successor to the New Class. The April 2010 BMW Group
+    history does not print the E12 code. It dates the debut to the 1972
+    Frankfurt show and says the first generation sold almost 700,000 units.
+body_styles:
+  - name: Sedan
+    notes: Four-door sedan. Classic notes a minor visual change for model year 1977. Paul Bracq design with double headlamps.
+model_variants:
+  - name: "520"
+    years: "1972 debut"
+    engines: []
+    body_styles: [Sedan]
+    notes: "April 2010 BMW history: four-cylinder, 115 hp, shown at Frankfurt 1972. Engine code is not printed."
+  - name: "520i"
+    years: "1972 debut"
+    engines: []
+    body_styles: [Sedan]
+    notes: "April 2010 BMW history: four-cylinder, 130 hp. Engine code is not printed."
+  - name: "525"
+    years: "second year of production"
+    engines: []
+    body_styles: [Sedan]
+    notes: "April 2010 BMW history: first six-cylinder in the line, 145 hp. Engine code is not printed."
+  - name: M535i
+    years: "1980"
+    engines: []
+    body_styles: [Sedan]
+    notes: "April 2010 BMW history: 160 kW/218 hp six-cylinder, presented by BMW Motorsport."
+  - name: "518 / 518i / 528 / 528i / 530i / 535i"
+    years: "summer 1972 to mid-1981, as grouped by BMW Group Classic reproductions"
+    engines: []
+    body_styles: [Sedan]
+    notes: >-
+      Named together on the BMW Group Classic reproductions page for the E12.
+      That page does not assign an engine code or power figure to each name.
+engine_codes: []
+transmissions: []
+xdrive:
+  available: false
+  notes: >-
+    No all-wheel-drive system is described for the E12 on the Classic page or
+    the 2010 history. The xDrive name is not used.
+market_notes:
+  - "Classic leaves displacement, output, and engine type blank on the E12 model page. Do not fill those blanks from memory."
+  - "A hydrogen test car based on the first-generation 5 Series is mentioned for 1976 in the April 2010 history. It is a research vehicle, not a series model."
+  - "No public repair procedure with printed torque values was found for the E12 in this pass. Parts identification is the practical public source."

@@ -1,0 +1,165 @@
+procedures:
+  - id: e39-oil-service
+    name: Engine oil and filter
+    system: lubrication
+    difficulty: beginner
+    est_time: "1 hour, as printed by Pelican"
+    tools:
+      - 36 mm socket
+      - 17 mm wrench
+      - Phillips and flat-blade screwdrivers
+      - drain pan of at least 10 liters
+      - torque wrench
+    torque_specs:
+      - component: oil drain plug
+        value: "25 Nm (18 ft-lb), with a new sealing washer"
+        source_id: e39-pelican-oil
+      - component: oil filter cover
+        value: "25 Nm (18 ft-lb), with a new cover O-ring"
+        source_id: e39-pelican-oil
+    steps_summary: >-
+      Work on a slightly warm engine. Loosen the filter cap first so the oil
+      sitting in the housing drains back into the sump, or about a litre stays
+      behind. Support the car, drain the sump, and fit the plug with a new
+      washer. Fit a new filter and cover O-ring. Pelican prints 6.5 litres for
+      the six-cylinder and 7.5 litres for the eight-cylinder. Start the engine,
+      wait for the oil warning to go out, shut it off, and check the dipstick
+      and for leaks. The article’s own interval suggestion is 5,000 miles. The
+      owner’s manual is the specification for which oil grade to pour.
+    source_ids: [e39-pelican-oil]
+    video_ids: [e39-m5-oil]
+    applies_to:
+      generation: [E39]
+      years: "1997-2003"
+      models: ["525i", "528i", "530i", "540i"]
+      engines: []
+  - id: e39-coolant-bleed
+    name: Cooling system fill and bleed
+    system: cooling
+    difficulty: intermediate
+    est_time: not stated
+    tools: []
+    torque_specs: []
+    steps_summary: >-
+      Pelican’s E39 article is the fill-and-bleed job after the cooling system
+      has been opened, for the six-cylinder and the V8. The procedure text does
+      not print a fill volume or a fastener torque. It does say BMW’s coolant
+      interval on that page is every two to four years. A comment on the page
+      that mentions “about 10 liters” is a staff reply to one question, not the
+      procedure specification, so it is not used here. The expansion-tank and
+      radiator videos are the M5 S62, which is outside the Pelican article’s
+      525i–540i list.
+    source_ids: [e39-pelican-coolant]
+    video_ids: [e39-m5-tank, e39-m5-radiator]
+    applies_to:
+      generation: [E39]
+      years: "1997-2003"
+      models: ["525i", "528i", "530i", "540i", M5]
+      engines: [S62B50]
+  - id: e39-valve-cover
+    name: Valve cover gasket
+    system: engine
+    difficulty: intermediate
+    est_time: "about 25 minutes of video on the 528i; book time is not stated"
+    tools: []
+    torque_specs: []
+    steps_summary: >-
+      Oil at the valve cover, a burning-oil smell, and a cracked cover that
+      leans out the intake are the reasons FCP Euro gives for doing the E39
+      528i cover together with the gasket. Pelican’s article covers the
+      six-cylinder and the 540i and says to use sealant at the VANOS seam on
+      the six-cylinder. Neither opened article prints a cover-bolt torque. A
+      reader comment that says 10 Nm is not the article. Confirm whether the
+      car is single VANOS or double VANOS before ordering the gasket. The M5
+      S62 is not this job.
+    source_ids: [e39-pelican-vcg, e39-fcp-vcg, e39-pelican-dme]
+    video_ids: [e39-528-vcg, e39-m54-vcg]
+    applies_to:
+      generation: [E39]
+      years: "1997-2003"
+      models: ["525i", "528i", "530i", "540i"]
+      engines: [M52, M52TU, M54, M62]
+  - id: e39-540-filter-housing
+    name: V8 oil-filter housing and lines
+    system: lubrication
+    difficulty: intermediate
+    est_time: not stated
+    tools: []
+    torque_specs: []
+    steps_summary: >-
+      On the 540i the filter housing is remote, on the inner fender, and the
+      lines and their O-rings are part of the leak path. Pelican’s article is
+      limited to the 1997–2003 540i sedan and wagon. The opened page does not
+      print a torque. The short Pelican video shows the same housing. This is
+      not the later N52, N20, or B58 housing job, which bolts to the front of
+      the block.
+    source_ids: [e39-pelican-ofh]
+    video_ids: [e39-540-ofh]
+    applies_to:
+      generation: [E39]
+      years: "1997-2003"
+      models: ["540i"]
+      engines: [M62, M62TU]
+  - id: e39-brake-bleed
+    name: Brake fluid flush
+    system: brakes
+    difficulty: intermediate
+    est_time: not stated
+    tools: []
+    torque_specs: []
+    steps_summary: >-
+      Pelican says BMW’s flush interval on this car is every two years and
+      gives the bleed order as right rear, left rear, right front, left front.
+      No bleeder torque is printed. A staff reply that two pints is enough for
+      one 540i is not a capacity specification. The pad-replacement video is
+      the companion job. The E39 M5 master-cylinder video is a separate, larger
+      repair and is not the routine flush.
+    source_ids: [e39-pelican-brakes]
+    video_ids: [e39-bleed, e39-pads]
+    applies_to:
+      generation: [E39]
+      years: "1997-2003"
+      models: ["525i", "528i", "530i", "540i"]
+      engines: []
+  - id: e39-window-regulator
+    name: Front window regulator
+    system: body
+    difficulty: intermediate
+    est_time: not stated
+    tools: []
+    torque_specs: []
+    steps_summary: >-
+      The front regulator and motor come out through the door card. Pelican’s
+      article calls out the vapor barrier and the side airbag in the door, so
+      the battery should be handled the way that article shows before the
+      airbag connector is touched. No fastener torque is printed on the opened
+      page. The job is a common E39 failure and the video title includes the M5.
+    source_ids: [e39-pelican-window]
+    video_ids: [e39-window]
+    applies_to:
+      generation: [E39]
+      years: "1997-2003"
+      models: ["525i", "528i", "530i", "540i", M5]
+      engines: []
+  - id: e39-identify-vanos
+    name: Identify single VANOS versus double VANOS
+    system: engine
+    difficulty: beginner
+    est_time: not stated
+    tools: []
+    torque_specs: []
+    steps_summary: >-
+      Pelican’s engine-management article is the lookup for which E39 six uses
+      single VANOS and which uses double VANOS, and it pairs M52, M52 TU, M54,
+      M62, and M62 TU with Siemens MS 41.1, MS 42.0, MS 43.0 and Bosch M5.2,
+      M5.2.1, and ME7.2. It also prints a high-pressure fuel figure of about
+      3.5 bar (50 psi). A full VANOS seal rebuild with torques was not found
+      on an E39-specific page. The one-minute M5 clip is the S62 pressure
+      accumulator, which is a different part from the M54 VANOS unit.
+    source_ids: [e39-pelican-dme, e39-bentley]
+    video_ids: [e39-m5-vanos, e39-disa]
+    applies_to:
+      generation: [E39]
+      years: "1997-2003"
+      models: ["525i", "528i", "530i", "540i", M5]
+      engines: [M52, M52TU, M54, M62, M62TU, S62B50]

@@ -1,0 +1,99 @@
+videos:
+  - id: g30-530-oil
+    title: BMW 530i (G30) Oil Change with Reminder Reset
+    url: https://www.youtube.com/watch?v=mGohpP64Qxo
+    channel: EuroCars LLC
+    duration: "11:35"
+    applies_to:
+      generation: [G30]
+      years: ""
+      models: ["530i"]
+      engines: [B46]
+    procedure_tags: [oil_service, service_reset]
+    tier: community
+    trust_rationale: The title is a G30 530i oil change and reminder reset. EuroCars LLC is not one of the large BMW parts publishers. No written torque was found to check the film against. RealOEM is the source that the US 530i sample is a B46.
+    verified_at: "2026-11-25"
+  - id: g30-cabin
+    title: How to replace cabin filter on BMW 5series G30 540i
+    url: https://www.youtube.com/watch?v=gnaAp8eHh2U
+    channel: MvpFix
+    duration: "2:01"
+    applies_to:
+      generation: [G30]
+      years: ""
+      models: ["540i"]
+      engines: [B58]
+    procedure_tags: [cabin_filter]
+    tier: community
+    trust_rationale: Title names the G30 540i cabin filter. Short community video. No FCP Euro or Pelican G30 cabin-filter article was opened.
+    verified_at: "2026-11-25"
+  - id: g30-b58-ofh
+    title: BMW B58 Oil Filter Housing Replacement | ECS DIY
+    url: https://www.youtube.com/watch?v=vzExYwr-Y4o
+    channel: ECS Tuning
+    duration: "46:39"
+    applies_to:
+      generation: []
+      years: ""
+      models: []
+      engines: [B58]
+    procedure_tags: [oil_filter_housing]
+    tier: specialist
+    trust_rationale: ECS Tuning housing replacement for the B58. The title does not say G30. FCP Euro’s 540i fitment is the link to the G30.
+    verified_at: "2026-11-25"
+  - id: g30-b58-pump
+    title: BMW B58 Water Pump & Thermostat Housing Replacement | ECS Tuning DIY
+    url: https://www.youtube.com/watch?v=jzy7ya6cnuo
+    channel: ECS Tuning
+    duration: "47:31"
+    applies_to:
+      generation: []
+      years: ""
+      models: []
+      engines: [B58]
+    procedure_tags: [cooling_system]
+    tier: specialist
+    trust_rationale: ECS Tuning B58 water-pump and thermostat housing DIY. Chassis is not in the title. Relevant to the G30 540i because that car’s parts listing uses the B58.
+    verified_at: "2026-11-25"
+  - id: g30-zf8
+    title: ZF 8-Speed Transmission Oil Change (BMW, Audi, VW, Dodge, Land Rover, Toyota, & More)
+    url: https://www.youtube.com/watch?v=kXKhZievmSI
+    channel: FCP Euro
+    duration: "17:26"
+    applies_to:
+      generation: []
+      years: ""
+      models: []
+      engines: []
+    procedure_tags: [zf_fluid_service]
+    tier: specialist
+    trust_rationale: FCP Euro ZF 8HP fluid service. It does not name the G30. The M550i press release does say that model uses an eight-speed Steptronic. Fill method still has to match the exact 8HP variant.
+    verified_at: "2026-11-25"
+  - id: f90-oil
+    title: BMW F90 M5 Oil Change DIY (2017-2024) + RESET THE OIL LIGHT
+    url: https://www.youtube.com/watch?v=JXZl1WznHkg
+    channel: Kies Motorsports
+    duration: "6:00"
+    applies_to:
+      generation: [F90]
+      years: "2017-2024"
+      models: [M5]
+      engines: [S63]
+    procedure_tags: [oil_service, service_reset]
+    tier: specialist
+    trust_rationale: Kies Motorsports titles the film as an F90 M5 oil change with the oil-light reset. This is one of the public places the F90 code appears. BMW’s 2017 M5 press text does not print F90.
+    verified_at: "2026-11-25"
+  - id: f90-brakes
+    title: "HOW TO: Change your FRONT + REAR Brake Pads | BMW F90 M5"
+    url: https://www.youtube.com/watch?v=MR0xWR7hKsY
+    channel: Kies Motorsports
+    duration: "14:43"
+    applies_to:
+      generation: [F90]
+      years: ""
+      models: [M5]
+      engines: [S63]
+    procedure_tags: [brakes]
+    tier: specialist
+    trust_rationale: Kies Motorsports front and rear pad procedure titled for the F90 M5. Rotors are not in the title.
+    verified_at: "2026-11-25"

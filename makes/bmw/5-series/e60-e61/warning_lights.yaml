@@ -1,0 +1,27 @@
+warning_lights:
+  - id: e60-cbs-items
+    name: Condition Based Service items
+    symbol_description: not described
+    color: not stated
+    meaning: The cluster or iDrive shows remaining time or distance for engine oil, front and rear brake pads, brake fluid, and, before the 2008 change, the cabin microfilter.
+    severity: info
+    recommended_action: Service the item that is due, then reset that item. From 2008, Pelican says spark plugs and the microfilter left CBS.
+    applies_to:
+      generation: [E60, E61]
+      years: "2003-2010"
+      models: []
+      engines: []
+    source_ids: [e60-pelican-cbs]
+  - id: e60-parking-brake-on
+    name: Parking brake warning light
+    symbol_description: not described
+    color: not stated
+    meaning: Pelican says the warning light is on when the mechanical lever is pulled three notches and the rear wheels are held.
+    severity: info
+    recommended_action: No repair is indicated if the lever was applied on purpose. This is the mechanical E60 lever, not the later electric parking brake.
+    applies_to:
+      generation: [E60]
+      years: "2004-2010"
+      models: []
+      engines: []
+    source_ids: [e60-pelican-parking-brake]
