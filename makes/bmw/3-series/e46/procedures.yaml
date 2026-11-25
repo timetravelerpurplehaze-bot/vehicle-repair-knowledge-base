@@ -26,6 +26,7 @@ procedures:
       - Do not pull the plug on a fully hot sump.
       - Support the car on stands.
     source_ids: [bmw.3.e46.pelican-oil, bmw.3.e46.bentley]
+    video_ids: [bmw.3.e46.video-50skid-maintenance]
 
   - id: bmw.3.e46.valve-cover
     name: Valve cover gasket
@@ -51,6 +52,7 @@ procedures:
     safety_notes:
       - Work on a cool engine so residual oil is not hot.
     source_ids: [bmw.3.e46.pelican-valve-cover, bmw.3.e46.bentley]
+    video_ids: [bmw.3.e46.video-50skid-valve-cover, bmw.3.e46.video-shoplife-valve-cover]
 
   - id: bmw.3.e46.vanos
     name: VANOS solenoids, oil line, and actuators
@@ -77,6 +79,7 @@ procedures:
       - bmw.3.e46.pelican-vanos
       - bmw.3.e46.pelican-vanos-line
       - bmw.3.e46.bentley
+    video_ids: [bmw.3.e46.video-50skid-vanos, bmw.3.e46.video-nathan-vanos]
     related_procedure_ids: [bmw.common.read-fault-codes]
 
   - id: bmw.3.e46.cooling
@@ -100,6 +103,7 @@ procedures:
       - Never open the expansion tank on a hot engine.
       - Stop if the temperature gauge is in the red. Continued driving overheats the head.
     source_ids: [bmw.3.e46.pelican-water-pump, bmw.3.e46.bentley]
+    video_ids: [bmw.3.e46.video-fcp-cooling, bmw.3.e46.video-50skid-water-pump]
 
   - id: bmw.3.e46.brakes
     name: Brake pad replacement
@@ -131,6 +135,7 @@ procedures:
       - Support the caliper. Do not leave it hanging on the hose.
       - Bed the pads before relying on full brake performance.
     source_ids: [bmw.3.e46.pelican-brakes, bmw.3.e46.bentley]
+    video_ids: [bmw.3.e46.video-fcp-brakes]
 
   - id: bmw.3.e46.obd
     name: Read the malfunction indicator lamp

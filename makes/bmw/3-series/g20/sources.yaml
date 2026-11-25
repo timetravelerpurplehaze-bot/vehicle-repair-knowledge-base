@@ -3,6 +3,52 @@ make: BMW
 model: 3 Series
 scope: g20
 sources:
+  - id: bmw.3.g20.bimmerfix-oil
+    title: "G20 B48 oil and filter change guide"
+    url: https://bimmerfix.io/library/engine-oil-filter-change-35
+    source_type: web_article
+    tier: specialist
+    publisher: Bimmerfix
+    accessed: "2026-11-25"
+    language: en
+    topics: [oil-change, torque]
+    applies_to:
+      chassis_codes: [G20, G21]
+      engines: [B48]
+      year_from: 2019
+      year_to: 2025
+    summary: >
+      Public task guide for the G20 and G21 320i, 330i, and 330e with the
+      B48. It states a drain-plug torque of 25 Nm and an oil-filter-housing
+      cap torque of 25 Nm, and it names BMW Longlife-17 FE+ 0W-20 for that
+      engine. It is not a BMW TIS page.
+    license:
+      status: public_webpage
+      note: >
+        Third-party guide. The 25 Nm figures are cited to this page. Confirm
+        critical fasteners in ISTA before a repair that depends on them.
+  - id: bmw.3.g20.bmbolts
+    title: "BMW G20 fastener and torque notes"
+    url: https://bmbolts.com/guides/chassis/g20
+    source_type: web_article
+    tier: community
+    publisher: BMBolts
+    accessed: "2026-11-25"
+    language: en
+    topics: [torque, brakes, oil-change]
+    applies_to:
+      chassis_codes: [G20]
+      year_from: 2019
+    summary: >
+      Compiled G20 fastener page. It states wheel-bolt torque of 140 Nm,
+      oil-filter-cap torque of 25 Nm, and brake-caliper-carrier torque of
+      130 Nm. Wheel-bolt torque also appears in the 2022 owner's manual.
+      The caliper-carrier figure is from this page, not from a BMW TIS extract.
+    license:
+      status: public_webpage
+      note: >
+        Community fastener compilation. Cite the number with that limitation.
+        Do not treat a range from a different page as a G20 spec.
   - id: bmw.3.g20.newsroom-sedan
     title: "The all-new BMW 3 Series Sedan"
     url: https://newsroom.bmwgroup.com/global/the-all-new-bmw-3-series-sedan/

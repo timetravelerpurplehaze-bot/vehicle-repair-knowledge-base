@@ -3,6 +3,32 @@ make: BMW
 model: 3 Series
 scope: e90
 sources:
+  - id: bmw.3.e90.owners-manual-2009
+    title: "2009 BMW 3 Series owner's manual"
+    url: https://www.carmanualdb.com/files/BMW%203%20Series%202009%20%28E90%29%20Owners%20Manual.pdf
+    source_type: owners_manual
+    tier: official_oem
+    publisher: BMW AG
+    published: "2009"
+    accessed: "2026-11-25"
+    language: en
+    topics: [warning-lights, check-control, owners-manual]
+    applies_to:
+      chassis_codes: [E90]
+      year_from: 2009
+      year_to: 2009
+    summary: >
+      US English 3 Series owner's manual used for the E90 warning-lamp
+      records. It describes Check Control, the parking-brake lamp, DSC and
+      DTC lamps, the flat-tire monitor, the coolant-temperature warning,
+      oil-level messages, and the airbag warning lamp. The PDF is hosted
+      by a third party.
+    license:
+      status: third_party_host
+      note: >
+        Copyright BMW AG. carmanualdb.com is not BMW. Lamp meanings are
+        paraphrased. The manual is not copied into the catalog.
+
   - id: bmw.3.e90.bentley
     title: "BMW 3 Series (E90, E91, E92, E93) Service Manual 2006-2011"
     url: https://bentleypubs.com/product/b311/

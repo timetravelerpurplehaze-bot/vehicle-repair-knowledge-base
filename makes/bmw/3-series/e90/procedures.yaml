@@ -42,7 +42,7 @@ procedures:
       - Support the car. The drain stream moves as the level drops.
       - Confirm the oil meets the spec in the driver’s guide before choosing a brand.
     source_ids: [bmw.3.e90.pelican-oil, bmw.3.e90.bentley]
-    video_ids: []
+    video_ids: [bmw.3.e90.video-fcp-oil]
 
   - id: bmw.3.e90.ofhg
     name: Oil filter housing gasket
@@ -257,6 +257,7 @@ procedures:
     safety_notes:
       - Pull a coil only when the engine is off. Ignition voltage is enough to hurt.
     source_ids: [bmw.3.e90.bentley, bmw.3.e90.fcp-n52-valve-cover]
+    video_ids: [bmw.3.e90.video-fcp-plugs, bmw.3.e90.video-plugs-buice]
     related_procedure_ids: [bmw.3.e90.valve-cover, bmw.common.read-fault-codes]
 
   - id: bmw.3.e90.brakes
@@ -279,3 +280,4 @@ procedures:
       - Do not hang the caliper by the hose.
       - Bed new pads before an emergency stop.
     source_ids: [bmw.3.e90.bentley, bmw.common.maintenance-2015]
+    video_ids: [bmw.3.e90.video-fcp-front-brakes, bmw.3.e90.video-fcp-rear-brakes, bmw.3.e90.video-50skid-brakes]

@@ -1,7 +1,394 @@
-schema_version: "1.0.0"
+schema_version: 1.0.0
 make: BMW
 model: 3 Series
 scope: e46
-gaps:
-  - "Pelican's E46 repairs are written articles. A matching specialist YouTube URL was not verified for oil, VANOS, cooling, or brakes."
-videos: []
+notes: Titles and channels were confirmed with YouTube oEmbed on 2026-11-25. Duration is omitted because
+  oEmbed does not return it. Shorts and untitled clips were left out.
+videos:
+- id: bmw.3.e46.video-fcp-battery
+  title: BMW Battery Replacement (E46 Touring) FCP Euro
+  url: https://www.youtube.com/watch?v=beN2L0TFmPU
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - battery
+  summary: FCP Euro walkthrough of battery replacement on an E46 Touring.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+- id: bmw.3.e46.video-fcp-frontend
+  title: 'BMW Maintenance Inspection Part 1: E46 Front End - FCP Euro'
+  url: https://www.youtube.com/watch?v=OBSk5ciIU-U
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - inspection
+  - suspension
+  summary: FCP Euro front-end inspection on an E46, covering the parts a buyer or owner should look at
+    before a repair.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+- id: bmw.3.e46.video-fcp-s54
+  title: 'BMW S54: Everything You Need To Know - The BMW E46 M3 Engine Guide'
+  url: https://www.youtube.com/watch?v=jMpq8Vp_7iA
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - engine
+  - s54
+  summary: FCP Euro engine guide for the S54 in the E46 M3, used as the map of what fails before a repair.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+    engines:
+    - S54
+- id: bmw.3.e46.video-fcp-rod-bearings
+  title: BMW S54 Rod Bearing Replacement DIY (2001-2006 BMW E46 M3)
+  url: https://www.youtube.com/watch?v=Emjw22o_V8c
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - rod-bearings
+  - engine
+  summary: FCP Euro DIY for S54 rod bearings on the 2001-2006 E46 M3.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+    engines:
+    - S54
+    notes: 2001-2006 E46 M3.
+- id: bmw.3.e46.video-fcp-control-arms
+  title: How to Replace the Control Arms, Bushings, Ball Joints, Tie Rods, & End Links On A BMW E46 M3
+  url: https://www.youtube.com/watch?v=usfbSLE_1aI
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - suspension
+  - control-arms
+  summary: 'FCP Euro front-suspension refresh on an E46 M3: control arms, bushings, ball joints, tie rods,
+    and end links.'
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+    engines:
+    - S54
+- id: bmw.3.e46.video-fcp-cooling
+  title: BMW E46 Cooling System Overhaul DIY (2001-2005 BMW 330i M54 Water Pump, Radiator, & Thermostat)
+  url: https://www.youtube.com/watch?v=r9N29mFeHpk
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - cooling
+  - water-pump
+  - thermostat
+  summary: 'FCP Euro cooling overhaul on a 2001-2005 330i: water pump, radiator, and thermostat on the
+    M54.'
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+    engines:
+    - M54
+    notes: 2001-2005 330i.
+- id: bmw.3.e46.video-fcp-brakes
+  title: BMW E46 M3 Front Brake Pad & Rotor Replacement DIY
+  url: https://www.youtube.com/watch?v=o8viyPzcpI8
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - brakes
+  summary: FCP Euro front pad, rotor, and wear-sensor replacement on a 2003 E46 M3.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+    engines:
+    - S54
+- id: bmw.3.e46.video-shoplife-maintenance
+  title: BMW E46 General Maintenance+Things To Do After Purchase
+  url: https://www.youtube.com/watch?v=c4zo2wUH9pI
+  channel: ShopLifeTV
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - inspection
+  - maintenance
+  summary: ShopLifeTV, a BMW specialist shop, walks through E46 maintenance after purchase.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+- id: bmw.3.e46.video-shoplife-problems
+  title: 25 BMW E46 COMMON PROBLEMS
+  url: https://www.youtube.com/watch?v=R_TOL6RUEn0
+  channel: ShopLifeTV
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - inspection
+  summary: ShopLifeTV list of common E46 failures, used to prioritize which repair to open next.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+- id: bmw.3.e46.video-shoplife-valve-cover
+  title: E46/E39 M54 Valve Cover Gasket & Spark Plugs DIY
+  url: https://www.youtube.com/watch?v=aJrEa95dH9c
+  channel: ShopLifeTV
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - valve-cover
+  - ignition
+  summary: ShopLifeTV valve-cover gasket and spark plugs on the M54, filmed across E46 and E39 cars that
+    share the engine.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+    engines:
+    - M54
+    notes: Also applies to the E39 M54.
+- id: bmw.3.e46.video-shoplife-rod-bearings
+  title: ALL E46 M3 NEED TO HAVE THIS DONE! (S54 Rod Bearings Tips and Tricks)!
+  url: https://www.youtube.com/watch?v=7dl-FN-t22w
+  channel: ShopLifeTV
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - rod-bearings
+  summary: ShopLifeTV tips for the S54 rod-bearing job on the E46 M3.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+    engines:
+    - S54
+- id: bmw.3.e46.video-shoplife-cpv
+  title: MOST Misdiagnosed Oil Leak On BMW E46 M3 (CPV O-Ring DIY)
+  url: https://www.youtube.com/watch?v=Vdc7dGv-3ao
+  channel: ShopLifeTV
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - oil-leak
+  - crankcase-vent
+  summary: ShopLifeTV on the crankcase-pressure-valve O-ring leak that is often mistaken for a valve-cover
+    leak on the E46 M3.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+    engines:
+    - S54
+- id: bmw.3.e46.video-50skid-maintenance
+  title: 'BMW E46 Maintenance & Tune Up: What To Do After You Buy An E46'
+  url: https://www.youtube.com/watch?v=lIKVe7DvZRI
+  channel: 50sKid
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - cooling
+  - maintenance
+  - vanos
+  summary: 50sKid overview of the E46 cooling system, valve cover, and VANOS work that follows a purchase.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+- id: bmw.3.e46.video-50skid-water-pump
+  title: BMW E46 Water Pump Replacement DIY
+  url: https://www.youtube.com/watch?v=oYdJ8vaNr6o
+  channel: 50sKid
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - cooling
+  - water-pump
+  summary: 50sKid water-pump replacement on the E46.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+- id: bmw.3.e46.video-50skid-valve-cover
+  title: BMW 330i 325i E46 Valve Cover Gasket Replacement DIY
+  url: https://www.youtube.com/watch?v=qWgMrJcww_Y
+  channel: 50sKid
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - valve-cover
+  summary: 50sKid valve-cover gasket on the E46 325i and 330i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+    engines:
+    - M54
+- id: bmw.3.e46.video-50skid-vanos
+  title: BMW 330i 325i E46 Vanos Rebuild DIY
+  url: https://www.youtube.com/watch?v=0eUVF6OLFFg
+  channel: 50sKid
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - vanos
+  summary: 50sKid double-VANOS seal rebuild on the E46 325i and 330i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+    engines:
+    - M54
+- id: bmw.3.e46.video-50skid-alternator
+  title: BMW E46 Alternator Replacement DIY
+  url: https://www.youtube.com/watch?v=hrEehjM5tgQ
+  channel: 50sKid
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - charging
+  - alternator
+  summary: 50sKid alternator replacement on the E46.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+- id: bmw.3.e46.video-50skid-ps
+  title: BMW E46 DIY Power Steering Line Refresh Kit
+  url: https://www.youtube.com/watch?v=_6lY5wk6Uys
+  channel: 50sKid
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - power-steering
+  summary: 50sKid power-steering hose refresh on the E46.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+- id: bmw.3.e46.video-nathan-vanos
+  title: BMW E46 E39 E53 M54 M52tu Double Vanos Rebuild * THE MOST DETAILED VERSION ON YOUTUBE*
+  url: https://www.youtube.com/watch?v=Yn98R-C0d3o
+  channel: Nathans BMW Workshop
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - vanos
+  summary: Long double-VANOS rebuild for M54 and M52TU engines used in the E46, also showing the shared
+    E39 and E53 layout.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E46
+    engines:
+    - M54
+    - M52TU

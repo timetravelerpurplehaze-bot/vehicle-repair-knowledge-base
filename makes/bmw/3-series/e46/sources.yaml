@@ -3,6 +3,32 @@ make: BMW
 model: 3 Series
 scope: e46
 sources:
+  - id: bmw.3.e46.owners-manual-2005
+    title: "2005 BMW 3 Series (E46) owner's manual"
+    url: https://www.carmanualdb.com/files/BMW%203%20Series%202005%20%28E46%29%20Owners%20Manual.pdf
+    source_type: owners_manual
+    tier: official_oem
+    publisher: BMW AG
+    published: "2005"
+    accessed: "2026-11-25"
+    language: en
+    topics: [warning-lights, check-control, owners-manual]
+    applies_to:
+      chassis_codes: [E46]
+      year_from: 2005
+      year_to: 2005
+    summary: >
+      2005 3 Series owner's manual. Its indicator section states the color
+      legend used for the E46 lamp records: red means stop immediately or
+      an important reminder, red with yellow means continue cautiously,
+      yellow means check soon, green and blue are informational. The PDF
+      is hosted by a third party.
+    license:
+      status: third_party_host
+      note: >
+        Copyright BMW AG. carmanualdb.com is not BMW. The color legend and
+        lamp actions are paraphrased, not copied.
+
   - id: bmw.3.e46.classic
     title: "BMW 3 Series (E46), BMW Group Classic"
     url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-5-1.bmw-3-series-e46.html

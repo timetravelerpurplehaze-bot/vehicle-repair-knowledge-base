@@ -27,8 +27,34 @@ procedures:
       engines: [B46, B48, B58]
     tools:
       - Drain pan
-      - Filter wrench sized for the cartridge housing
+      - 17 mm socket for the drain plug
+      - 36 mm filter-cap socket on the B48 guide, or the cap tool the engine actually uses
       - Torque wrench
+    video_ids: [bmw.3.g20.video-fcp-oil, bmw.3.g20.video-kiefer-oil]
+    torque_specs:
+      - fastener: Oil drain plug
+        value: 25
+        unit: Nm
+        notes: >
+          Bimmerfix states 25 Nm for the G20 B48 sump plug and says not to
+          exceed it. This is that guide, not a TIS printout.
+        source_id: bmw.3.g20.bimmerfix-oil
+      - fastener: Oil filter housing cap
+        value: 25
+        unit: Nm
+        notes: >
+          Bimmerfix states 25 Nm for the B48 plastic filter-housing cap.
+          BMBolts also lists the G20 oil-filter cap at 25 Nm. This is the
+          cap, not the housing-to-block bolts.
+        source_id: bmw.3.g20.bimmerfix-oil
+      - fastener: Wheel lug bolts
+        value: 140
+        unit: Nm
+        notes: >
+          The 2022 3 Series owner's manual states 101 lb-ft / 140 Nm for the
+          lug bolts after a wheel change, tightened crosswise. The same
+          sentence appears for the locking lug bolt.
+        source_id: bmw.3.g20.owners-manual
     fluids:
       - item: Engine oil capacity, 2019 US 330i
         spec: 5.5 quarts, as printed on the US press specification table
@@ -152,7 +178,23 @@ procedures:
     tools:
       - Wheel removal tools
       - Inspection mirror or pad gauge
-      - ISTA for the replacement procedure and torques
+      - Torque wrench
+    video_ids: [bmw.3.g20.video-fcp-front-brakes, bmw.3.g20.video-fcp-rear-brakes]
+    torque_specs:
+      - fastener: Wheel lug bolts
+        value: 140
+        unit: Nm
+        notes: Owner's manual figure, 101 lb-ft, tightened crosswise after the wheel is fitted.
+        source_id: bmw.3.g20.owners-manual
+      - fastener: Brake caliper carrier
+        value: 130
+        unit: Nm
+        notes: >
+          BMBolts' G20 page lists the brake caliper carrier at 130 Nm with
+          an 18 mm hex. Guide-pin torque is not on that page, so it is not
+          recorded. Confirm the carrier bolt in ISTA for the caliper fitted
+          to the car.
+        source_id: bmw.3.g20.bmbolts
     safety_notes:
       - A CBS forecast does not measure every pad. Look at both sides of the axle.
       - Support the caliper during a replacement. Do not hang it on the hose.

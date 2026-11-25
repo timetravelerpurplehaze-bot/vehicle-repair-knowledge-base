@@ -1,7 +1,147 @@
-schema_version: "1.0.0"
+schema_version: 1.0.0
 make: BMW
 model: 3 Series
 scope: e30
-gaps:
-  - "No E30-specific repair video from a specialist channel was verified in this pass. The E30/E36 water-pump article from Pelican is a written guide, not a video."
-videos: []
+notes: Titles and channels were confirmed with YouTube oEmbed on 2026-11-25. Duration is omitted because
+  oEmbed does not return it. Shorts and untitled clips were left out.
+videos:
+- id: bmw.3.e30.video-timing-esg
+  title: BMW E30 M20 Timing Belt Replacement Detailed DIY
+  url: https://www.youtube.com/watch?v=6WTOQZ_Fj8k
+  channel: esgworks
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - timing-belt
+  summary: Detailed M20 timing-belt replacement on an E30.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E30
+    engines:
+    - M20
+- id: bmw.3.e30.video-pump-belt
+  title: E30 Water Pump + Timing Belt Replacement
+  url: https://www.youtube.com/watch?v=YG3dyU-KtVs
+  channel: ExtraZiadeh
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - timing-belt
+  - water-pump
+  summary: Water pump and timing belt together on an E30.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E30
+    engines:
+    - M20
+- id: bmw.3.e30.video-upside-belt
+  title: The Official BMW E30 Timing Belt Replacement 325e/s 325i/x/s Early Model
+  url: https://www.youtube.com/watch?v=wpPmbiIcusQ
+  channel: UpsideDown Garage
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - timing-belt
+  summary: Timing-belt replacement aimed at early E30 325e, 325es, 325i, and 325is cars.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E30
+    engines:
+    - M20
+- id: bmw.3.e30.video-pump
+  title: BMW E30 water pump replacement
+  url: https://www.youtube.com/watch?v=Mt36_wk8XKk
+  channel: Ozzy Freeman
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - water-pump
+  - cooling
+  summary: Water-pump replacement on an E30.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E30
+- id: bmw.3.e30.video-valve-cover
+  title: BMW E30 M42 Valve Cover Gasket Replacement DIY Guide
+  url: https://www.youtube.com/watch?v=225ftQ0qRxc
+  channel: Blue Purple Red
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - valve-cover
+  summary: M42 valve-cover gasket on an E30.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E30
+    engines:
+    - M42
+- id: bmw.3.e30.video-valve-cover-2
+  title: 'HOW TO REPLACE YOUR VALVE COVER GASKET: E30'
+  url: https://www.youtube.com/watch?v=GDpabk3Y3A4
+  channel: Evergreen Garage
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - valve-cover
+  summary: Valve-cover gasket replacement on an E30.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E30
+- id: bmw.3.e30.video-pan
+  title: 1990 BMW E30 325i 5 Speed Manual For Oil Pan and Valve Cover Gaskets Replacement.
+  url: https://www.youtube.com/watch?v=5eL3Gri6WdA
+  channel: DE Euroworks
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - oil-pan
+  - valve-cover
+  summary: Shop video of oil-pan and valve-cover gaskets on a 1990 E30 325i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E30
+    engines:
+    - M20
+    notes: 1990 325i.

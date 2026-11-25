@@ -1,96 +1,475 @@
-schema_version: "1.0.0"
+schema_version: 1.0.0
 make: BMW
 model: 3 Series
 scope: e90
-notes: >
-  Titles and channels were read from YouTube oEmbed on 2026-11-25. Duration
-  was not returned by oEmbed, so it is omitted. None of these are BMW’s own
-  channel.
+notes: Titles and channels were confirmed with YouTube oEmbed on 2026-11-25. Duration is omitted because
+  oEmbed does not return it. Shorts and untitled clips were left out.
 videos:
-  - id: bmw.3.e90.video-n52-water-pump
-    title: "BMW N52 electric water pump thermostat replacement n53 n54 n55 e90 e91 e91 e93 e81 e82 e84 e87 e88"
-    url: https://www.youtube.com/watch?v=qnnEmeoV7gs
-    channel: VYS Garage
-    accessed: "2026-11-25"
-    tier: community
-    tier_rationale: >
-      Independent DIY channel, not a parts retailer or BMW. The title
-      explicitly names the N52 pump and thermostat and the E90 family, so
-      it is indexed as a community walkthrough rather than a specialist
-      production.
-    applies_to:
-      chassis_codes: [E90, E91, E92, E93]
-      engines: [N52, N53, N54, N55]
-      notes: Title also names 1 Series chassis that share these engines.
-    procedure_tags: [cooling, water-pump, thermostat]
-    summary: >
-      Community video whose title covers electric water-pump and thermostat
-      replacement on the N52 and related N5x engines, including E90-family
-      chassis. Pair it with the Pelican E90 pump article.
-    license:
-      status: public_webpage
-      note: YouTube video. The catalog stores the watch URL only.
+- id: bmw.3.e90.video-n52-water-pump
+  title: BMW N52 electric water pump thermostat replacement n53 n54 n55 e90 e91 e91 e93 e81 e82 e84 e87
+    e88
+  url: https://www.youtube.com/watch?v=qnnEmeoV7gs
+  channel: VYS Garage
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: 'Independent DIY channel, not a parts retailer or BMW. The title explicitly names the
+    N52 pump and thermostat and the E90 family, so it is indexed as a community walkthrough rather than
+    a specialist production.
 
-  - id: bmw.3.e90.video-n55-water-pump
-    title: "DIY: BMW electric water pump replacement N55 X1 335i 535i 335xi"
-    url: https://www.youtube.com/watch?v=LOB0frIfOZ8
-    channel: Ovalbore
-    accessed: "2026-11-25"
-    tier: community
-    tier_rationale: >
-      Independent DIY channel. The car in the title is an X1, and the
-      description discusses an N55 and says the job resembles a 335xi.
-      Indexed as related-engine footage, not as an E90-filmed FCP Euro video.
-    applies_to:
-      engines: [N55, N54, N52]
-      notes: Filmed on an X1 N55. Title also names 335i, 535i, and 335xi.
-    procedure_tags: [cooling, water-pump]
-    summary: >
-      Electric water-pump replacement on an N55, with the presenter
-      comparing the layout to turbo and non-turbo N5x cars including the
-      335xi. Use the E90 Pelican article for the sedan-specific access notes.
-    license:
-      status: public_webpage
-      note: YouTube video. URL and metadata only.
+    '
+  applies_to:
+    chassis_codes:
+    - E90
+    - E91
+    - E92
+    - E93
+    engines:
+    - N52
+    - N53
+    - N54
+    - N55
+    notes: Title also names 1 Series chassis that share these engines.
+  procedure_tags:
+  - cooling
+  - water-pump
+  - thermostat
+  summary: 'Community video whose title covers electric water-pump and thermostat replacement on the N52
+    and related N5x engines, including E90-family chassis. Pair it with the Pelican E90 pump article.
 
-  - id: bmw.3.e90.video-battery
-    title: "Do you need to register/code a new battery? Does your E90 have IBS?"
-    url: https://www.youtube.com/watch?v=DnEqHfa747A
-    channel: Adrian B.
-    accessed: "2026-11-25"
-    tier: community
-    tier_rationale: >
-      Independent explainer, not BMW training and not a shop series. It is
-      useful because the title is specifically about whether an E90 has an
-      intelligent battery sensor. Registration itself should still be done
-      with a tool that implements BMW’s service function.
-    applies_to:
-      chassis_codes: [E90, E91, E92, E93]
-    procedure_tags: [battery, ibs]
-    summary: >
-      Short community explanation of when an E90 battery replacement needs
-      registration or coding. Read it with the E90Post written guide. It is
-      not an ISTA demonstration.
-    license:
-      status: public_webpage
-      note: YouTube video. URL only.
+    '
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL only.
+- id: bmw.3.e90.video-n55-water-pump
+  title: 'DIY: BMW electric water pump replacement N55 X1 335i 535i 335xi'
+  url: https://www.youtube.com/watch?v=LOB0frIfOZ8
+  channel: Ovalbore
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: 'Independent DIY channel. The car in the title is an X1, and the description discusses
+    an N55 and says the job resembles a 335xi. Indexed as related-engine footage, not as an E90-filmed
+    FCP Euro video.
 
-  - id: bmw.3.e90.video-ofhg-de
-    title: "BMW N52 Ölfiltergehäusedichtungen wechseln"
-    url: https://www.youtube.com/watch?v=8h1nouIEpw8
-    channel: AcureTech
-    accessed: "2026-11-25"
-    tier: community
-    tier_rationale: >
-      German independent DIY channel. The title is specifically the N52 oil
-      filter housing gasket. Indexed as a community visual reference next to
-      the English FCP Euro article.
-    applies_to:
-      engines: [N52]
-    procedure_tags: [ofhg]
-    summary: >
-      German-language N52 oil-filter-housing gasket replacement. The spoken
-      procedure is not transcribed here.
-    license:
-      status: public_webpage
-      note: YouTube video. URL and title only.
+    '
+  applies_to:
+    engines:
+    - N55
+    - N54
+    - N52
+    notes: Filmed on an X1 N55. Title also names 335i, 535i, and 335xi.
+  procedure_tags:
+  - cooling
+  - water-pump
+  summary: 'Electric water-pump replacement on an N55, with the presenter comparing the layout to turbo
+    and non-turbo N5x cars including the 335xi. Use the E90 Pelican article for the sedan-specific access
+    notes.
+
+    '
+  license:
+    status: public_webpage
+    note: YouTube video. URL and metadata only.
+- id: bmw.3.e90.video-battery
+  title: Do you need to register/code a new battery? Does your E90 have IBS?
+  url: https://www.youtube.com/watch?v=DnEqHfa747A
+  channel: Adrian B.
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: 'Independent explainer, not BMW training and not a shop series. It is useful because
+    the title is specifically about whether an E90 has an intelligent battery sensor. Registration itself
+    should still be done with a tool that implements BMW’s service function.
+
+    '
+  applies_to:
+    chassis_codes:
+    - E90
+    - E91
+    - E92
+    - E93
+  procedure_tags:
+  - battery
+  - ibs
+  summary: 'Short community explanation of when an E90 battery replacement needs registration or coding.
+    Read it with the E90Post written guide. It is not an ISTA demonstration.
+
+    '
+  license:
+    status: public_webpage
+    note: YouTube video. URL only.
+- id: bmw.3.e90.video-ofhg-de
+  title: BMW N52 Ölfiltergehäusedichtungen wechseln
+  url: https://www.youtube.com/watch?v=8h1nouIEpw8
+  channel: AcureTech
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: 'German independent DIY channel. The title is specifically the N52 oil filter housing
+    gasket. Indexed as a community visual reference next to the English FCP Euro article.
+
+    '
+  applies_to:
+    engines:
+    - N52
+  procedure_tags:
+  - ofhg
+  summary: 'German-language N52 oil-filter-housing gasket replacement. The spoken procedure is not transcribed
+    here.
+
+    '
+  license:
+    status: public_webpage
+    note: YouTube video. URL and title only.
+- id: bmw.3.e90.video-fcp-front-brakes
+  title: BMW E90 Front Brake Replacement DIY (328i Pads, Rotors & Sensors)
+  url: https://www.youtube.com/watch?v=fpLFHNZAjRw
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - brakes
+  summary: FCP Euro front pads, rotors, and wear sensor on an E90 328i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    - E91
+    - E92
+    - E93
+- id: bmw.3.e90.video-fcp-rear-brakes
+  title: How To Replace BMW E90 Rear Brakes (328i Pads, Rotors, Sensors) FCP Euro
+  url: https://www.youtube.com/watch?v=7ruM2xNRM9s
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - brakes
+  summary: FCP Euro rear pads, rotors, and wear sensor on an E90 328i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    - E91
+    - E92
+    - E93
+- id: bmw.3.e90.video-fcp-oil
+  title: How To Change BMW E90 Oil (325xi, Pentosin) FCP Euro
+  url: https://www.youtube.com/watch?v=pi_-R1zsk_c
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - oil-change
+  summary: FCP Euro oil change on an E90 325xi.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    engines:
+    - N52
+- id: bmw.3.e90.video-fcp-plugs
+  title: BMW E90 Spark Plug DIY(325xi, 328xi, X3, X5,528i, 328i, Z4 & More)
+  url: https://www.youtube.com/watch?v=adwPdshUTYg
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - ignition
+  - spark-plugs
+  summary: FCP Euro spark-plug replacement on the E90 and other cars that share the naturally aspirated
+    six.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    - E91
+    - E92
+    engines:
+    - N52
+    - N51
+- id: bmw.3.e90.video-fcp-oil-pan
+  title: BMW N52 Oil Pan Gasket Replacement DIY (2005-2013 BMW E90 325i, E91 328i, E92 330i, 328i xDrive)
+  url: https://www.youtube.com/watch?v=fTuvhotmTmk
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - oil-pan
+  - oil-leak
+  summary: FCP Euro N52 oil-pan gasket on E90, E91, and E92 cars from 2005 to 2013.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    - E91
+    - E92
+    engines:
+    - N52
+    notes: 2005-2013.
+- id: bmw.3.e90.video-fcp-o2
+  title: BMW N52 Engine Oxygen Sensor Replacement DIY (2006-2011 BMW E90, E91, E92, E87, E60)
+  url: https://www.youtube.com/watch?v=znboDY05uKg
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - oxygen-sensor
+  - emissions
+  summary: FCP Euro oxygen-sensor replacement on the N52, including E90, E91, and E92.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    - E91
+    - E92
+    engines:
+    - N52
+    notes: 2006-2011.
+- id: bmw.3.e90.video-fcp-clutch
+  title: BMW 328i Clutch Replacement DIY Part 1 (N52 Engine - 2006-2011 BMW E90, E91, E92 328xi, 328i
+    xDrive)
+  url: https://www.youtube.com/watch?v=DAdE7KtOnHQ
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - clutch
+  summary: FCP Euro clutch replacement, part 1, on the N52 328i in E90, E91, and E92 cars.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    - E91
+    - E92
+    engines:
+    - N52
+    notes: 2006-2011.
+- id: bmw.3.e90.video-fcp-n52-guide
+  title: BMW N52 Engine Diagnostics/Problems - Everything You Need To Know (128i, 325i, 328i, 330i, 528i)
+  url: https://www.youtube.com/watch?v=WR_aXg3zpWY
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - diagnostics
+  - engine
+  summary: FCP Euro diagnostic overview of N52 problems on the 325i, 328i, and 330i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    - E91
+    - E92
+    engines:
+    - N52
+- id: bmw.3.e90.video-50skid-brakes
+  title: How To Do A Full DIY Brake Job On An E90 BMW
+  url: https://www.youtube.com/watch?v=flpjA_IbOxk
+  channel: 50sKid
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - brakes
+  summary: 50sKid full brake job on an E90.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+- id: bmw.3.e90.video-classicbmw-brakes
+  title: BMW E90 Rear Brake Replacement, Disks, Pads, Wear Sensor & Caliper Rebuild (328i 2006-2011) DIY
+    Pt.1
+  url: https://www.youtube.com/watch?v=Cfl5XA3_if8
+  channel: Classic BMWZ
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - brakes
+  summary: Rear discs, pads, wear sensor, and caliper work on a 2006-2011 E90 328i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    engines:
+    - N52
+    - N51
+    notes: 2006-2011 328i.
+- id: bmw.3.e90.video-trq-battery
+  title: How to Replace Battery 2007-2013 BMW 328i
+  url: https://www.youtube.com/watch?v=zkyUlqNmrhQ
+  channel: TRQ
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - battery
+  summary: TRQ, a parts retailer, shows battery replacement on the 2007-2013 328i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    - E92
+    - E93
+    notes: 2007-2013 328i. TRQ is a parts-video channel.
+- id: bmw.3.e90.video-plugs-buice
+  title: How to Replace BMW Spark Plugs & Ignition Coils [E90, E92]
+  url: https://www.youtube.com/watch?v=yMwKLljhfTE
+  channel: Justin Buice
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - ignition
+  - spark-plugs
+  summary: Coil and spark-plug replacement on E90 and E92 cars.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    - E92
+- id: bmw.3.e90.video-plugs-buddy
+  title: BMW Spark Plugs Replacement E90 E91 E92 E93 Video 2006-2013 AND/OR Ignition Coils | 328i 325i
+    335i
+  url: https://www.youtube.com/watch?v=qXl9QRxyI84
+  channel: Buddy's DIY
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - ignition
+  - spark-plugs
+  summary: Spark plugs and coils across the E90 family, 2006-2013, including 325i, 328i, and 335i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    - E91
+    - E92
+    - E93
+- id: bmw.3.e90.video-ofhg-hose
+  title: Fix these on your E90 asap! | Thermostat coolant hose and Oil filter housing gasket replacement
+  url: https://www.youtube.com/watch?v=AjVwS-TEeck
+  channel: datboi fixit
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - ofhg
+  - cooling
+  - oil-change
+  summary: E90 328i oil change combined with the oil-filter-housing gasket and the thermostat coolant
+    hose.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    engines:
+    - N52
+- id: bmw.3.e90.video-n54-pump
+  title: 06 - 13 BMW Water Pump and Thermostat N54, E55, E60, E60N, E61N, E88, E90, E90N, E92, E93, F02,
+    F07
+  url: https://www.youtube.com/watch?v=2szFITGWeOw
+  channel: EdzGarage
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Independent mechanic or established BMW DIY channel. oEmbed confirmed the title and
+    channel. Not an official BMW film.
+  procedure_tags:
+  - cooling
+  - water-pump
+  - thermostat
+  summary: Electric water pump and thermostat on N54 cars, with the title naming E90, E92, and E93.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    - E92
+    - E93
+    engines:
+    - N54
+- id: bmw.3.e90.video-valve-cover-shop
+  title: BMW E90 328i Valve Cover and Gasket Replacement on a very well maintained and clean engine.
+  url: https://www.youtube.com/watch?v=d3uipwGwyCE
+  channel: Carmine’s Import Service ®
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Specialist retailer or BMW shop channel. The title names the chassis and the repair,
+    and oEmbed confirmed the upload.
+  procedure_tags:
+  - valve-cover
+  summary: Independent BMW shop valve-cover gasket on an E90 328i.
+  license:
+    status: public_webpage
+    note: YouTube video. The catalog stores the watch URL, title, and channel from oEmbed. The video is
+      not downloaded.
+  applies_to:
+    chassis_codes:
+    - E90
+    engines:
+    - N52
+    - N51

@@ -6,10 +6,309 @@ inherits:
   - makes/bmw/common/warning_lights.yaml
   - makes/bmw/3-series/warning_lights.yaml
 notes: >
-  The E46 has a malfunction indicator lamp and DSC/ABS lamps. Bentley says
-  the manual covers the MIL and the stability-system description. Graphics
-  were not copied from a handbook. CBS as described in the 2015 booklet is
-  a later system; this car uses the service-interval indicator of its era.
-gaps:
-  - "E46 lamp-by-lamp owner's manual transcription was not done."
-warning_lights: []
+  Lamp actions are paraphrased from the 2005 3 Series owner's manual
+  indicator section. That edition prints an explicit color legend. Canadian
+  models use the same functions with different lamp graphics, which the
+  manual calls out but does not redraw here.
+warning_lights:
+  - id: bmw.3.e46.wl.battery-charge
+    name: Battery charge
+    symbol_description: Battery or charge symbol in the red group.
+    colors: [red]
+    category: warning
+    meaning: >
+      The 2005 manual says a red charge lamp means the battery is no longer
+      being charged, from a failed alternator belt or a fault in the charge
+      circuit. If the belt has failed, it also says to stop and switch the
+      engine off immediately because the engine can overheat and steering
+      effort rises.
+    severity: stop_safely
+    can_drive: false
+    can_drive_notes: A broken drive belt is a stop-now condition in this handbook. A charging fault that is not a broken belt still needs a workshop the same day.
+    recommended_action: Stop, switch off, and have the belt and charging circuit checked before continuing.
+    applies_to:
+      chassis_codes: [E46]
+      year_from: 2005
+      year_to: 2005
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.oil-pressure
+    name: Engine oil pressure
+    symbol_description: Oil-pressure symbol in the red stop-immediately group.
+    colors: [red]
+    category: warning
+    meaning: >
+      The manual says to stop immediately and switch the engine off, then
+      check the oil level and top up if it is low. If the level is already
+      correct, contact a BMW center. It says not to continue, because the
+      engine can be damaged by a lack of oil.
+    severity: stop_safely
+    can_drive: false
+    can_drive_notes: Do not restart the engine to "see if it goes away" once this red lamp is on and the level is correct.
+    recommended_action: Stop, switch off, check the level, and tow the car if the level was not the cause.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.brake-fluid
+    name: Brake warning with the parking brake released
+    symbol_description: Brake warning lamp on while the parking brake is not applied.
+    colors: [red]
+    category: warning
+    meaning: >
+      The manual says that if this lamp is on and the parking brake is
+      released, check the brake-fluid level before driving further, and
+      follow the brake-system instructions in the handbook.
+    severity: stop_safely
+    can_drive: false
+    can_drive_notes: Low brake fluid can mean a leak or worn pads. Do not treat it as a reminder to top up and continue a long trip.
+    recommended_action: Check the fluid level and have the hydraulic system inspected before driving on.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.flat-tire
+    name: Flat Tire Monitor, pressure loss
+    symbol_description: Tire warning in the red group, with a chime.
+    colors: [red]
+    category: warning
+    meaning: >
+      The manual says a chime plus this lamp means a flat tire. Reduce speed
+      and stop carefully, without sudden braking or steering.
+    severity: stop_safely
+    can_drive: true
+    can_drive_notes: Only far enough to leave traffic and stop. This is not a continue-to-destination lamp.
+    recommended_action: Stop and deal with the tire before continuing.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.abs-dsc-fail
+    name: Brake, ABS, and DSC lamps together
+    symbol_description: Red brake lamp together with the yellow ABS and DSC lamps.
+    colors: [red, yellow]
+    category: warning
+    meaning: >
+      The manual's red-and-yellow case says ABS, CBC, DSC, and ADB-X or DBC
+      have failed together. Continue cautiously, avoid a full brake
+      application, and have the system checked as soon as possible.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: Braking and stability help are reduced. The handbook allows a cautious drive to a workshop, not hard use.
+    recommended_action: Drive defensively to a BMW center the same day.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.parking-brake
+    name: Parking brake applied
+    symbol_description: Brake warning lamp with a chime when driving off.
+    colors: [red]
+    category: indicator
+    meaning: >
+      In the important-reminder group, the manual says this lamp comes on
+      when the parking brake is engaged, and a chime sounds if you drive off
+      with it still on.
+    severity: status
+    can_drive: false
+    can_drive_notes: Release the parking brake. The lamp should go out.
+    recommended_action: Release the parking brake before driving.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.seatbelt
+    name: Safety belt reminder
+    symbol_description: Seat-belt lamp with a chime.
+    colors: [red]
+    category: warning
+    meaning: The manual says the lamp stays on, with a chime, until the belts are fastened.
+    severity: informational
+    can_drive: true
+    recommended_action: Fasten the belts.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.airbag
+    name: Airbag system
+    symbol_description: Airbag lamp in the important-reminder group.
+    colors: [red]
+    category: warning
+    meaning: The manual says to have the airbag system inspected at a BMW center.
+    severity: service_immediately
+    can_drive: true
+    can_drive_notes: The restraints may not work in a crash. The handbook does not phrase this lamp as stop-immediately.
+    recommended_action: Have the airbag system inspected before relying on the car.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.transmission
+    name: Automatic or sequential transmission emergency program
+    symbol_description: Transmission warning in the orange group.
+    colors: [orange]
+    category: warning
+    meaning: >
+      The manual says the automatic or the sequential gearbox has gone into
+      its emergency program after a malfunction. Consult a BMW center.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: The car may still move, with limited gears. Do not keep driving it as normal.
+    recommended_action: Have the transmission diagnosed. Do not clear the lamp by cycling the key and ignoring it.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.oil-level
+    name: Engine oil level
+    symbol_description: Oil-level lamp in the yellow check-soon group.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      If it comes on while driving, the manual says the oil is at the
+      absolute minimum and should be refilled as soon as possible, and not
+      to drive more than about 30 miles or 50 km before adding oil. If it
+      comes on after the engine is switched off, add oil at the next fuel stop.
+    severity: service_soon
+    can_drive: true
+    can_drive_notes: This is a level warning, not the red oil-pressure stop lamp.
+    recommended_action: Add the correct oil within the distance the handbook allows, then recheck the level.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.brake-pads
+    name: Brake pad wear
+    symbol_description: Brake-pad lamp in the yellow group.
+    colors: [yellow]
+    category: service
+    meaning: The manual says to have the brake pads checked.
+    severity: service_soon
+    can_drive: true
+    can_drive_notes: The sensor watches pad thickness. Inspect the whole axle, not only the sensor pad.
+    recommended_action: Inspect and replace the pads before they reach the backing plate.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.dsc
+    name: Dynamic Stability Control
+    symbol_description: DSC lamp, flashing or steady, in the yellow group.
+    colors: [yellow]
+    category: indicator
+    meaning: >
+      The manual says a flashing DSC lamp means the system is regulating
+      drive and braking. A steady lamp means DSC was switched off and DTC
+      is still available, or there is a malfunction. On the 325xi, a lamp
+      that will not go out after the button is pressed again means both DSC
+      and ADB-X have a fault.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: Flashing during a slide is the system working. A lamp that stays on after you did not switch it off is a fault.
+    recommended_action: Switch DSC back on when the mode is finished. If it will not reset, have the car checked.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.dbc
+    name: Dynamic Brake Control
+    symbol_description: DBC warning lamp in the yellow group.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      The manual says a DBC malfunction leaves ordinary braking available
+      and unrestricted, and asks for a repair as soon as possible.
+    severity: service_soon
+    can_drive: true
+    can_drive_notes: The brake pedal still works. The extra emergency-brake assist may not.
+    recommended_action: Have DBC checked at a BMW center soon.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.service-engine
+    name: Service Engine Soon
+    symbol_description: Emissions malfunction lamp, steady or intermittent.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      The manual says a steady or intermittent Service Engine Soon lamp is
+      a fault in the emissions electronics. The car can still be driven, and
+      the systems should be checked at the earliest opportunity.
+    severity: service_soon
+    can_drive: true
+    recommended_action: Read the fault codes and repair the emissions fault. Do not ignore a lamp that returns.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.engine-electronics
+    name: Engine electronics
+    symbol_description: Engine-management warning in the yellow group.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      The manual says there is a fault in the electronic engine-management
+      system. You can continue with reduced output or engine speed, and the
+      system should be inspected.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: Power may be limited. That is the limp strategy, not a cleared fault.
+    recommended_action: Have the engine electronics checked. Do not keep high load while output is reduced.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.coolant-level
+    name: Coolant level
+    symbol_description: Add-coolant message in the yellow group.
+    colors: [yellow]
+    category: warning
+    meaning: The manual says the coolant level is too low and should be topped up at the earliest opportunity.
+    severity: service_soon
+    can_drive: true
+    can_drive_notes: A low level can become an overheat. Do not open the system while it is hot.
+    recommended_action: Add the specified coolant once the engine is cool, and find the leak if the level drops again.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.gas-cap
+    name: Check gas cap
+    symbol_description: Fuel-cap lamp in the yellow group.
+    colors: [yellow]
+    category: indicator
+    meaning: The manual says this lamp comes on when the gas cap is loose or missing.
+    severity: informational
+    can_drive: true
+    recommended_action: Tighten the cap until it clicks. The lamp should clear after a drive cycle.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.turn-signal
+    name: Turn signal
+    symbol_description: Green arrow that flashes with the indicators.
+    colors: [green]
+    category: indicator
+    meaning: The manual says the lamp flashes with the turn signals, and rapid flashing means a system malfunction, typically a failed bulb.
+    severity: status
+    can_drive: true
+    recommended_action: Replace the failed bulb if the flash rate is rapid.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]
+
+  - id: bmw.3.e46.wl.high-beam
+    name: High beams
+    symbol_description: Blue high-beam symbol.
+    colors: [blue]
+    category: indicator
+    meaning: The manual says this blue lamp is on when the high beams or the headlamp flasher are in use.
+    severity: status
+    can_drive: true
+    recommended_action: Dip the beams for other traffic.
+    applies_to:
+      chassis_codes: [E46]
+    source_ids: [bmw.3.e46.owners-manual-2005]

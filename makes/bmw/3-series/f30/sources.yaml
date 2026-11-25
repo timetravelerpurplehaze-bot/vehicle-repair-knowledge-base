@@ -3,6 +3,32 @@ make: BMW
 model: 3 Series
 scope: f30
 sources:
+  - id: bmw.3.f30.owners-manual-2015
+    title: "2015 BMW 3 Series sedan owner's manual"
+    url: https://cdn-sth1.bama.ir/uploads/BamaImages/News/171755d9-9212-43c0-9ec3-453ae6b796a9/bmw-3-series-f30.pdf
+    source_type: owners_manual
+    tier: official_oem
+    publisher: BMW AG
+    published: "2015"
+    accessed: "2026-11-25"
+    language: en
+    topics: [warning-lights, check-control, owners-manual]
+    applies_to:
+      chassis_codes: [F30]
+      year_from: 2015
+      year_to: 2015
+      markets: [USA]
+    summary: >
+      US English 3 Series sedan owner's manual, online edition II/15,
+      copyright 2015 BMW AG. The indicator section groups lamps into red,
+      orange, yellow, green, and blue and is the source for the F30 lamp
+      records. The file is on a third-party CDN, not bmw.com.
+    license:
+      status: third_party_host
+      note: >
+        Copyright BMW AG. The host is not BMW. The catalog paraphrases
+        the lamp actions and does not store the manual.
+
   - id: bmw.3.f30.bentley
     title: "BMW 3 Series (F30, F31, F34) Service Manual 2012-2015"
     url: https://bentleypubs.com/product/b315/
