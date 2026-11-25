@@ -1,0 +1,108 @@
+{
+  "retrieved": "2026-11-25",
+  "records_including_sources": 1770,
+  "by_type": {
+    "torque": 56,
+    "fluid": 32,
+    "service_interval": 4,
+    "part": 77,
+    "fault_code": 1492,
+    "tool": 5,
+    "electrical": 7,
+    "gap_pointer": 1,
+    "source": 96
+  },
+  "by_agreement_excluding_source_index": {
+    "agree": 28,
+    "conflict": 8,
+    "single_source": 1622,
+    "partial": 16
+  },
+  "generation_record_types": {
+    "e21": {
+      "torque": 4,
+      "fluid": 1,
+      "part": 4
+    },
+    "e30": {
+      "torque": 12,
+      "fluid": 3,
+      "part": 3
+    },
+    "e36": {
+      "torque": 11,
+      "fluid": 2,
+      "part": 8
+    },
+    "e46": {
+      "torque": 10,
+      "fluid": 2,
+      "part": 13,
+      "electrical": 1
+    },
+    "e90": {
+      "torque": 11,
+      "fluid": 4,
+      "part": 5,
+      "fault_code": 1,
+      "electrical": 1
+    },
+    "f30": {
+      "torque": 16,
+      "fluid": 1,
+      "service_interval": 1,
+      "part": 6,
+      "electrical": 1
+    },
+    "g20": {
+      "torque": 6,
+      "fluid": 1,
+      "part": 5,
+      "electrical": 1
+    },
+    "e12": {
+      "torque": 4,
+      "fluid": 1,
+      "part": 6
+    },
+    "e28": {
+      "torque": 9,
+      "fluid": 3,
+      "part": 2
+    },
+    "e34": {
+      "torque": 4,
+      "fluid": 5,
+      "part": 4
+    },
+    "e39": {
+      "torque": 5,
+      "fluid": 3,
+      "part": 6,
+      "electrical": 1
+    },
+    "e60": {
+      "torque": 7,
+      "fluid": 1,
+      "part": 7,
+      "fault_code": 1
+    },
+    "f10": {
+      "torque": 4,
+      "service_interval": 1,
+      "part": 4
+    },
+    "g30": {
+      "torque": 5,
+      "fluid": 1,
+      "part": 8,
+      "electrical": 1
+    },
+    "g60": {
+      "torque": 3,
+      "fluid": 1,
+      "part": 7,
+      "electrical": 1
+    }
+  }
+}
