@@ -1,0 +1,87 @@
+schema_version: "1.0.0"
+make: BMW
+scope: common
+notes: >
+  Procedures that BMW documents as brand systems. Generation folders add
+  the chassis-specific write-ups and videos. Steps are not copied from
+  ISTA or the maintenance booklets.
+procedures:
+  - id: bmw.common.cbs-read
+    name: Read Condition Based Service status
+    summary: >
+      CBS replaced the older service-interval indicator. The display lists
+      engine oil, front and rear brakes, brake fluid, and a vehicle check
+      separately, and it can also show legally required inspection dates.
+      The remaining distance or date is stored and can be read from the key
+      by a BMW service advisor. This record is the index for that behavior,
+      not the button sequence for every iDrive generation.
+    difficulty: easy
+    tools:
+      - Vehicle key or the in-car service menu
+    applies_to:
+      make: BMW
+      notes: CBS wording in the 2015 booklet applies to that model year's 3, 5, and 7 Series. Later booklets cover current US models.
+    safety_notes:
+      - A CBS oil or brake reminder is not a substitute for a red warning lamp.
+    source_ids:
+      - bmw.common.maintenance-2015
+      - bmw.common.maintenance-my2026
+      - bmw.common.maintenance-faq
+    related_procedure_ids: []
+
+  - id: bmw.common.register-battery
+    name: Register a replacement battery on vehicles with an intelligent battery sensor
+    summary: >
+      On BMWs fitted with an intelligent battery sensor, the charging system
+      tracks battery age and type. Replacing the battery without telling the
+      car can leave the old charging profile in place. BMW's F30 Bentley
+      manual and the official ISTA/TIS portal are the professional references
+      for registration. Community write-ups distinguish registration (new
+      battery of the same type) from coding (different type or capacity).
+      Confirm the car actually has an IBS before following an E90-era guide.
+    difficulty: moderate
+    tools:
+      - Diagnostic system that can run BMW battery registration (ISTA, or a scan tool that implements the same service function)
+      - Replacement battery of a known type and amp-hour rating
+    applies_to:
+      make: BMW
+      notes: >
+        Does not apply to older cars without an intelligent battery sensor.
+        The E90Post guide says registration will not succeed on those cars.
+    safety_notes:
+      - Support memory if the car must stay powered while the battery is changed, and do not short the terminals.
+      - AGM and flooded batteries are not interchangeable without coding the type.
+    source_ids:
+      - bmw.common.tis
+      - bmw.common.tis-guide
+      - bmw.3.e90.e90post-battery
+      - bmw.3.f30.bentley
+    related_procedure_ids: []
+
+  - id: bmw.common.read-fault-codes
+    name: Read BMW fault codes and OBD P-codes
+    summary: >
+      BMW service information separates BMW fault codes, read in ISTA with
+      test plans, from generic OBD-II P-codes. The official TIS guide says
+      ISTA includes P-code lookup and, from the E30 upward, repair
+      instructions. Bentley 3 Series manuals from the E46, E90, and F30
+      editions also advertise BMW and SAE OBD tables. This catalog does not
+      reproduce those code lists.
+    difficulty: moderate
+    tools:
+      - OBD-II connector access
+      - ISTA for BMW fault codes and test plans, or a scan tool that can display both BMW codes and SAE P-codes
+    applies_to:
+      make: BMW
+      year_from: 1996
+      notes: >
+        Generic OBD-II applies to US petrol cars from the 1996 model year.
+        Earlier BMW diagnosis uses the tools of that era, not a generic P-code reader.
+    safety_notes:
+      - A stored code is a starting point. Confirm the circuit before replacing parts.
+    source_ids:
+      - bmw.common.tis-guide
+      - bmw.common.ista-training
+      - bmw.3.e46.bentley
+      - bmw.3.e90.bentley
+      - bmw.3.f30.bentley

@@ -1,0 +1,7 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e30
+gaps:
+  - "No E30-specific repair video from a specialist channel was verified in this pass. The E30/E36 water-pump article from Pelican is a written guide, not a video."
+videos: []

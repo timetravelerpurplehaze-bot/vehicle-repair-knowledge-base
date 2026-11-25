@@ -1,0 +1,15 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e46
+inherits:
+  - makes/bmw/common/warning_lights.yaml
+  - makes/bmw/3-series/warning_lights.yaml
+notes: >
+  The E46 has a malfunction indicator lamp and DSC/ABS lamps. Bentley says
+  the manual covers the MIL and the stability-system description. Graphics
+  were not copied from a handbook. CBS as described in the 2015 booklet is
+  a later system; this car uses the service-interval indicator of its era.
+gaps:
+  - "E46 lamp-by-lamp owner's manual transcription was not done."
+warning_lights: []

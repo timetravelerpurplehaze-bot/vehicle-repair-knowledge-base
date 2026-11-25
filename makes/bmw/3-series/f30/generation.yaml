@@ -1,0 +1,198 @@
+schema_version: "1.0.0"
+id: bmw.3.f30
+make: BMW
+model: 3 Series
+generation_code: f30
+chassis_codes: [F30, F31, F34, F80]
+generation_number: 6
+name: "BMW 3 Series (F30/F31/F34/F80)"
+production:
+  start_year: 2011
+  end_year: 2021
+  ongoing: false
+  notes: >
+    The Newsroom production table lists the sixth generation as 2011-2021
+    and says the sedan, Touring, and Gran Turismo stayed 3 Series while the
+    coupe, convertible, and new Gran Coupe became the 4 Series. Plants named
+    are Munich, Dingolfing, Regensburg, Rosslyn, and Tiexi. Bentley’s repair
+    manual covers only 2012-2015 F30, F31, and F34, not the full run and not
+    the F80 M3.
+assembly_plants:
+  - Munich
+  - Dingolfing
+  - Regensburg
+  - "Rosslyn (South Africa)"
+  - "Tiexi (China)"
+body_styles:
+  - code: F30
+    name: Sedan
+    production_notes: >
+      Bentley identifies F30 as the sedan. AOS lists F30, F30 PHEV from
+      12/2015, and ActiveHybrid 3 F30 from 07/2012.
+    source_ids: [bmw.3.f30.bentley, bmw.3.aos-rescue-sedan]
+  - code: F31
+    name: Touring
+    production_notes: Bentley identifies F31 as the sports wagon.
+    source_ids: [bmw.3.f30.bentley-library]
+  - code: F34
+    name: Gran Turismo
+    production_notes: Bentley identifies F34 as the Gran Turismo. Newsroom includes it in this generation.
+    source_ids: [bmw.3.f30.bentley-library, bmw.3.newsroom-50-years-production]
+  - code: F80
+    name: M3 sedan
+    production_notes: >
+      AOS lists F80 rescue information since 06/2014. BMW Group says that
+      from 2014 only the sedan remains an M3. Coupe and convertible M cars
+      are M4s and are outside this catalog.
+    source_ids: [bmw.3.aos-rescue-sedan, bmw.3.bmwgroup-50-jahre]
+markets:
+  - region: USA
+    notes: >
+      Bentley’s 2012-2015 book covers 320i, 328i, 328d, and 335i including
+      xDrive. The later 340i is not in that book.
+  - region: Europe
+    notes: >
+      BMW Group describes a launch range of petrol and diesel fours and
+      sixes, a 2012 hybrid rated at 250 kW/340 PS system output, and a later
+      spread of five petrol and seven diesel engines from 85 kW/116 PS to
+      240 kW/326 PS.
+variants:
+  - name: "320i / 328i including xDrive"
+    chassis_codes: [F30, F31, F34]
+    engine_codes: [N20, N26]
+    notes: Bentley assigns N20 to 320i and 328i, and N26 SULEV to the 328i.
+    source_ids: [bmw.3.f30.bentley]
+  - name: "335i including xDrive"
+    chassis_codes: [F30, F31, F34]
+    engine_codes: [N55]
+    notes: >
+      Bentley assigns the N55. RealOEM labels an August 2013 US F30 335i as N55.
+    source_ids: [bmw.3.f30.bentley, bmw.3.f30.realoem-335i]
+  - name: "328d including xDrive"
+    chassis_codes: [F30, F31]
+    engine_codes: [N47]
+    notes: Bentley assigns the N47 diesel.
+    source_ids: [bmw.3.f30.bentley]
+  - name: "340i"
+    chassis_codes: [F30, F31, F34]
+    engine_codes: [B58]
+    notes: >
+      BimmerWorld’s B58 oil-kit fitment list includes F30, F31, and F34 340i
+      models from 2016. That is a retailer fitment list, not the Bentley manual.
+    source_ids: [bmw.3.g20.bimmerworld-oil]
+  - name: ActiveHybrid 3
+    chassis_codes: [F30]
+    notes: AOS lists ActiveHybrid 3 F30 rescue data since 07/2012. BMW Group cites a 2012 hybrid at 250 kW/340 PS system output.
+    source_ids: [bmw.3.aos-rescue-sedan, bmw.3.bmwgroup-50-jahre]
+  - name: "330e PHEV"
+    chassis_codes: [F30]
+    notes: AOS lists 3 Series F30 PHEV rescue data since 12/2015.
+    source_ids: [bmw.3.aos-rescue-sedan]
+  - name: M3
+    chassis_codes: [F80]
+    engine_codes: [S55]
+    notes: See the S55 engine entry for the training-document figures.
+    source_ids: [bmw.3.f30.s55-training, bmw.3.bmwgroup-50-jahre]
+engines:
+  - engine_code: N20
+    name: "320i and 328i turbo four"
+    fuel: gasoline
+    aspiration: turbo
+    cylinders: 4
+    used_in: ["320i", "328i"]
+    notes: Bentley, including xDrive. RealOEM labels a US F30 320iX as N20.
+    source_ids: [bmw.3.f30.bentley, bmw.3.f30.realoem-320ix]
+  - engine_code: N26
+    name: "328i SULEV turbo four"
+    fuel: gasoline
+    aspiration: turbo
+    cylinders: 4
+    used_in: ["328i"]
+    source_ids: [bmw.3.f30.bentley]
+  - engine_code: N55
+    name: "335i turbo six"
+    fuel: gasoline
+    aspiration: turbo
+    cylinders: 6
+    used_in: ["335i"]
+    source_ids: [bmw.3.f30.bentley, bmw.3.f30.realoem-335i]
+  - engine_code: N47
+    name: "328d diesel"
+    fuel: diesel
+    aspiration: turbo
+    used_in: ["328d"]
+    source_ids: [bmw.3.f30.bentley]
+  - engine_code: B58
+    name: "340i turbo six"
+    fuel: gasoline
+    aspiration: turbo
+    cylinders: 6
+    used_in: ["340i"]
+    notes: Cited from a B58 parts-kit fitment list that includes 2016-up F30 340i cars. Output is not taken from that page.
+    source_ids: [bmw.3.g20.bimmerworld-oil]
+  - engine_code: S55
+    name: "F80 M3 S55B30T0"
+    displacement_cc: 2979
+    cylinders: 6
+    fuel: gasoline
+    aspiration: twin_turbo
+    power:
+      - value: 317
+        unit: kW
+        source_id: bmw.3.f30.s55-training
+        notes: Training document also prints 425 HP at 5500-7300 rpm.
+      - value: 431
+        unit: PS
+        source_id: bmw.3.bmwgroup-50-jahre
+        notes: BMW Group overview figure of 317 kW/431 PS for the M3 sedan from 2014.
+    torque:
+      - value: 550
+        unit: Nm
+        condition: "1850-5500 rpm"
+        source_id: bmw.3.f30.s55-training
+        notes: Training document also prints 406 lb-ft.
+    used_in: ["M3"]
+    notes: >
+      BMW technical-training PDF hosted by BimmerFile. It identifies S55B30T0
+      as based on the N55, bore 84.0 mm, stroke 89.6 mm, compression 10.2:1,
+      and MEVD17.2.G engine electronics. The same PDF compares it with the
+      E92 M3 S65.
+    source_ids: [bmw.3.f30.s55-training, bmw.3.bmwgroup-50-jahre]
+transmissions:
+  - code: GS6-17BG
+    name: GS6-17BG manual
+    type: manual
+    notes: Bentley, four-cylinder models.
+    source_ids: [bmw.3.f30.bentley]
+  - code: GS6-45BZ
+    name: GS6-45BZ manual
+    type: manual
+    notes: Bentley, six-cylinder rear-wheel drive.
+    source_ids: [bmw.3.f30.bentley]
+  - code: GS6X-45BZ
+    name: GS6X-45BZ manual
+    type: manual
+    notes: Bentley, six-cylinder with xDrive.
+    source_ids: [bmw.3.f30.bentley]
+  - code: GA8HP45Z
+    name: ZF GA8HP45Z
+    type: automatic
+    source_ids: [bmw.3.f30.bentley]
+drivetrains: ["RWD", "AWD"]
+notes: >
+  The S55 training document is copyright BMW AG and is hosted by a third
+  party. It is cited for engine architecture only. F80 repair steps are not
+  in the Bentley 3 Series manual used here.
+gaps:
+  - "Bentley stops at the 2015 model year. LCI changes and the 340i are only lightly sourced."
+  - "No F30 owner's handbook lamp list was transcribed. G20 lamps are a later cluster."
+  - "Public torque for F30 front caliper guide pins was not copied because the figure was not visible in the article text retrieved."
+source_ids:
+  - bmw.3.f30.bentley
+  - bmw.3.f30.bentley-library
+  - bmw.3.f30.realoem-335i
+  - bmw.3.f30.s55-training
+  - bmw.3.bmwgroup-50-jahre
+  - bmw.3.newsroom-50-years-production
+  - bmw.3.aos-rescue-sedan
+  - bmw.3.g20.bimmerworld-oil

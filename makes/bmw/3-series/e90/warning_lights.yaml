@@ -1,0 +1,16 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e90
+inherits:
+  - makes/bmw/common/warning_lights.yaml
+  - makes/bmw/3-series/warning_lights.yaml
+notes: >
+  The E90 has Check Control text plus an emissions malfunction indicator.
+  A generation-specific owner's handbook was not the source for individual
+  icons, so none are invented from the later G20 list. CBS on this era is
+  described in BMW maintenance literature that post-dates the first E90
+  years; confirm the cluster menu on the car.
+gaps:
+  - "E90/E91/E92/E93 indicator graphics were not transcribed from a driver's handbook."
+warning_lights: []

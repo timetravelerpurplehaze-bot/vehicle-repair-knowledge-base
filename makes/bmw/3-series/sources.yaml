@@ -1,0 +1,204 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: 3-series
+notes: >
+  Sources that span more than one 3 Series generation. Chassis-specific
+  manuals and articles live in the generation folders.
+sources:
+  - id: bmw.3.newsroom-50-years-production
+    title: "50 years of BMW 3 Series production"
+    url: https://newsroom.bmwgroup.com/global/50-years-of-bmw-3-series-production---an-international-success-story/
+    source_type: press_kit
+    tier: official_oem
+    publisher: BMW Group
+    published: "2025-12"
+    accessed: "2026-11-25"
+    language: en
+    topics: [production, generations, plants]
+    summary: >
+      BMW Group Newsroom article with the production table for seven
+      generations: years, body styles, and plants. It is the backbone for
+      generation year ranges in this catalog. First generation 1975-1983,
+      second 1982-1994, third 1990-2000, fourth 1997-2006, fifth 2004-2013,
+      sixth 2011-2021, seventh since 2018.
+    license:
+      status: official_public
+      note: BMW Group press article. Facts are cited; the article text is not copied.
+
+  - id: bmw.3.newsroom-50-years-kit
+    title: "50 years of the BMW 3 Series (press kit note)"
+    url: https://newsroom.bmwgroup.com/global/50-years-of-the-bmw-3-series/
+    source_type: press_kit
+    tier: official_oem
+    publisher: BMW Group
+    accessed: "2026-11-25"
+    language: en
+    topics: [press, history]
+    summary: >
+      Newsroom page stating that the 2015 "40 Years of BMW 3 Series" press
+      kit was revised for the 50th anniversary and attached. Use it to find
+      the official historical press kit rather than third-party retellings.
+    license:
+      status: official_public
+      note: Official press page. Attachments remain BMW copyright.
+
+  - id: bmw.3.bmwgroup-50-jahre
+    title: "50 Jahre BMW 3er"
+    url: https://www.bmwgroup.com/de/news/allgemein/2025/50-jahre-BMW-3er.html
+    source_type: press_kit
+    tier: official_oem
+    publisher: BMW Group
+    published: "2025-07-11"
+    accessed: "2026-11-25"
+    language: de
+    topics: [engines, variants, history]
+    summary: >
+      BMW Group German feature walking all seven generations with model
+      names and output figures (316, 318, 320, 320i, 323i on the E21;
+      later petrol, diesel, and M variants). Power and model claims in the
+      generation files that cite this id come from this page.
+    license:
+      status: official_public
+      note: Official BMW Group article in German. Figures are cited, the article is not reproduced.
+
+  - id: bmw.3.bentley-index
+    title: "Bentley Publishers BMW 3 Series manual index"
+    url: https://bentleypubs.com/bmw/3-series/
+    source_type: repair_manual
+    tier: professional_publisher
+    publisher: Bentley Publishers
+    accessed: "2026-11-25"
+    language: en
+    topics: [repair-manual]
+    summary: >
+      Publisher index of Bentley 3 Series service manuals from the E30
+      through the F30. Individual product pages are linked from the
+      generation that the book covers. Bentley does not list an E21 or G20
+      service manual on this page.
+    license:
+      status: copyrighted_metadata_only
+      note: >
+        Buy the book from the publisher. This catalog does not host scans
+        or copied procedures.
+
+  - id: bmw.3.haynes-collection
+    title: "Haynes BMW 3 Series manual collection"
+    url: https://us.haynes.com/collections/bmw-3-series-car-manuals
+    source_type: repair_manual
+    tier: professional_publisher
+    publisher: Haynes Manuals
+    accessed: "2026-11-25"
+    language: en
+    topics: [repair-manual]
+    summary: >
+      Haynes North America collection page listing 3 Series titles, including
+      a 320i four-cylinder manual for 1975-1983, 3 and 5 Series coverage for
+      1982-1992, an E36-era manual, an E46 manual through 2005, and later
+      E90/F30 coverage. Exclusions are printed on each title and matter,
+      especially for M cars, diesels, and all-wheel drive.
+    license:
+      status: copyrighted_metadata_only
+      note: Publisher listing only. Do not copy Haynes procedures or wiring diagrams.
+
+  - id: bmw.3.aos-rescue-sedan
+    title: "BMW Group rescue sheets, sedan body"
+    url: https://aos.bmwgroup.com/services/rescue-information/bmw/sedan
+    source_type: rescue_information
+    tier: official_oem
+    publisher: BMW Group
+    accessed: "2026-11-25"
+    language: en
+    topics: [rescue, body-codes]
+    summary: >
+      Official aftersales rescue-sheet index. For 3 Series sedans it lists
+      E46, E36, F30, F30 PHEV, ActiveHybrid 3 F30, F80, G20, G20 PHEV, and
+      G28. Useful as a chassis-code cross-check, not as a repair procedure.
+    license:
+      status: official_public
+      note: Rescue sheets are BMW material. The catalog records which chassis codes the index names.
+
+  - id: bmw.3.pelican-directory
+    title: "Pelican Parts BMW technical article directory"
+    url: https://www.pelicanparts.com/bmw/techarticles/tech_main.htm
+    source_type: web_article
+    tier: specialist
+    publisher: Pelican Parts
+    accessed: "2026-11-25"
+    language: en
+    topics: [diy, e36, e46, e90, f30]
+    summary: >
+      Pelican Parts index of BMW DIY articles. 3 Series sections exist for
+      the E36, E46, E90, and F30. Article pages linked from generation
+      folders are the records to follow; this page is the directory.
+    license:
+      status: public_webpage
+      note: >
+        Pelican's articles are their copyright. Link them. Do not paste the
+        photo procedures into this catalog.
+
+  - id: bmw.3.fcp-diy
+    title: "FCP Euro DIY guides"
+    url: https://info.fcpeuro.com/diywithus
+    source_type: web_article
+    tier: specialist
+    publisher: FCP Euro
+    accessed: "2026-11-25"
+    language: en
+    topics: [diy, video]
+    summary: >
+      FCP Euro's own description of its DIY library and YouTube channel.
+      Specific BMW articles and the verified N55 valve-cover video are
+      cataloged on the generation they apply to.
+    license:
+      status: public_webpage
+      note: FCP Euro articles and videos stay on their sites. This is a pointer.
+
+  - id: bmw.3.e90post-home
+    title: E90Post
+    url: https://www.e90post.com/
+    source_type: forum_thread
+    tier: community
+    publisher: Bimmerpost
+    accessed: "2026-11-25"
+    language: en
+    topics: [e90, forum]
+    summary: >
+      Bimmerpost community for the E90/E91/E92/E93 3 Series. Individual DIY
+      threads are cited separately when a procedure uses them.
+    license:
+      status: public_webpage
+      note: Forum content belongs to the posters. Link threads rather than copying them.
+
+  - id: bmw.3.f30post-home
+    title: "F30Post (Bimmerpost F30/F31/F34)"
+    url: https://f30.bimmerpost.com/
+    source_type: forum_thread
+    tier: community
+    publisher: Bimmerpost
+    accessed: "2026-11-25"
+    language: en
+    topics: [f30, forum]
+    summary: >
+      Bimmerpost community for the F30 generation 3 Series, including the
+      Touring and Gran Turismo discussions hosted on this board.
+    license:
+      status: public_webpage
+      note: Community forum. Thread text is not copied into the catalog.
+
+  - id: bmw.3.g20post-home
+    title: "G20 Bimmerpost DIY and coding forum"
+    url: https://g20.bimmerpost.com/forums/showforum/785/diys-and-coding-discussions
+    source_type: forum_thread
+    tier: community
+    publisher: Bimmerpost
+    accessed: "2026-11-25"
+    language: en
+    topics: [g20, diy, coding]
+    summary: >
+      DIY and coding section of the G20/G22 Bimmerpost board. It is a
+      community index, not a substitute for ISTA repair instructions. Many
+      threads are coding rather than mechanical service.
+    license:
+      status: public_webpage
+      note: Forum index. Do not republish member write-ups.

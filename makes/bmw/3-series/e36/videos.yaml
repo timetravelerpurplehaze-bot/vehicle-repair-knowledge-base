@@ -1,0 +1,7 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e36
+gaps:
+  - "No E36 repair video with a verified channel and title was added. Cooling work is indexed to the Pelican article instead."
+videos: []

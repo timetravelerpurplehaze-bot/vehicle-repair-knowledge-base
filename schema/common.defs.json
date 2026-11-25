@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vehicle-repair-knowledge-base.local/schema/common.defs.json",
+  "title": "Shared catalog definitions",
+  "description": "Types shared by every make and model catalog. Record schemas $ref this file. Do not add make-specific enums here.",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 140,
+      "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)+$"
+    },
+    "httpUrl": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 2000,
+      "pattern": "^https?://[^\\s]+$"
+    },
+    "tier": {
+      "type": "string",
+      "enum": [
+        "official_oem",
+        "professional_publisher",
+        "specialist",
+        "community"
+      ]
+    },
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "appliesTo": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "make": { "type": "string" },
+        "model": { "type": "string" },
+        "chassis_codes": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "engines": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "year_from": { "type": "integer", "minimum": 1900, "maximum": 2100 },
+        "year_to": { "type": ["integer", "null"], "minimum": 1900, "maximum": 2100 },
+        "markets": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "notes": { "type": "string" }
+      }
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "note"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "official_public",
+            "copyrighted_metadata_only",
+            "subscription",
+            "member_content",
+            "public_webpage",
+            "third_party_host"
+          ]
+        },
+        "note": { "type": "string", "minLength": 20 }
+      }
+    },
+    "citedValue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "unit", "source_id"],
+      "properties": {
+        "value": { "type": ["number", "string"] },
+        "unit": { "type": "string", "minLength": 1 },
+        "condition": { "type": "string" },
+        "source_id": { "$ref": "#/$defs/id" },
+        "notes": { "type": "string" }
+      }
+    },
+    "documentMeta": {
+      "schema_version": { "const": "1.0.0" },
+      "make": { "type": "string", "minLength": 1 },
+      "model": { "type": "string" },
+      "scope": { "type": "string", "minLength": 1 },
+      "inherits": {
+        "type": "array",
+        "items": { "type": "string", "minLength": 1 }
+      },
+      "notes": { "type": "string" },
+      "gaps": {
+        "type": "array",
+        "items": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e30
+procedures:
+  - id: bmw.3.e30.oil-service
+    name: Engine oil service and service-interval reset
+    summary: >
+      Oil service on the M10 and M20 engines covered by the Bentley E30
+      manual (1984-1990). That manual's own description includes preventive
+      maintenance from resetting the oil and service indicator through the
+      yearly brake-fluid change. Capacities and plug torques are in the
+      book and are not repeated here. Later E30s and diesels need a source
+      that actually covers them.
+    difficulty: easy
+    applies_to:
+      chassis_codes: [E30]
+      engines: [M10, M20]
+      year_from: 1984
+      year_to: 1990
+    tools:
+      - Drain pan
+      - Filter wrench
+      - Service-indicator reset tool appropriate to the early E30 cluster
+    safety_notes:
+      - Support the car before going underneath.
+      - Confirm the oil specification in the owner's literature for that market.
+    source_ids: [bmw.3.e30.bentley]
+
+  - id: bmw.3.e30.cooling-pump
+    name: Water pump and thermostat
+    summary: >
+      E30 cooling-system leaks and overheating often trace to the water pump
+      and thermostat. Pelican's water-pump article is titled for the E30 and
+      E36 and describes a belt-driven pump whose early plastic impeller can
+      break up. On the pump they show, four retaining nuts are tightened to
+      8 ft-lb. Read the article against the engine in the car before using
+      that figure. Replace the thermostat while the system is open.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E30, E36]
+      notes: Pelican titles the article E30/E36 and lists E36 models in the applicability block that was visible.
+    tools:
+      - Fan-clutch wrench
+      - Drain pan
+      - Torque wrench
+    torque_specs:
+      - fastener: Water pump retaining nuts
+        value: 8
+        unit: ft-lb
+        notes: >
+          Pelican states this for the pump in that article and says not to
+          go tighter. Confirm the fastener matches the pump being installed.
+        source_id: bmw.3.e36.pelican-water-pump
+    safety_notes:
+      - Open the cooling system only when it is cold.
+      - A failed plastic impeller can overheat the engine quickly.
+    source_ids: [bmw.3.e36.pelican-water-pump, bmw.3.e30.bentley]
+
+  - id: bmw.3.e30.brakes
+    name: Brake inspection and fluid change
+    summary: >
+      Hydraulic brake service and the yearly brake-fluid change are part of
+      the maintenance scope Bentley describes for the 1984-1990 E30. Pad
+      wear limits and torque values are in that manual. The 3 Series cars
+      of this era do not use the later CBS brake-pad forecast.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E30]
+      year_from: 1984
+      year_to: 1990
+    tools:
+      - Jack stands
+      - Flare wrench
+      - Brake fluid rated for the car
+    safety_notes:
+      - Do not let a caliper hang on the hose.
+      - Bleed the system after it has been opened.
+    source_ids: [bmw.3.e30.bentley]

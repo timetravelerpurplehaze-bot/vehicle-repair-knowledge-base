@@ -1,0 +1,7 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e46
+gaps:
+  - "Pelican's E46 repairs are written articles. A matching specialist YouTube URL was not verified for oil, VANOS, cooling, or brakes."
+videos: []

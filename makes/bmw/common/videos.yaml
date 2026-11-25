@@ -1,0 +1,10 @@
+schema_version: "1.0.0"
+make: BMW
+scope: common
+notes: >
+  No BMW-wide repair video is listed here. Videos that name a chassis or
+  engine are filed under that 3 Series generation so applicability stays
+  explicit.
+gaps:
+  - "No official BMW Group how-to video URL was verified for a generic procedure that applies unchanged to every 3 Series generation."
+videos: []

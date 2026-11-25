@@ -1,0 +1,199 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e46
+sources:
+  - id: bmw.3.e46.classic
+    title: "BMW 3 Series (E46), BMW Group Classic"
+    url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-5-1.bmw-3-series-e46.html
+    source_type: specification
+    tier: official_oem
+    publisher: BMW Group Classic
+    accessed: "2026-11-25"
+    language: en
+    topics: [history, production]
+    applies_to:
+      chassis_codes: [E46]
+    summary: >
+      Official classic page. Sedan from May 1998, production 12/1997-11/2006,
+      xi all-wheel drive, and replacement by the E90/E91/E92/E93 in 2005.
+      Classic cites more than 3 million units.
+    license:
+      status: official_public
+      note: BMW Group Classic page.
+
+  - id: bmw.3.e46.bentley
+    title: "BMW 3 Series (E46) Service Manual 1999-2005"
+    url: https://bentleypubs.com/product/b305/
+    source_type: repair_manual
+    tier: professional_publisher
+    publisher: Bentley Publishers
+    accessed: "2026-11-25"
+    language: en
+    topics: [repair-manual, vanos, obd, cooling]
+    identifiers:
+      isbn13: "978-0-8376-1657-5"
+      sku: B305
+    applies_to:
+      chassis_codes: [E46]
+      engines: [M52TU, M54, M56, S54]
+      year_from: 1999
+      year_to: 2005
+    summary: >
+      Bentley service manual, 1,424 pages, for the 323, 325, 328, 330, and
+      M3 as listed on the product page, including xi models. It advertises
+      Double VANOS, Siemens engine management, BMW and SAE OBD codes, ABS,
+      ASC, DSC, and factory torque specifications. The catalog does not copy
+      those tables.
+    license:
+      status: copyrighted_metadata_only
+      note: Buy the book. Torque tables and procedures stay in the book.
+
+  - id: bmw.3.e46.chilton-tmb
+    title: "E46 and Z4 manual comparison (Haynes and Chilton listings)"
+    url: https://www.tmbbooks.com/en/autom_BMWrep13.html
+    source_type: repair_manual
+    tier: professional_publisher
+    publisher: TMB Books
+    accessed: "2026-11-25"
+    language: en
+    topics: [repair-manual]
+    applies_to:
+      chassis_codes: [E46]
+      year_from: 1999
+      year_to: 2005
+    summary: >
+      Bookseller comparison of the US Haynes E46 manual (ISBN 9781563929663,
+      Haynes 18022) and a Chilton E46/Z4 manual. Both listings say they do
+      not cover the M3 or all-wheel drive. Haynes engine coverage quoted
+      there is M52TU B25, M54 B25, M56 B25, M52TU B28, and M54 B30. Use this
+      as a finding aid, then buy the book.
+    license:
+      status: copyrighted_metadata_only
+      note: Retail listing of copyrighted manuals. No procedure text is stored.
+
+  - id: bmw.3.e46.pelican-oil
+    title: "E46 oil and filter change"
+    url: https://www.pelicanparts.com/BMW/techarticles/BMW-3-Series-E46/06-BASICS-Changing_Your_Motor_Oil_and_Filter/06-BASICS-Changing_Your_Motor_Oil_and_Filter.htm
+    source_type: web_article
+    tier: specialist
+    publisher: Pelican Parts
+    accessed: "2026-11-25"
+    language: en
+    topics: [oil-change]
+    applies_to:
+      chassis_codes: [E46]
+      engines: [M52, M54]
+    summary: >
+      Pelican oil-change article for E46 M52 and M54 engines. It tells the
+      reader to use oil that meets the BMW specification in the owner's
+      manual and to warm the engine briefly before draining. A single fill
+      quantity is not stated as one number; the parts line says 6 to 9 quarts
+      and says to check the owner's manual.
+    license:
+      status: public_webpage
+      note: Pelican article. Steps are not copied.
+
+  - id: bmw.3.e46.pelican-valve-cover
+    title: "E46 valve cover gasket"
+    url: https://www.pelicanparts.com/BMW/techarticles/BMW-3-Series-E46/16-ENGINE-Tackling_Your_Valve_Cover/16-ENGINE-Tackling_Your_Valve_Cover.htm
+    source_type: web_article
+    tier: specialist
+    publisher: Pelican Parts
+    accessed: "2026-11-25"
+    language: en
+    topics: [valve-cover, oil-leak]
+    applies_to:
+      chassis_codes: [E46]
+      engines: [M54]
+    summary: >
+      Pelican article for the M54 valve cover on the E46. It treats a leak
+      down the exhaust side or into the spark-plug wells as a failed cover
+      gasket, and it notes that the cover itself can crack near the bolt
+      grommets or the VANOS end. Parts called out are the gasket, bolt
+      grommets, and RTV at the VANOS seams.
+    license:
+      status: public_webpage
+      note: Pelican article. Photo procedure is not reproduced.
+
+  - id: bmw.3.e46.pelican-vanos
+    title: "E46 VANOS actuator replacement"
+    url: https://www.pelicanparts.com/BMW/techarticles/BMW-3-Series-E46/17-ENGINE-VANOS_Actuator_Replacement/17-ENGINE-VANOS_Actuator_Replacement.htm
+    source_type: web_article
+    tier: specialist
+    publisher: Pelican Parts
+    accessed: "2026-11-25"
+    language: en
+    topics: [vanos]
+    applies_to:
+      chassis_codes: [E46]
+    summary: >
+      Pelican article on the E46 double-VANOS actuators. Symptoms it
+      associates with a failing actuator are low power, rough idle, and
+      stalling when stopping, often worse when cold, after camshaft-sensor
+      faults have been ruled out with a scan tool.
+    license:
+      status: public_webpage
+      note: Pelican article. Diagnostic steps are not copied.
+
+  - id: bmw.3.e46.pelican-vanos-line
+    title: "E46 VANOS solenoid oil line"
+    url: https://www.pelicanparts.com/BMW/techarticles/BMW-3-Series-E46/15-ENGINE-VANOS_Solenoid_Oil_Line_Replacement/15-ENGINE-VANOS_Solenoid_Oil_Line_Replacement.htm
+    source_type: web_article
+    tier: specialist
+    publisher: Pelican Parts
+    accessed: "2026-11-25"
+    language: en
+    topics: [vanos, oil-leak]
+    applies_to:
+      chassis_codes: [E46]
+    summary: >
+      Pelican article on the two VANOS solenoids and the oil-supply hose.
+      The hose is described as a leak point at the crimped clamps, which
+      means the hose is replaced as a piece rather than re-clamped.
+    license:
+      status: public_webpage
+      note: Pelican article. Link only.
+
+  - id: bmw.3.e46.pelican-water-pump
+    title: "E46 water pump replacement"
+    url: https://www.pelicanparts.com/BMW/techarticles/BMW-3-Series-E46/28-WATER-Water_Pump_Replacement/28-WATER-Water_Pump_Replacement.htm
+    source_type: web_article
+    tier: specialist
+    publisher: Pelican Parts
+    accessed: "2026-11-25"
+    language: en
+    topics: [cooling, water-pump, thermostat]
+    applies_to:
+      chassis_codes: [E46]
+    summary: >
+      Pelican cooling-system article for the belt-driven E46 pump. It
+      describes overheating at idle that improves with engine speed, a weep
+      hole, and bearing play as failure signs. The thermostat on these cars
+      is electrically heated. Complementary work listed is the belt and
+      radiator hoses.
+    license:
+      status: public_webpage
+      note: Pelican article. The torque sentence in the article says to tighten to specs and does not print the number, so no torque is recorded from it.
+
+  - id: bmw.3.e46.pelican-brakes
+    title: "E46 brake pad replacement"
+    url: https://www.pelicanparts.com/BMW/techarticles/BMW-3-Series-E46/41-BRAKES-Replacing_Your_Brake_Pads/41-BRAKES-Replacing_Your_Brake_Pads.htm
+    source_type: web_article
+    tier: specialist
+    publisher: Pelican Parts
+    accessed: "2026-11-25"
+    language: en
+    topics: [brakes]
+    applies_to:
+      chassis_codes: [E46]
+      year_from: 1999
+      year_to: 2006
+    summary: >
+      Pelican front-pad article for the E46. It says to replace pads at
+      3 mm (0.12 in) or below, notes that the wear sensor is only on one
+      pad per axle, and describes the parking brake as shoes inside the
+      rear rotor hat, separate from the hydraulic caliper.
+    license:
+      status: public_webpage
+      note: Pelican article. The 3 mm wear limit is cited to this page.

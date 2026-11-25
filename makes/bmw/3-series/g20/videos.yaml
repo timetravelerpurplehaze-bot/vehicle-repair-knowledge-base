@@ -1,0 +1,36 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: g20
+notes: >
+  One verified B58 plug video. It was filmed on a 4 Series, which shares the
+  engine. A G20-specific oil or brake video from FCP Euro was not resolved
+  to a watch URL in this pass. oEmbed did not return duration.
+gaps:
+  - "No verified FCP Euro or Pelican YouTube URL was found for a G20 oil change or G20 brake job."
+videos:
+  - id: bmw.3.g20.video-b58-plugs
+    title: "B58 Spark Plug Replacement DIY & How to Read Your Plugs"
+    url: https://www.youtube.com/watch?v=kuOUJWBqZxg
+    channel: kern417
+    accessed: "2026-11-25"
+    tier: community
+    tier_rationale: >
+      Independent owner channel, not FCP Euro or BMW. The car shown is a
+      440i, so the video is included only for the shared B58 plug and coil
+      layout. The presenter is working on a modified engine. Do not treat
+      the plug brand choice as a BMW service spec.
+    applies_to:
+      engines: [B58]
+      chassis_codes: [G20, F30, F31, F34]
+      notes: Filmed on a 440i. Title and narration are about B58 coils and plugs, which the M340i and F30 340i share.
+    procedure_tags: [ignition, spark-plugs]
+    summary: >
+      Community B58 spark-plug replacement. The presenter pulls one plug at
+      a time, notes that the rear cylinders are tighter, and says they leave
+      the factory gap on an OEM-style plug. Useful as a visual of coil access.
+      Confirm the plug part and torque in ISTA or the driver’s technical data
+      for the VIN.
+    license:
+      status: public_webpage
+      note: YouTube video by an individual. URL and a short description only.

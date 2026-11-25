@@ -1,0 +1,14 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: 3-series
+inherits:
+  - makes/bmw/common/warning_lights.yaml
+notes: >
+  Lamps that are shared BMW behavior live in makes/bmw/common. The G20
+  folder holds the indicator list read from the 2022 3 Series sedan
+  handbook. Other generations inherit this file and record the gap where
+  a generation-specific handbook was not transcribed.
+warning_lights: []
+gaps:
+  - "No single 3 Series lamp set covers E21 through G20. Do not apply a G20 icon to an E30 cluster without that car's driver's guide."

@@ -1,0 +1,14 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e30
+inherits:
+  - makes/bmw/common/warning_lights.yaml
+  - makes/bmw/3-series/warning_lights.yaml
+notes: >
+  The E30 uses the service-interval indicator that CBS later replaced.
+  Bentley describes resetting that indicator. The lamp graphics themselves
+  were not transcribed from an E30 handbook.
+gaps:
+  - "E30 warning-lamp list and oil-service light procedure were not copied from the Bentley manual."
+warning_lights: []

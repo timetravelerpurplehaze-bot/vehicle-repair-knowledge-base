@@ -1,0 +1,153 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e46
+procedures:
+  - id: bmw.3.e46.oil-change
+    name: Engine oil and filter change
+    summary: >
+      Drain-and-fill service for the M52 and M54 engines in Pelican's E46
+      article. Warm the oil briefly, support the car, replace the filter and
+      the drain-plug washer, and refill with oil that meets the specification
+      in the owner's manual. Pelican does not print one capacity; it says
+      6 to 9 quarts and tells the reader to check the manual. Bentley's E46
+      book is the professional source for the factory capacity and torque.
+    difficulty: easy
+    applies_to:
+      chassis_codes: [E46]
+      engines: [M52TU, M54]
+      year_from: 1999
+      year_to: 2006
+    tools:
+      - Drain pan
+      - Filter wrench
+      - New drain-plug washer
+    safety_notes:
+      - Do not pull the plug on a fully hot sump.
+      - Support the car on stands.
+    source_ids: [bmw.3.e46.pelican-oil, bmw.3.e46.bentley]
+
+  - id: bmw.3.e46.valve-cover
+    name: Valve cover gasket
+    summary: >
+      Oil at the exhaust side of an M54, or oil in the spark-plug wells, is
+      the leak Pelican's E46 article traces to the valve-cover gasket. The
+      cover can also crack and then has to be replaced, not just resealed.
+      The article uses a new gasket, new bolt grommets, and a small amount
+      of RTV at the VANOS seams. Coil boots that have soaked in oil are
+      replaced with the leak.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E46]
+      engines: [M54]
+    tools:
+      - Socket set
+      - New valve cover gasket and bolt grommets
+      - RTV sealant
+    parts:
+      - name: Valve cover gasket
+        notes: Replace rather than reuse. Cover replacement is required if it is cracked.
+        source_id: bmw.3.e46.pelican-valve-cover
+    safety_notes:
+      - Work on a cool engine so residual oil is not hot.
+    source_ids: [bmw.3.e46.pelican-valve-cover, bmw.3.e46.bentley]
+
+  - id: bmw.3.e46.vanos
+    name: VANOS solenoids, oil line, and actuators
+    summary: >
+      Double VANOS on the E46 six-cylinder uses an oil-pressure actuator on
+      each cam, controlled by a solenoid. Pelican separates a restricted
+      solenoid or a leaking supply hose from a failed actuator. Actuator
+      symptoms they describe are low power, rough idle, and stalling when
+      stopping, often worse cold, after cam-correlation faults are confirmed
+      with a scan tool. The supply hose uses crimped clamps and is replaced
+      as a hose. Bentley's manual is the source for the overhaul procedure
+      and torques.
+    difficulty: difficult
+    applies_to:
+      chassis_codes: [E46]
+      engines: [M52TU, M54, M56, S54]
+    tools:
+      - Scan tool that can read BMW camshaft timing faults
+      - Hand tools
+      - Torque wrench
+    safety_notes:
+      - Do not time the cams without the factory procedure. A solenoid cleaning is a different job from actuator removal.
+    source_ids:
+      - bmw.3.e46.pelican-vanos
+      - bmw.3.e46.pelican-vanos-line
+      - bmw.3.e46.bentley
+    related_procedure_ids: [bmw.common.read-fault-codes]
+
+  - id: bmw.3.e46.cooling
+    name: Water pump, thermostat, and cooling-system service
+    summary: >
+      The E46 pump is belt-driven. Pelican describes overheating at idle that
+      eases as engine speed rises, coolant from the pump weep hole, and
+      bearing play. The thermostat is electrically heated. Their article
+      tells the reader to torque the pump nuts to specification but does not
+      print the number, so this catalog does not invent one. Expansion tank,
+      radiator, and hoses are the usual companions and are covered as cooling
+      service in the Bentley manual.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E46]
+    tools:
+      - Drain pan
+      - Fan and belt tools
+      - Torque wrench
+    safety_notes:
+      - Never open the expansion tank on a hot engine.
+      - Stop if the temperature gauge is in the red. Continued driving overheats the head.
+    source_ids: [bmw.3.e46.pelican-water-pump, bmw.3.e46.bentley]
+
+  - id: bmw.3.e46.brakes
+    name: Brake pad replacement
+    summary: >
+      Hydraulic disc brakes with a separate drum-in-hat parking brake at the
+      rear. Pelican's pad article says to replace pads at 3 mm or less and
+      warns that the wear sensor watches only one pad per axle, so the other
+      pads still need a visual check. Replace the sensor with the pads
+      because the old one gets brittle. Bleed and fluid replacement are a
+      separate maintenance item in the Bentley manual.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E46]
+      year_from: 1999
+      year_to: 2006
+    tools:
+      - Jack stands
+      - 7 mm Allen bit
+      - Piston compressor
+    parts:
+      - name: Brake pad wear sensor
+        notes: One sensor per axle. Pelican recommends a new sensor with the pads.
+        source_id: bmw.3.e46.pelican-brakes
+    fluids:
+      - item: Brake pad minimum thickness
+        spec: "3 mm (0.12 in), per the Pelican E46 pad article"
+        source_id: bmw.3.e46.pelican-brakes
+    safety_notes:
+      - Support the caliper. Do not leave it hanging on the hose.
+      - Bed the pads before relying on full brake performance.
+    source_ids: [bmw.3.e46.pelican-brakes, bmw.3.e46.bentley]
+
+  - id: bmw.3.e46.obd
+    name: Read the malfunction indicator lamp
+    summary: >
+      A lit malfunction indicator on the E46 is an emissions or engine
+      management fault until a scan says otherwise. Bentley advertises BMW
+      OBD-II codes and SAE P-codes in the E46 manual. ISTA is the official
+      workshop path for BMW fault codes and test plans. Do not replace the
+      VANOS hardware or coils on the lamp alone.
+    difficulty: moderate
+    applies_to:
+      chassis_codes: [E46]
+      year_from: 1999
+      year_to: 2006
+    tools:
+      - OBD-II scan tool or ISTA
+    safety_notes:
+      - A flashing MIL means a misfire that can damage the catalyst. Reduce load and diagnose it.
+    source_ids: [bmw.3.e46.bentley, bmw.common.tis-guide]
+    related_procedure_ids: [bmw.common.read-fault-codes]

@@ -1,0 +1,194 @@
+schema_version: "1.0.0"
+id: bmw.3.e36
+make: BMW
+model: 3 Series
+generation_code: e36
+chassis_codes: [E36]
+generation_number: 3
+name: "BMW 3 Series (E36)"
+production:
+  start_year: 1990
+  end_year: 2000
+  ongoing: false
+  notes: >
+    BMW Group Classic dates the E36 to 07/1990-08/2000. The sedan page is
+    07/1990-11/1998. The Newsroom production table lists 1990-2000 and names
+    sedan, coupe, convertible, Touring, Compact, and M3 sedan, coupe, and
+    convertible. The AOS rescue index lists the E36 sedan as 07/1990-03/1999.
+assembly_plants:
+  - Munich
+  - Dingolfing
+  - Regensburg
+  - "Spartanburg (USA)"
+  - "Rosslyn (South Africa)"
+body_styles:
+  - code: E36
+    name: Sedan
+    production_notes: Classic sedan production 07/1990-11/1998. Designed from the start as a four-door.
+    source_ids: [bmw.3.e36.classic-sedan]
+  - code: E36
+    name: Coupe
+    production_notes: Classic says a coupe appeared for the first time in this generation.
+    source_ids: [bmw.3.e36.classic]
+  - code: E36
+    name: Convertible
+    production_notes: Included in the Newsroom body list for 1990-2000.
+    source_ids: [bmw.3.newsroom-50-years-production]
+  - code: E36
+    name: Touring
+    production_notes: Included in the Newsroom body list.
+    source_ids: [bmw.3.newsroom-50-years-production]
+  - code: E36
+    name: Compact
+    production_notes: Classic describes a shortened hatchback Compact.
+    source_ids: [bmw.3.e36.classic]
+  - code: E36
+    name: M3
+    production_notes: Newsroom includes M3 sedan, coupe, and convertible.
+    source_ids: [bmw.3.newsroom-50-years-production]
+markets:
+  - region: Europe
+    notes: >
+      BMW Group names early cars 316i (74 kW/100 PS) and 318i (83 kW/113 PS),
+      then 320i (110 kW/150 PS) and 325i (141 kW/192 PS). VANOS is described
+      as arriving in 1992 on the M3.
+  - region: USA
+    notes: >
+      Bentley covers 1992-1998 318i/is/iC, 323is/iC, 325i/is/iC, 328i/is/iC,
+      and US M3 engines S50US and S52US. It does not use the European M3
+      output figures.
+variants:
+  - name: "318i / 318is / 318iC"
+    engine_codes: [M42, M44]
+    markets: [USA]
+    notes: Bentley lists M42 1.8 liter and M44 1.9 liter OBD-II.
+    source_ids: [bmw.3.e36.bentley]
+  - name: "325i / 325is / 325iC"
+    engine_codes: [M50]
+    markets: [USA]
+    notes: Bentley lists the M50 2.5 liter.
+    source_ids: [bmw.3.e36.bentley]
+  - name: "323is / 323iC"
+    engine_codes: [M52]
+    markets: [USA]
+    notes: Bentley lists the M52 2.5 liter OBD-II.
+    source_ids: [bmw.3.e36.bentley]
+  - name: "328i / 328is / 328iC"
+    engine_codes: [M52]
+    markets: [USA]
+    notes: Bentley lists the M52 2.8 liter OBD-II.
+    source_ids: [bmw.3.e36.bentley]
+  - name: "M3 (US)"
+    engine_codes: [S50US, S52US]
+    markets: [USA]
+    notes: Bentley lists S50US 3.0 liter and S52US 3.2 liter OBD-II.
+    source_ids: [bmw.3.e36.bentley]
+  - name: "M3 (BMW Group figures)"
+    notes: >
+      BMW Group describes the 1992 M3 as 3.0 liters, 210 kW/286 PS, 0-100 km/h
+      in 5.9 seconds, and a 1995 3.2 liter version at 321 PS. Treat that as
+      the company overview, not automatically the US S50/S52 output.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+engines:
+  - engine_code: M42
+    name: "318 1.8 liter"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    used_in: ["318i", "318is", "318iC"]
+    source_ids: [bmw.3.e36.bentley]
+  - engine_code: M44
+    name: "318 1.9 liter OBD-II"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    used_in: ["318i", "318is", "318iC"]
+    source_ids: [bmw.3.e36.bentley]
+  - engine_code: M50
+    name: "325 2.5 liter"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    used_in: ["325i", "325is", "325iC"]
+    notes: >
+      BMW Group gives a 325i figure of 141 kW/192 PS in the European overview.
+      That number is not labeled as the US M50 rating.
+    power:
+      - value: 141
+        unit: kW
+        source_id: bmw.3.bmwgroup-50-jahre
+        notes: BMW Group overview figure, also stated as 192 PS.
+    source_ids: [bmw.3.e36.bentley, bmw.3.bmwgroup-50-jahre]
+  - engine_code: M52
+    name: "323 2.5 liter and 328 2.8 liter"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    used_in: ["323is", "323iC", "328i", "328is", "328iC"]
+    notes: >
+      Bentley assigns the M52 2.5 liter to the 323 and the M52 2.8 liter to
+      the 328, both OBD-II. BMW Group gives the later 328i as 142 kW/193 PS
+      and associates aluminum six-cylinder engines with 1995.
+    source_ids: [bmw.3.e36.bentley, bmw.3.bmwgroup-50-jahre]
+  - engine_code: S50US
+    name: "US M3 3.0 liter"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    used_in: ["M3"]
+    source_ids: [bmw.3.e36.bentley]
+  - engine_code: S52US
+    name: "US M3 3.2 liter OBD-II"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    used_in: ["M3"]
+    source_ids: [bmw.3.e36.bentley]
+  - name: "325td / 325tds / 318tds"
+    fuel: diesel
+    notes: >
+      BMW Group gives 325td 85 kW/115 PS, 325tds 105 kW/143 PS, and 318tds
+      66 kW/90 PS at 5.9 l/100 km. Engine codes are not on that page.
+      Bentley’s US manual does not cover these diesels.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+transmissions:
+  - code: "Getrag S5D 250 G"
+    name: Getrag S5D 250 G
+    type: manual
+    source_ids: [bmw.3.e36.bentley]
+  - code: "Getrag S5D 200 G"
+    name: Getrag S5D 200 G
+    type: manual
+    source_ids: [bmw.3.e36.bentley]
+  - code: "ZF S5D 310 Z"
+    name: ZF S5D 310 Z
+    type: manual
+    source_ids: [bmw.3.e36.bentley]
+  - code: "ZF S5D 320 Z"
+    name: ZF S5D 320 Z
+    type: manual
+    source_ids: [bmw.3.e36.bentley]
+  - code: "A4S 270 R"
+    name: A4S 270 R
+    type: automatic
+    source_ids: [bmw.3.e36.bentley]
+  - code: "A4S 310 R"
+    name: A4S 310 R
+    type: automatic
+    source_ids: [bmw.3.e36.bentley]
+  - code: "A5S 310 Z"
+    name: A5S 310 Z
+    type: automatic
+    source_ids: [bmw.3.e36.bentley]
+drivetrains: ["RWD"]
+notes: >
+  Bentley says the manual covers VANOS on the six-cylinder engines and DISA
+  on the four-cylinder engines, plus OBD. BMW Group says VANOS reached
+  production in 1992 on the M3 specifically. Those statements are both kept.
+  The Z3 is related but is not a 3 Series and is not cataloged here. Classic
+  notes the Z3 was based on the E36.
+gaps:
+  - "European M3 engine code is not taken from Bentley, which prints US S50US and S52US codes."
+  - "Diesel engine codes were not on the BMW Group page."
+  - "No E36 owner's manual lamp list was transcribed."
+source_ids:
+  - bmw.3.e36.classic
+  - bmw.3.e36.classic-sedan
+  - bmw.3.e36.bentley
+  - bmw.3.bmwgroup-50-jahre
+  - bmw.3.newsroom-50-years-production
+  - bmw.3.aos-rescue-sedan

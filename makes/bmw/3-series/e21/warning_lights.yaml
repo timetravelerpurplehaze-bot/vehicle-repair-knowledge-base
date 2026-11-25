@@ -1,0 +1,14 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e21
+inherits:
+  - makes/bmw/common/warning_lights.yaml
+  - makes/bmw/3-series/warning_lights.yaml
+notes: >
+  The E21 predates Check Control as used on later BMWs. Do not apply G20
+  or CBS symbols to this car. No E21 owner's handbook was opened for this
+  catalog, so no E21-specific lamp is invented here.
+gaps:
+  - "E21 indicator and warning lamp list was not sourced from an owner's handbook."
+warning_lights: []

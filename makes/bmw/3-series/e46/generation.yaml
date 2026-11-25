@@ -1,0 +1,167 @@
+schema_version: "1.0.0"
+id: bmw.3.e46
+make: BMW
+model: 3 Series
+generation_code: e46
+chassis_codes: [E46]
+generation_number: 4
+name: "BMW 3 Series (E46)"
+production:
+  start_year: 1997
+  end_year: 2006
+  ongoing: false
+  notes: >
+    BMW Group Classic dates E46 production 12/1997-11/2006 and says the
+    sedan started in May 1998. The Newsroom table lists 1997-2006. The AOS
+    rescue index lists the E46 sedan as 12/1997-02/2005, which is the sedan
+    window rather than the last coupe and convertible. Classic says the E90
+    family replaced it in 2005.
+assembly_plants:
+  - Munich
+  - Dingolfing
+  - Regensburg
+  - "Rosslyn (South Africa)"
+body_styles:
+  - code: E46
+    name: Sedan
+    production_notes: Classic says the sedan was the initial body, May 1998. AOS lists 12/1997-02/2005 for the rescue sheet.
+    source_ids: [bmw.3.e46.classic, bmw.3.aos-rescue-sedan]
+  - code: E46
+    name: Coupe
+    production_notes: BMW Group says an independent coupe appeared in 1999.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+  - code: E46
+    name: Touring
+    production_notes: BMW Group says the Touring followed the coupe.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+  - code: E46
+    name: Convertible
+    production_notes: BMW Group says the cabriolet followed in 2000, with belts integrated in the front seats.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+  - code: E46
+    name: Compact
+    production_notes: >
+      BMW Group says a new Compact arrived in 2001. VALVETRONIC is described
+      on the 316ti Compact that year.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+  - code: E46
+    name: M3 coupe and convertible
+    production_notes: >
+      BMW Group gives the M3 as a 3.2 liter inline-six, 252 kW/343 PS, with
+      a convertible from 2001. The Newsroom table lists M3 coupe and convertible.
+    source_ids: [bmw.3.bmwgroup-50-jahre, bmw.3.newsroom-50-years-production]
+markets:
+  - region: Europe
+    notes: >
+      Launch engines named by BMW Group include 318i, 320i, 323i, 328i, and
+      the 320d as the first BMW diesel with direct injection. The 2000
+      reorder adds 325i and 330i, plus the 330d common-rail diesel.
+  - region: USA
+    notes: >
+      Bentley covers 1999-2005 323i/Ci, 325i/Ci/xi, 328i/Ci, 330i/Ci/xi, and
+      the M3. Haynes and Chilton US books have exclusions that drop M cars
+      and all-wheel drive. Read the title before using them.
+  - region: all-wheel drive
+    notes: Classic says all-wheel drive (xi) returned on this generation.
+variants:
+  - name: "323i / 323Ci"
+    engine_codes: [M52TU]
+    notes: Bentley, M52 TU 2.5 liter.
+    source_ids: [bmw.3.e46.bentley]
+  - name: "328i / 328Ci"
+    engine_codes: [M52TU]
+    notes: Bentley, M52 TU 2.8 liter.
+    source_ids: [bmw.3.e46.bentley]
+  - name: "325i / 325Ci / 325xi"
+    engine_codes: [M54, M56]
+    notes: Bentley, M54 or M56 2.5 liter.
+    source_ids: [bmw.3.e46.bentley]
+  - name: "330i / 330Ci / 330xi"
+    engine_codes: [M54]
+    notes: >
+      Bentley, M54 3.0 liter. BMW Group gives the 330i as 170 kW/231 PS in
+      the 2000 European reorder.
+    source_ids: [bmw.3.e46.bentley, bmw.3.bmwgroup-50-jahre]
+  - name: M3
+    engine_codes: [S54]
+    notes: Bentley, S54 3.2 liter. BMW Group output figure is 252 kW/343 PS.
+    source_ids: [bmw.3.e46.bentley, bmw.3.bmwgroup-50-jahre]
+engines:
+  - engine_code: M52TU
+    name: "323 2.5 liter and 328 2.8 liter"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    used_in: ["323i", "323Ci", "328i", "328Ci"]
+    source_ids: [bmw.3.e46.bentley]
+  - engine_code: M54
+    name: "325 2.5 liter and 330 3.0 liter"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    used_in: ["325i", "325Ci", "325xi", "330i", "330Ci", "330xi"]
+    notes: >
+      Bentley also lists an M56 2.5 liter on the 325. Double VANOS is part
+      of the technical highlights on the Bentley page.
+    power:
+      - value: 170
+        unit: kW
+        source_id: bmw.3.bmwgroup-50-jahre
+        notes: BMW Group figure for the 330i, also stated as 231 PS. Not a 325i figure.
+    source_ids: [bmw.3.e46.bentley, bmw.3.bmwgroup-50-jahre]
+  - engine_code: M56
+    name: "325 2.5 liter SULEV variant"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    used_in: ["325i", "325Ci", "325xi"]
+    notes: Named by Bentley alongside the M54 on 325 models. Market scope is the manual's.
+    source_ids: [bmw.3.e46.bentley]
+  - engine_code: S54
+    name: "M3 3.2 liter"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    used_in: ["M3"]
+    power:
+      - value: 252
+        unit: kW
+        source_id: bmw.3.bmwgroup-50-jahre
+        notes: Also stated as 343 PS.
+    source_ids: [bmw.3.e46.bentley, bmw.3.bmwgroup-50-jahre]
+  - name: "320d and 330d"
+    fuel: diesel
+    notes: >
+      BMW Group calls the launch 320d the first BMW diesel with direct
+      injection and the 2000 330d a 135 kW/184 PS common-rail engine.
+      Engine codes are not on that page. The US Bentley book does not cover them.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+transmissions:
+  - name: Manual gearbox
+    type: manual
+    notes: >
+      Bentley covers manual removal, installation, and external service.
+      Gearbox codes are not printed in the product-page excerpt used here.
+    source_ids: [bmw.3.e46.bentley]
+  - name: Sequential manual (SMG)
+    type: sequential
+    notes: Named on the Bentley E46 product page.
+    source_ids: [bmw.3.e46.bentley]
+  - name: Automatic transmission
+    type: automatic
+    notes: Named on the Bentley E46 product page without a gearbox code in the excerpt.
+    source_ids: [bmw.3.e46.bentley]
+drivetrains: ["RWD", "AWD"]
+notes: >
+  Classic calls the E46 the best-selling BMW series of its time at over
+  3 million units, with xi all-wheel drive and a wide engine range. Engine
+  management systems named by Bentley are Siemens MS 42.0, MS 43.0, MS 45.1,
+  and MS S54. Haynes manual 18022 and the Chilton E46/Z4 book exclude M
+  models and all-wheel drive.
+gaps:
+  - "Manual and automatic gearbox codes are not on the Bentley product page excerpt, so they are not invented."
+  - "US M3 horsepower is not substituted for the BMW Group 252 kW/343 PS figure."
+  - "No E46 driver's handbook lamp list was transcribed."
+source_ids:
+  - bmw.3.e46.classic
+  - bmw.3.e46.bentley
+  - bmw.3.bmwgroup-50-jahre
+  - bmw.3.newsroom-50-years-production
+  - bmw.3.aos-rescue-sedan
+  - bmw.3.haynes-collection

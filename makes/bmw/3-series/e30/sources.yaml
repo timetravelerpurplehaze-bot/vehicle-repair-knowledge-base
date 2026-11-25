@@ -1,0 +1,89 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e30
+sources:
+  - id: bmw.3.e30.classic
+    title: "BMW 3 Series (E30), BMW Group Classic"
+    url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-3-0.bmw-3-series-e30.html
+    source_type: specification
+    tier: official_oem
+    publisher: BMW Group Classic
+    accessed: "2026-11-25"
+    language: en
+    topics: [history, body-styles]
+    applies_to:
+      chassis_codes: [E30]
+    summary: >
+      Official page for the second 3 Series. It records two- and four-door
+      sedans, the Baur top-cabriolet and BMW's own 1985 convertible, the
+      1987 Touring, all-wheel drive, and the M3 from 1986. Production is
+      given as 09/1982-02/1994.
+    license:
+      status: official_public
+      note: BMW Group Classic page. Citation only.
+
+  - id: bmw.3.e30.classic-sedan
+    title: "BMW 3 Series sedan (E30), BMW Group Classic"
+    url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-872-1.bmw-3-series-sedan-e30.html
+    source_type: specification
+    tier: official_oem
+    publisher: BMW Group Classic
+    accessed: "2026-11-25"
+    language: en
+    topics: [body-styles, plants]
+    applies_to:
+      chassis_codes: [E30]
+    summary: >
+      Sedan page. Two-door from 1982, four-door from 1983, production
+      09/1982-08/1991, built in Munich, Dingolfing, Regensburg, and CKD plants.
+    license:
+      status: official_public
+      note: Official Classic page.
+
+  - id: bmw.3.e30.classic-touring
+    title: "BMW 3 Series Touring (E30), BMW Group Classic"
+    url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-418-40.bmw-3-series-touring-e30.html
+    source_type: specification
+    tier: official_oem
+    publisher: BMW Group Classic
+    accessed: "2026-11-25"
+    language: en
+    topics: [touring]
+    applies_to:
+      chassis_codes: [E30]
+    summary: >
+      Touring page. Shown at Frankfurt in 1987, production 01/1988-02/1994,
+      continuing after the sedan stopped.
+    license:
+      status: official_public
+      note: Official Classic page.
+
+  - id: bmw.3.e30.bentley
+    title: "BMW 3 Series (E30) Service Manual 1984-1990"
+    url: https://bentleypubs.com/product/b390/
+    source_type: repair_manual
+    tier: professional_publisher
+    publisher: Bentley Publishers
+    accessed: "2026-11-25"
+    language: en
+    topics: [repair-manual, engine, transmission]
+    identifiers:
+      isbn13: "978-0-8376-1647-6"
+      sku: B390
+    applies_to:
+      chassis_codes: [E30]
+      year_from: 1984
+      year_to: 1990
+      markets: [USA]
+    summary: >
+      Bentley service manual, 560 pages, for the 318i (M10 1.8), 325/e/es
+      (M20 2.7), and 325i/is/convertible (M20 2.5). Transmissions listed are
+      the Getrag 240 and Getrag 260. The publisher page also names L-Jetronic
+      and Motronic coverage, oil-service indicator reset, and wiring schematics.
+      It does not cover every E30 through 1994.
+    license:
+      status: copyrighted_metadata_only
+      note: >
+        Buy the manual. Procedures, torque tables, and wiring inside it are
+        not copied here.

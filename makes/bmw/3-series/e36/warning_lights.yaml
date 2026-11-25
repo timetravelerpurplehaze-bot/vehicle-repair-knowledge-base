@@ -1,0 +1,13 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e36
+inherits:
+  - makes/bmw/common/warning_lights.yaml
+  - makes/bmw/3-series/warning_lights.yaml
+notes: >
+  OBD-II cars in this generation have a malfunction indicator lamp. Bentley
+  says the manual explains that lamp. The symbol list was not transcribed.
+gaps:
+  - "E36 indicator graphics were not taken from an owner's handbook."
+warning_lights: []

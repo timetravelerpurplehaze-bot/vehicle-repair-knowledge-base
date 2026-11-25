@@ -1,0 +1,188 @@
+schema_version: "1.0.0"
+make: BMW
+scope: common
+notes: >
+  Brand-level Check Control behavior and CBS items. Lamps whose color and
+  wording were read from the 2022 3 Series sedan handbook are filed under
+  makes/bmw/3-series/g20/warning_lights.yaml. Older 3 Series clusters are
+  not assumed to use the G20 symbol set.
+gaps:
+  - "Icon colors for the three CBS status symbols are graphics in the maintenance booklet and are not named in the extracted text, so those records use color unspecified."
+  - "A complete lamp list for E21 through F30 was not transcribed because a generation-specific official handbook was not used as a source for those cars."
+warning_lights:
+  - id: bmw.common.wl.check-control
+    name: Check Control message
+    symbol_description: >
+      A warning or indicator symbol in the cluster, usually with a text
+      line and sometimes a chime. Not one single icon.
+    colors: [unspecified]
+    category: check_control
+    meaning: >
+      BMW's Check Control monitor reports faults in the systems it watches.
+      The official FAQ describes each message as indicator or warning lights
+      plus text in the instrument cluster and, when fitted, the Head-up
+      Display. An acoustic signal and a Control Display message may accompany
+      it. Stored messages can be shown again.
+    severity: informational
+    can_drive: true
+    can_drive_notes: >
+      Whether to keep driving depends on the specific message, not on the
+      existence of Check Control itself.
+    recommended_action: >
+      Read the text on the current message. Recall stored messages from the
+      vehicle status or Check Control menu described in that car's driver's guide.
+    source_ids: [bmw.common.check-control-faq]
+
+  - id: bmw.common.wl.color-legend-2004
+    name: Indicator color legend (2004 handbook wording)
+    symbol_description: >
+      The handbook groups lamps by color rather than by a single shared icon.
+    colors: [red, yellow, green, blue]
+    category: indicator
+    meaning: >
+      In the 2004 545i handbook, red means stop immediately or an important
+      reminder, red together with yellow means continue driving moderately,
+      yellow means have the system checked soon or is informational, and
+      green or blue is informational. This wording is from a 5 Series book
+      of that year. Use it as historical BMW practice and confirm against
+      the driver's guide for the specific 3 Series.
+    severity: informational
+    can_drive: true
+    can_drive_notes: The legend is a key to other lamps. The red items in it can mean stop.
+    recommended_action: >
+      Match the lit lamp to the driver's guide for that model year before
+      deciding to continue.
+    applies_to:
+      notes: Source vehicle is a 2004 E60 545i. Not a 3 Series handbook.
+    source_ids: [bmw.common.color-legend-e60]
+
+  - id: bmw.common.wl.cbs-ok
+    name: CBS status, no service currently required
+    symbol_description: >
+      Service-schedule symbol shown with the word OK next to a maintenance
+      line in the US maintenance booklet's symbol key.
+    colors: [unspecified]
+    category: service
+    meaning: >
+      The MY2026 BMW maintenance booklet's symbol key says this state means
+      no service is currently required. Lines called out in that booklet
+      include engine oil, vehicle check, brake pads, and brake fluid.
+    severity: status
+    can_drive: true
+    can_drive_notes: No maintenance action is being requested by this symbol.
+    recommended_action: No service visit is indicated by this symbol alone.
+    source_ids: [bmw.common.maintenance-my2026]
+
+  - id: bmw.common.wl.cbs-approaching
+    name: CBS status, deadline approaching
+    symbol_description: >
+      Service symbol that the booklet says appears in place of OK when a
+      deadline is approaching. The graphic's color is not named in the text.
+    colors: [unspecified]
+    category: service
+    meaning: >
+      The maintenance booklet calls this the service/information approaching
+      deadline symbol. It means the deadline for a service or a state
+      inspection is approaching.
+    severity: service_soon
+    can_drive: true
+    can_drive_notes: The car is not telling the driver to stop. The service date or distance is near.
+    recommended_action: >
+      BMW's booklet recommends contacting an authorized BMW center for an
+      appointment when this symbol replaces OK.
+    source_ids: [bmw.common.maintenance-my2026, bmw.common.maintenance-2015]
+
+  - id: bmw.common.wl.cbs-overdue
+    name: CBS status, deadline passed
+    symbol_description: >
+      Service symbol in the same booklet key for a deadline that has already
+      passed. Color is not named in the extracted text.
+    colors: [unspecified]
+    category: service
+    meaning: >
+      The MY2026 booklet's symbol key says this state means the service
+      deadline has already passed.
+    severity: service_soon
+    can_drive: true
+    can_drive_notes: >
+      The booklet does not describe this symbol as a stop-driving warning.
+      Overdue brake fluid or worn pads still need prompt service.
+    recommended_action: Schedule the overdue maintenance item shown in the service schedule.
+    source_ids: [bmw.common.maintenance-my2026]
+
+  - id: bmw.common.wl.cbs-engine-oil
+    name: CBS engine oil service
+    symbol_description: >
+      A service-schedule row labeled engine oil, with a due date and or
+      remaining distance. Not the red oil-pressure warning.
+    colors: [unspecified]
+    category: service
+    meaning: >
+      Condition Based Service forecasts an engine-oil change from time,
+      distance, and driving profile. The 2015 3/5/7 Series booklet and the
+      MY2026 booklet both list engine oil as its own CBS item. The 2015
+      booklet says the oil should be changed with the engine at operating
+      temperature.
+    severity: service_soon
+    can_drive: true
+    can_drive_notes: A due oil service is not the same lamp as low oil pressure.
+    recommended_action: >
+      Change the oil and filter when this item comes due, using the oil grade
+      printed for that model year. For 2015 US gasoline 3 Series cars other
+      than the 328d, the booklet names BMW High Performance 5W-30 synthetic,
+      part 07 51 0 017 866.
+    source_ids: [bmw.common.maintenance-2015, bmw.common.maintenance-my2026]
+
+  - id: bmw.common.wl.cbs-brake-pads
+    name: CBS front or rear brake service
+    symbol_description: >
+      Separate service-schedule rows for front brakes and rear brakes.
+    colors: [unspecified]
+    category: service
+    meaning: >
+      CBS displays front and rear brake maintenance separately. The 2015
+      booklet lists "Brakes - front and rear separately" among the individual
+      CBS tasks. The MY2026 booklet lists front brake pads and rear brake
+      pads by remaining miles, and notes that on some vehicles the pad status
+      appears only inside about the last 2,000 miles.
+    severity: service_soon
+    can_drive: true
+    can_drive_notes: >
+      A CBS brake line is a forecast. A grinding noise or a red brake-system
+      warning is a different message and is more urgent.
+    recommended_action: >
+      Inspect pad thickness on the axle named by the message. Replace pads in
+      axle sets when they reach the limit in that car's repair information.
+    source_ids: [bmw.common.maintenance-2015, bmw.common.maintenance-my2026]
+
+  - id: bmw.common.wl.cbs-brake-fluid
+    name: CBS brake fluid service
+    symbol_description: A service-schedule row labeled brake fluid, tracked by date.
+    colors: [unspecified]
+    category: service
+    meaning: >
+      Brake fluid is a time-based CBS item. The 2015 booklet lists it
+      separately from pad wear and says its maintenance work is to replace
+      the brake fluid. Disconnecting the battery for long storage interrupts
+      time-based calculations, so the booklet tells owners to have time-based
+      items brought up to date afterward.
+    severity: service_soon
+    can_drive: true
+    can_drive_notes: This row is a fluid change interval, not a hydraulic failure warning.
+    recommended_action: Replace brake fluid when the CBS date is due.
+    source_ids: [bmw.common.maintenance-2015, bmw.common.maintenance-my2026]
+
+  - id: bmw.common.wl.cbs-vehicle-check
+    name: CBS vehicle check
+    symbol_description: A service-schedule row labeled vehicle check, with date and distance.
+    colors: [unspecified]
+    category: service
+    meaning: >
+      Vehicle check is its own CBS line in both the 2015 3/5/7 Series booklet
+      and the MY2026 booklet, alongside oil, brakes, and brake fluid.
+    severity: service_soon
+    can_drive: true
+    recommended_action: >
+      Have the vehicle check performed when the display shows it is due.
+      The scope is the checklist BMW prints for that visit, not a single part.
+    source_ids: [bmw.common.maintenance-2015, bmw.common.maintenance-my2026]

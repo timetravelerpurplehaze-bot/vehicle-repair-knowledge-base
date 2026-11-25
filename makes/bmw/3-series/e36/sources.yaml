@@ -1,0 +1,89 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e36
+sources:
+  - id: bmw.3.e36.classic
+    title: "BMW 3 Series (E36), BMW Group Classic"
+    url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-4-1.bmw-3-series-e36.html
+    source_type: specification
+    tier: official_oem
+    publisher: BMW Group Classic
+    accessed: "2026-11-25"
+    language: en
+    topics: [history, body-styles]
+    applies_to:
+      chassis_codes: [E36]
+    summary: >
+      Official page. E36 presented at the end of 1990, production
+      07/1990-08/2000, with a coupe and a Compact hatch that the predecessor
+      did not have. The Z3 roadster is noted as based on this 3 Series.
+    license:
+      status: official_public
+      note: BMW Group Classic page.
+
+  - id: bmw.3.e36.classic-sedan
+    title: "BMW 3 Series Sedan (E36), BMW Group Classic"
+    url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-464-0.bmw-3-series-sedan-e36.html
+    source_type: specification
+    tier: official_oem
+    publisher: BMW Group Classic
+    accessed: "2026-11-25"
+    language: en
+    topics: [sedan]
+    applies_to:
+      chassis_codes: [E36]
+    summary: >
+      Sedan page. Wheelbase 13 cm longer than the E30, designed as a
+      four-door, production 07/1990-11/1998, mostly Munich with other plants.
+    license:
+      status: official_public
+      note: BMW Group Classic page.
+
+  - id: bmw.3.e36.bentley
+    title: "BMW 3 Series (E36) Service Manual 1992-1998"
+    url: https://bentleypubs.com/product/b398/
+    source_type: repair_manual
+    tier: professional_publisher
+    publisher: Bentley Publishers
+    accessed: "2026-11-25"
+    language: en
+    topics: [repair-manual, vanos, obd]
+    identifiers:
+      isbn13: "978-0-8376-1709-1"
+      sku: B398
+    applies_to:
+      chassis_codes: [E36]
+      year_from: 1992
+      year_to: 1998
+    summary: >
+      Bentley service manual, 760 pages. Engines listed are M42 and M44
+      fours, M50 and M52 sixes, and US M3 engines S50US and S52US. Manual
+      gearboxes listed are Getrag S5D 250 G, Getrag S5D 200 G, ZF S5D 310 Z,
+      and ZF S5D 320 Z. Automatics listed are A4S 270 R, A4S 310 R, and
+      A5S 310 Z. The page says the book covers VANOS, DISA, and OBD, plus
+      wiring schematics.
+    license:
+      status: copyrighted_metadata_only
+      note: Publisher listing. Do not copy the manual's procedures or wiring.
+
+  - id: bmw.3.e36.pelican-water-pump
+    title: "BMW E30/E36 water pump replacement"
+    url: https://www.pelicanparts.com/BMW/techarticles/E36-Water-Pump/E36-water-pump.htm
+    source_type: web_article
+    tier: specialist
+    publisher: Pelican Parts
+    accessed: "2026-11-25"
+    language: en
+    topics: [cooling, water-pump]
+    applies_to:
+      chassis_codes: [E30, E36]
+    summary: >
+      Pelican DIY for the belt-driven water pump on E30 and E36 six-cylinder
+      cars. It explains the plastic-impeller failure, shows a metal-impeller
+      replacement, and states that the four pump nuts in the article are
+      tightened to 8 ft-lb. The model list on the page is E36 318 and 323/325/328
+      body styles. Thermostat replacement is recommended in the same visit.
+    license:
+      status: public_webpage
+      note: Pelican article. The 8 ft-lb figure is cited to this page, not copied as a procedure.

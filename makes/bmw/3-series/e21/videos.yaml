@@ -1,0 +1,7 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e21
+gaps:
+  - "No reputable E21 repair video with a verified title and channel was identified in this pass."
+videos: []

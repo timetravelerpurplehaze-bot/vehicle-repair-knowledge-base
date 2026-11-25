@@ -1,0 +1,318 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: g20
+sources:
+  - id: bmw.3.g20.newsroom-sedan
+    title: "The all-new BMW 3 Series Sedan"
+    url: https://newsroom.bmwgroup.com/global/the-all-new-bmw-3-series-sedan/
+    source_type: press_kit
+    tier: official_oem
+    publisher: BMW Group
+    accessed: "2026-11-25"
+    language: en
+    topics: [press, b48, specifications]
+    applies_to:
+      chassis_codes: [G20]
+    summary: >
+      BMW Group Newsroom launch release for the G20 sedan. It describes the
+      new four-cylinder petrol as B48 and gives a launch output span of
+      110 kW/150 hp to 195 kW/265 hp before the later six-cylinder M
+      Performance model.
+    license:
+      status: official_public
+      note: BMW Group press release. Cited, not republished.
+
+  - id: bmw.3.g20.newsroom-m340i
+    title: "BMW M340i xDrive Touring market launch"
+    url: https://newsroom.bmwgroup.com/global/power-and-athleticism-the-new-bmw-m340i-xdrive-touring-celebrates-its-market-launch/
+    source_type: press_kit
+    tier: official_oem
+    publisher: BMW Group
+    published: "2019-10-24"
+    accessed: "2026-11-25"
+    language: en
+    topics: [b58, m340i, touring]
+    applies_to:
+      chassis_codes: [G20, G21]
+      engines: [B58]
+    summary: >
+      Newsroom launch for the M340i xDrive sedan and Touring. The straight-six
+      is quoted at 275 kW/374 hp and 500 Nm, with a twin-scroll turbo,
+      Valvetronic, Double VANOS, and direct injection at up to 350 bar.
+      0-100 km/h is 4.4 seconds for the sedan and 4.5 seconds for the Touring.
+    license:
+      status: official_public
+      note: Official press release.
+
+  - id: bmw.3.g20.newsroom-m3
+    title: "The new BMW M3 Sedan and M3 Competition, Canada"
+    url: https://newsroom.bmwgroup.com/americas/en-ca/the-new-bmw-m3-sedan-and-bmw-m3-competition-sedan-the-new-bmw-m4-coupe-and-bmw-m4-competition-coupe
+    source_type: press_kit
+    tier: official_oem
+    publisher: BMW Group
+    published: "2020-09"
+    accessed: "2026-11-25"
+    language: en
+    topics: [s58, m3]
+    applies_to:
+      chassis_codes: [G80]
+      engines: [S58]
+    summary: >
+      BMW Canada Newsroom unveil of the G80 M3. It names the S58, quotes
+      473 hp and 503 hp Competition outputs, a 7,200 rpm redline, a manual
+      gearbox on the standard car, and M xDrive for Competition models the
+      following summer. The M4 mentioned in the same release is not a 3 Series.
+    license:
+      status: official_public
+      note: Official Newsroom release. M4 content is out of scope for this catalog.
+
+  - id: bmw.3.g20.newsroom-m3-specs
+    title: "M3 and M3 Competition specifications valid from 03/2021"
+    url: https://newsroom.bmwgroup.com/global/specifications-of-the-bmw-m3-sedan-and-the-bmw-m3-competition-sedan-valid-from-032021/
+    source_type: specification
+    tier: official_oem
+    publisher: BMW Group
+    published: "2021-02-17"
+    accessed: "2026-11-25"
+    language: en
+    topics: [s58, specifications]
+    applies_to:
+      chassis_codes: [G80]
+      engines: [S58]
+    summary: >
+      Newsroom pointer to the official specification sheet for the M3 sedan
+      and M3 Competition sedan valid from March 2021. The sheet is an
+      attachment on the press site. Numeric claims in this catalog are taken
+      from the narrative releases, not retyped from an unread attachment.
+    license:
+      status: official_public
+      note: Press specification. The attachment is BMW copyright.
+
+  - id: bmw.3.g20.m-engine
+    title: "BMW M3 and M4 engine details"
+    url: https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m3-m4-motordetails.html
+    source_type: technical_training
+    tier: official_oem
+    publisher: BMW M
+    published: "2021-02-04"
+    accessed: "2026-11-25"
+    language: en
+    topics: [s58, vanos, valvetronic]
+    applies_to:
+      engines: [S58]
+    summary: >
+      BMW M page in which an engine developer answers questions about the
+      S58. It confirms Valvetronic and a 7,200 rpm redline in park or neutral.
+      The page also discusses how the S58 crank differs from the S55.
+    license:
+      status: official_public
+      note: BMW M editorial page. Short technical confirmations only.
+
+  - id: bmw.3.g20.my-brochure
+    title: "BMW Malaysia M3 G80 brochure"
+    url: https://www.bmw.com.my/content/dam/bmw/marketMY/bmw_com_my/all-models/Brochures/M3G80_M4G82_M4G83_Brochure.pdf
+    source_type: specification
+    tier: official_oem
+    publisher: BMW Malaysia
+    accessed: "2026-11-25"
+    language: en
+    topics: [s58, specifications]
+    applies_to:
+      chassis_codes: [G80]
+      engines: [S58]
+      markets: [Malaysia]
+    summary: >
+      Official BMW Malaysia brochure with a technical-data table for the M3
+      sedan. It lists 2,993 cc, 353 kW (480 hp) and 550 Nm for the M3, and
+      375 kW (510 hp) and 650 Nm for Competition, with a 6-cylinder 4-valve
+      layout. Market figures, not the Canada horsepower quotes.
+    license:
+      status: copyrighted_metadata_only
+      note: Official brochure. The table values used in the generation file are cited. The brochure is not stored.
+
+  - id: bmw.3.g20.au-spec
+    title: "BMW Australia 3 Series sedan specification guide (G20)"
+    url: https://www.bmw.com.au/content/dam/bmw/marketAU/bmw_com/all-models/specification_guide_2021/August-updated/BMW_3_Series_Sedan_Specification_Guide-G20.pdf.asset.1632894960178.pdf
+    source_type: specification
+    tier: official_oem
+    publisher: BMW Australia
+    published: "2021"
+    accessed: "2026-11-25"
+    language: en
+    topics: [specifications, g20]
+    applies_to:
+      chassis_codes: [G20]
+      markets: [Australia]
+    summary: >
+      BMW Australia specification guide titled for the G20. It lists the
+      320i at 135 kW and 300 Nm, the 330i at 190 kW and 400 Nm, the 330e at
+      215 kW, and the M340i xDrive at 285 kW and 500 Nm, all with an 8-speed
+      Steptronic. Fours are 1,998 cc and the M340i six is 2,998 cc.
+    license:
+      status: copyrighted_metadata_only
+      note: Official market guide. Selected outputs are cited. The guide is not copied.
+
+  - id: bmw.3.g20.us-press
+    title: "2019 BMW 3 Series US press specification"
+    url: https://www.bimmerpost.com/goodiesforyou/3/g20/2019-bmw-3-series.pdf
+    source_type: press_kit
+    tier: official_oem
+    publisher: BMW of North America
+    published: "2018-10"
+    accessed: "2026-11-25"
+    language: en
+    topics: [specifications, b46, dimensions]
+    applies_to:
+      chassis_codes: [G20]
+      markets: [USA]
+      year_from: 2019
+      year_to: 2019
+    summary: >
+      US press specification circulated for the 2019 3 Series and mirrored
+      by Bimmerpost. The 330i table lists engine type B46, 1,998 cc, 255 hp,
+      295 lb-ft, an 8HP automatic, oil capacity 5.5 quarts, and the sedan
+      dimensions cited on the generation record. The M340i is announced at
+      382 hp and 369 lb-ft. This file is a press document, not the owner’s manual.
+    license:
+      status: third_party_host
+      note: >
+        BMW NA press material. The copy used is hosted on Bimmerpost, not on
+        press.bmwgroup.com. Figures are cited. The PDF is not stored in the repo.
+
+  - id: bmw.3.g20.realoem-330i
+    title: "RealOEM G20 330i, US, 12/2019"
+    url: https://www.realoem.com/bmw/enUS/partgrp?id=5R13-USA-12-2019-G20-BMW-330i
+    source_type: parts_catalog
+    tier: specialist
+    publisher: RealOEM
+    accessed: "2026-11-25"
+    language: en
+    topics: [parts]
+    applies_to:
+      chassis_codes: [G20]
+      engines: [B46D]
+      markets: [USA]
+      year_from: 2019
+      year_to: 2019
+    summary: >
+      RealOEM catalog for a US December 2019 G20 330i sedan. The page labels
+      the engine B46D. Use it for part numbers, not for torque.
+    license:
+      status: public_webpage
+      note: Parts catalog. Confirm the production date before ordering.
+
+  - id: bmw.3.g20.realoem-m340i
+    title: "RealOEM G20 LCI M340i, US, 03/2025"
+    url: https://www.realoem.com/bmw/enUS/partgrp?id=59FT-USA-03-2025-G20N-BMW-M340i
+    source_type: parts_catalog
+    tier: specialist
+    publisher: RealOEM
+    accessed: "2026-11-25"
+    language: en
+    topics: [parts, lci]
+    applies_to:
+      chassis_codes: [G20]
+      engines: [B58N]
+      markets: [USA]
+      year_from: 2025
+      year_to: 2025
+    summary: >
+      RealOEM catalog for a US March 2025 G20 sedan LCI M340i. The page
+      labels the engine B58N and the chassis string G20N. Earlier M340i cars
+      need their own production-date selection.
+    license:
+      status: public_webpage
+      note: Parts catalog entry for one production month.
+
+  - id: bmw.3.g20.owners-manual
+    title: "2022 BMW 3 Series sedan owner's manual"
+    url: https://www.carmanualdb.com/files/BMW%203%20Series%202022%20%28G20%29%20Owners%20Manual.pdf
+    source_type: owners_manual
+    tier: official_oem
+    publisher: BMW AG
+    published: "2021"
+    accessed: "2026-11-25"
+    language: en
+    topics: [warning-lights, check-control, cbs, owners-manual]
+    applies_to:
+      chassis_codes: [G20]
+      year_from: 2022
+      year_to: 2022
+      markets: [USA]
+    summary: >
+      US English 3 Series sedan owner's manual, marked online edition
+      part number 01405A38F56, VI/21, copyright 2021 BMW AG. It is the source
+      for the G20 warning-lamp records. The integrated handbook in the car
+      can be newer after a remote software upgrade. Prefer the VIN-specific
+      Driver's Guide when the two differ. This PDF is hosted by a third party.
+    license:
+      status: third_party_host
+      note: >
+        Copyright BMW AG. carmanualdb.com is not BMW. Lamp meanings in this
+        catalog are short paraphrases. The manual text is not copied.
+
+  - id: bmw.3.g20.bimmerworld-oil
+    title: "BimmerWorld B58 Inspection I oil kit"
+    url: https://www.bimmerworld.com/Engine/Engine-Maintenance/Inspection-I-Oil-Change-Package-B58-Red-Line-5W30-Synthetic-OEM-Mann-Filter-Kit.html
+    source_type: web_article
+    tier: specialist
+    publisher: BimmerWorld
+    accessed: "2026-11-25"
+    language: en
+    topics: [oil-change, b58]
+    applies_to:
+      engines: [B58]
+      chassis_codes: [F30, F31, F34, G20]
+    summary: >
+      Specialist oil-kit page for turbo B58 cars. Fitment includes F30/F31/F34
+      340i from 2016 and G20 M340i from 2019. The page says total capacity
+      should be close to 6.9 quarts and that the kit contains 7 quarts of
+      5W-30. That is the retailer’s fill guidance for the kit, not a BMW
+      specification label.
+    license:
+      status: public_webpage
+      note: Retailer fitment and fill note. Oil spec still has to match the driver’s guide for the VIN.
+
+  - id: bmw.3.g20.press-lci
+    title: "2024 BMW 3 Series sedan and Touring press kit (Greek PressClub)"
+    url: https://www.press.bmwgroup.com/greece/article/detail/T0442585EL/%CE%B7-%CE%BD%CE%AD%CE%B1-bmw-%CF%83%CE%B5%CE%B9%CF%81%CE%AC-3-sedan-%CE%B7-%CE%BD%CE%AD%CE%B1-bmw-%CF%83%CE%B5%CE%B9%CF%81%CE%AC-3-touring?language=el
+    source_type: press_kit
+    tier: official_oem
+    publisher: BMW Group
+    published: "2024-05-29"
+    accessed: "2026-11-25"
+    language: el
+    topics: [lci, 330e, press]
+    applies_to:
+      chassis_codes: [G20, G21]
+    summary: >
+      Official PressClub kit, in Greek, dated 29 May 2024, for the updated
+      3 Series sedan and Touring. It describes four petrol and four diesel
+      engines plus plug-in hybrids, a standard eight-speed Steptronic, and a
+      19.5 kWh usable high-voltage battery for the 330e. An English twin of
+      this kit was not the page retrieved.
+    license:
+      status: official_public
+      note: Official press kit. The catalog does not translate or store the full text.
+
+  - id: bmw.3.g20.ecs-suspension
+    title: "ECS Tuning G20 suspension fitment note"
+    url: https://www.ecstuning.com/News/BMW_G20_G22_G23_G42_ECS_Turner_Suspension_Upgrades/
+    source_type: web_article
+    tier: specialist
+    publisher: ECS Tuning
+    accessed: "2026-11-25"
+    language: en
+    topics: [suspension, parts]
+    applies_to:
+      chassis_codes: [G20]
+      engines: [B46, B58]
+    summary: >
+      ECS Tuning product news that lists fitment for G20 330i and 330i xDrive
+      as B46 2.0 and G20 M340i and M340i xDrive as B58 3.0. It is an
+      aftermarket suspension listing, included because it independently
+      pairs those chassis and engine codes. It is not a repair procedure.
+    license:
+      status: public_webpage
+      note: Retailer fitment page. Aftermarket parts are outside BMW repair instructions.

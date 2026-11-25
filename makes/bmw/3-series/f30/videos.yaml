@@ -1,0 +1,53 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: f30
+notes: >
+  Titles and channels were confirmed with YouTube oEmbed on 2026-11-25.
+  Duration was not provided by oEmbed.
+videos:
+  - id: bmw.3.f30.video-ofhg
+    title: "How To BMW Oil Filter Housing Gasket N55 N54 F30 335i"
+    url: https://www.youtube.com/watch?v=Fqh6RphSpMo
+    channel: EatSleepDrive
+    accessed: "2026-11-25"
+    tier: community
+    tier_rationale: >
+      Independent BMW DIY channel, not FCP Euro and not BMW. The title
+      names the oil-filter-housing gasket on N55 and N54 engines and an
+      F30 335i, so it is a relevant community walkthrough. Pair it with
+      the FCP Euro written warning about belt ingestion.
+    applies_to:
+      chassis_codes: [F30]
+      engines: [N54, N55]
+      notes: Title names an F30 335i. The N54 is the previous turbo six, shared with the E90 335i.
+    procedure_tags: [ofhg]
+    summary: >
+      Community video of an N55/N54 oil-filter-housing gasket on an F30 335i.
+      The spoken steps are not transcribed.
+    license:
+      status: public_webpage
+      note: YouTube video. Watch URL only.
+
+  - id: bmw.3.f30.video-n55-valve-cover
+    title: "How To Replace The Valve Cover On A BMW N55 Engine (X5, 335i, & More) - DIY, Diagnosis, and Repair"
+    url: https://www.youtube.com/watch?v=4pWXj8Hy4Io
+    channel: FCP Euro
+    accessed: "2026-11-25"
+    tier: specialist
+    tier_rationale: >
+      Official upload on the FCP Euro channel, which is a specialist BMW
+      parts retailer with its own technicians. The title names the N55 and
+      the 335i. The worked car in the companion article is not exclusively
+      a 3 Series, and the channel presents the job as common to N55 engines.
+    applies_to:
+      engines: [N55]
+      notes: Applies to N55 335i cars in E90 late production and F30, and to other N55 chassis.
+    procedure_tags: [valve-cover, pcv]
+    summary: >
+      FCP Euro’s N55 valve-cover video, matching their written guide. It
+      covers diagnosis and replacement of the cover with the integrated
+      separator. Not a BMW Group training film.
+    license:
+      status: public_webpage
+      note: FCP Euro owns the video. The catalog does not download it.

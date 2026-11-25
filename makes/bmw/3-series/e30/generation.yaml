@@ -1,0 +1,151 @@
+schema_version: "1.0.0"
+id: bmw.3.e30
+make: BMW
+model: 3 Series
+generation_code: e30
+chassis_codes: [E30]
+generation_number: 2
+name: "BMW 3 Series (E30)"
+production:
+  start_year: 1982
+  end_year: 1994
+  ongoing: false
+  notes: >
+    BMW Group Classic dates the E30 overall to 09/1982-02/1994. The sedan
+    page is 09/1982-08/1991 and the Touring page is 01/1988-02/1994. The
+    Newsroom production table lists 1982-1994 and names sedan, convertible,
+    Touring, and M3 coupe and convertible.
+assembly_plants:
+  - Munich
+  - Dingolfing
+  - Regensburg
+  - "Rosslyn (South Africa)"
+body_styles:
+  - code: E30
+    name: Two-door sedan
+    production_notes: First body, from 1982. Classic sedan page runs to 08/1991.
+    source_ids: [bmw.3.e30.classic, bmw.3.e30.classic-sedan]
+  - code: E30
+    name: Four-door sedan
+    production_notes: First four-door 3 Series, 1983, per BMW Group Classic.
+    source_ids: [bmw.3.e30.classic, bmw.3.e30.classic-sedan]
+  - code: E30
+    name: Convertible
+    production_notes: >
+      Baur supplied an earlier top-cabriolet. BMW Group Classic says BMW
+      presented its own convertible in 1985. The Newsroom table includes a convertible.
+    source_ids: [bmw.3.e30.classic]
+  - code: E30
+    name: Touring
+    production_notes: >
+      Classic dates Touring production 01/1988-02/1994 and says it was shown
+      at the 1987 Frankfurt show. It continued after sedan production ended.
+    source_ids: [bmw.3.e30.classic-touring]
+  - code: E30
+    name: M3 coupe and convertible
+    production_notes: >
+      Classic says the M3 set the trend from 1986. The BMW Group overview
+      dates the M3 to 1985. Both official wordings are kept rather than collapsed.
+    source_ids: [bmw.3.e30.classic, bmw.3.bmwgroup-50-jahre]
+markets:
+  - region: Europe
+    notes: >
+      BMW Group names 316 and 318i as the entry cars, a 323i, the 1984 325e,
+      the 325i, and diesels 324d (from 1985) and 324td (from 1987).
+  - region: USA
+    notes: >
+      The Bentley E30 manual covers US-market 1984-1990 318i, 325, 325e,
+      325es, 325i, 325is, and 325i convertible. It does not claim to cover
+      the whole European range through 1994.
+variants:
+  - name: "318i"
+    engine_codes: [M10]
+    markets: [USA]
+    notes: Bentley covers the M10 1.8 liter 318i for 1984-1990.
+    source_ids: [bmw.3.e30.bentley]
+  - name: "325e / 325es"
+    engine_codes: [M20]
+    notes: >
+      Bentley calls this the M20 2.7 liter. BMW Group calls the 1984 325e a
+      2.7 liter eta six with a catalyst, quoted at 8.4 l/100 km.
+    source_ids: [bmw.3.e30.bentley, bmw.3.bmwgroup-50-jahre]
+  - name: "325i / 325is"
+    engine_codes: [M20]
+    notes: >
+      Bentley calls this the M20 2.5 liter. BMW Group gives the 325i as
+      126 kW / 171 PS with digital engine electronics.
+    source_ids: [bmw.3.e30.bentley, bmw.3.bmwgroup-50-jahre]
+  - name: "324d / 324td"
+    notes: >
+      BMW Group dates the 324d to 1985 (6.9 l/100 km) and the 324td to 1987
+      at 85 kW / 115 PS with digital diesel electronics. No engine code is
+      given on that page.
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+engines:
+  - engine_code: M10
+    name: "318i 1.8 liter"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    used_in: ["318i"]
+    notes: >
+      Bentley lists Bosch L-Jetronic on the 318i. Coverage in that manual
+      is the 1984-1990 cars, not every E30 318.
+    source_ids: [bmw.3.e30.bentley]
+  - engine_code: M20
+    name: "325e / 325es 2.7 liter"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    used_in: ["325e", "325es"]
+    notes: Bentley lists Motronic on the 325, 325e, and 325es.
+    source_ids: [bmw.3.e30.bentley]
+  - engine_code: M20
+    name: "325i / 325is 2.5 liter"
+    fuel: gasoline
+    aspiration: naturally_aspirated
+    power:
+      - value: 126
+        unit: kW
+        source_id: bmw.3.bmwgroup-50-jahre
+        notes: BMW Group figure of 171 PS for the 325i. Not labeled as a specific market.
+    used_in: ["325i", "325is", "325i Convertible"]
+    notes: Bentley lists Motronic 1.1 on the 325i, 325is, and 325i convertible.
+    source_ids: [bmw.3.e30.bentley, bmw.3.bmwgroup-50-jahre]
+  - name: "324td turbodiesel inline-six"
+    fuel: diesel
+    aspiration: turbo
+    cylinders: 6
+    power:
+      - value: 85
+        unit: kW
+        source_id: bmw.3.bmwgroup-50-jahre
+        notes: Also stated as 115 PS, from 1987.
+    used_in: ["324td"]
+    source_ids: [bmw.3.bmwgroup-50-jahre]
+transmissions:
+  - code: "Getrag 240"
+    name: Getrag 240
+    type: manual
+    notes: Bentley says this manual is used on the four-cylinder cars in its E30 book.
+    source_ids: [bmw.3.e30.bentley]
+  - code: "Getrag 260"
+    name: Getrag 260
+    type: manual
+    notes: Bentley says this manual is used on the six-cylinder cars in its E30 book.
+    source_ids: [bmw.3.e30.bentley]
+drivetrains: ["RWD", "AWD"]
+notes: >
+  BMW Group dates the first series all-wheel drive in the 3 Series to 1985.
+  Classic also notes four-wheel-drive versions. The Newsroom table includes
+  the M3 coupe and convertible in this generation. Sedans were built in
+  Munich, Dingolfing, and Regensburg, plus CKD plants, according to Classic.
+gaps:
+  - "M3 engine code and output were not taken from a dedicated M3 source in this pass."
+  - "Touring and late 1992-1994 cars fall outside the Bentley manual's 1984-1990 coverage."
+  - "No E30-specific warning-lamp handbook was transcribed."
+source_ids:
+  - bmw.3.e30.classic
+  - bmw.3.e30.classic-sedan
+  - bmw.3.e30.classic-touring
+  - bmw.3.e30.bentley
+  - bmw.3.bmwgroup-50-jahre
+  - bmw.3.newsroom-50-years-production

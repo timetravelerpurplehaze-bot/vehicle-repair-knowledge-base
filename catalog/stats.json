@@ -1,0 +1,59 @@
+{
+  "records": 173,
+  "by_type": {
+    "generation": 7,
+    "procedure": 43,
+    "source": 86,
+    "video": 7,
+    "warning_light": 30
+  },
+  "by_scope": {
+    "e21": {
+      "generation": 1,
+      "procedure": 2,
+      "source": 1
+    },
+    "e30": {
+      "generation": 1,
+      "procedure": 3,
+      "source": 4
+    },
+    "e36": {
+      "generation": 1,
+      "procedure": 4,
+      "source": 4
+    },
+    "e46": {
+      "generation": 1,
+      "procedure": 6,
+      "source": 9
+    },
+    "e90": {
+      "generation": 1,
+      "procedure": 10,
+      "source": 14,
+      "video": 4
+    },
+    "f30": {
+      "generation": 1,
+      "procedure": 8,
+      "source": 10,
+      "video": 2
+    },
+    "g20": {
+      "generation": 1,
+      "procedure": 7,
+      "source": 14,
+      "video": 1,
+      "warning_light": 21
+    },
+    "common": {
+      "procedure": 3,
+      "source": 19,
+      "warning_light": 9
+    },
+    "3-series": {
+      "source": 11
+    }
+  }
+}

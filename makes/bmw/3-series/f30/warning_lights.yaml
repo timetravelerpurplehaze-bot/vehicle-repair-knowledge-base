@@ -1,0 +1,15 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: f30
+inherits:
+  - makes/bmw/common/warning_lights.yaml
+  - makes/bmw/3-series/warning_lights.yaml
+notes: >
+  F30 cars use Check Control and CBS. The 2015 US 3 Series maintenance
+  booklet documents the CBS task list. Individual cluster icons were not
+  transcribed from an F30 driver’s handbook, and the G20 icon list is not
+  assumed to match this cluster.
+gaps:
+  - "F30 lamp-by-lamp list was not taken from an owner's manual."
+warning_lights: []

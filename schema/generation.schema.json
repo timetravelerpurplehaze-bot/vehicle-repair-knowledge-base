@@ -1,0 +1,201 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vehicle-repair-knowledge-base.local/schema/generation.schema.json",
+  "title": "Vehicle generation",
+  "description": "One chassis generation. Numeric specifications require a source_id. Unknown engine codes stay omitted rather than guessed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "make",
+    "model",
+    "generation_code",
+    "chassis_codes",
+    "name",
+    "production",
+    "body_styles",
+    "source_ids"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "id": { "$ref": "common.defs.json#/$defs/id" },
+    "make": { "type": "string", "minLength": 1 },
+    "model": { "type": "string", "minLength": 1 },
+    "generation_code": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+$"
+    },
+    "chassis_codes": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "name": { "type": "string", "minLength": 1 },
+    "generation_number": { "type": "integer", "minimum": 1 },
+    "production": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start_year", "notes"],
+      "properties": {
+        "start_year": { "type": "integer", "minimum": 1900, "maximum": 2100 },
+        "end_year": { "type": ["integer", "null"], "minimum": 1900, "maximum": 2100 },
+        "ongoing": { "type": "boolean" },
+        "notes": { "type": "string", "minLength": 10 }
+      }
+    },
+    "assembly_plants": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "body_styles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name"],
+        "properties": {
+          "code": { "type": "string" },
+          "name": { "type": "string", "minLength": 1 },
+          "production_notes": { "type": "string" },
+          "source_ids": {
+            "type": "array",
+            "items": { "$ref": "common.defs.json#/$defs/id" }
+          }
+        }
+      }
+    },
+    "markets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["region", "notes"],
+        "properties": {
+          "region": { "type": "string" },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "chassis_codes": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "engine_codes": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "markets": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "notes": { "type": "string" },
+          "source_ids": {
+            "type": "array",
+            "items": { "$ref": "common.defs.json#/$defs/id" }
+          }
+        }
+      }
+    },
+    "engines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "source_ids"],
+        "properties": {
+          "engine_code": { "type": "string" },
+          "name": { "type": "string" },
+          "displacement_cc": { "type": "integer" },
+          "cylinders": { "type": "integer" },
+          "fuel": {
+            "type": "string",
+            "enum": ["gasoline", "diesel", "hybrid", "plug_in_hybrid", "electric", "other"]
+          },
+          "aspiration": {
+            "type": "string",
+            "enum": ["naturally_aspirated", "turbo", "twin_turbo", "electric", "other"]
+          },
+          "power": {
+            "type": "array",
+            "items": { "$ref": "common.defs.json#/$defs/citedValue" }
+          },
+          "torque": {
+            "type": "array",
+            "items": { "$ref": "common.defs.json#/$defs/citedValue" }
+          },
+          "used_in": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "notes": { "type": "string" },
+          "source_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "common.defs.json#/$defs/id" }
+          }
+        }
+      }
+    },
+    "transmissions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "source_ids"],
+        "properties": {
+          "code": { "type": "string" },
+          "name": { "type": "string" },
+          "type": {
+            "type": "string",
+            "enum": ["manual", "automatic", "dual_clutch", "sequential", "other"]
+          },
+          "notes": { "type": "string" },
+          "source_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "common.defs.json#/$defs/id" }
+          }
+        }
+      }
+    },
+    "drivetrains": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "dimensions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "value", "unit", "source_id"],
+        "properties": {
+          "name": { "type": "string" },
+          "value": { "type": ["number", "string"] },
+          "unit": { "type": "string" },
+          "applies_to": { "type": "string" },
+          "source_id": { "$ref": "common.defs.json#/$defs/id" }
+        }
+      }
+    },
+    "notes": { "type": "string" },
+    "gaps": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "common.defs.json#/$defs/id" }
+    }
+  }
+}

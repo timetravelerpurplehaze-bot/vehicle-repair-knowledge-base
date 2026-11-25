@@ -1,0 +1,364 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: g20
+inherits:
+  - makes/bmw/common/warning_lights.yaml
+  - makes/bmw/3-series/warning_lights.yaml
+notes: >
+  Lamp groups below are the ones named in the 2022 US 3 Series sedan
+  owner's manual (part 01405A38F56). Wording is paraphrased. The manual
+  groups them under red, yellow, green, blue, gray, and white headings.
+  Several of the lights are also checked briefly when drive-ready state
+  is switched on. Stored Check Control text is opened from CAR, Vehicle
+  status, Check Control messages. A software update can change the
+  integrated handbook after this PDF was printed.
+gaps:
+  - "Coolant-level and oil-pressure messages exist as Check Control text in this generation, but a dedicated icon name for each was not isolated in the lamp section that was read, so they are not given their own records."
+  - "Driver-assistance icons beyond the common collision and stability set (lane-change arrows, speed-limit assistant, extended traffic-jam assistant) were not each given a record."
+warning_lights:
+  - id: bmw.3.g20.wl.seatbelt
+    name: Safety belt reminder
+    symbol_description: Seat-belt symbol for the front seats. A separate symbol can mark an unbuckled rear seat.
+    colors: [red]
+    category: warning
+    meaning: >
+      The 2022 3 Series manual says this light flashes or stays on when the
+      driver or front passenger belt is not fastened. A load on the passenger
+      seat can also trigger it.
+    severity: informational
+    can_drive: true
+    can_drive_notes: The car will drive. The reminder is telling an occupant to buckle.
+    recommended_action: Fasten the belt and make sure it sits on the body, not on cargo.
+    applies_to:
+      chassis_codes: [G20]
+      year_from: 2022
+      year_to: 2022
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.airbag
+    name: Airbag system
+    symbol_description: Airbag symbol in the red-lamp group.
+    colors: [red]
+    category: warning
+    meaning: >
+      The manual says the airbag system and seat-belt tensioners may not work
+      when this lamp is on.
+    severity: service_immediately
+    can_drive: true
+    can_drive_notes: >
+      The manual does not say to abandon the car. It does say to have it
+      checked immediately, because the restraints may not deploy.
+    recommended_action: Have a BMW center or another qualified shop check the restraint system before the next trip if possible.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.parking-brake
+    name: Parking brake
+    symbol_description: Brake symbol showing that the parking brake is applied.
+    colors: [red]
+    category: indicator
+    meaning: The manual lists this red light as the parking brake being set.
+    severity: status
+    can_drive: false
+    can_drive_notes: Release the parking brake before driving. The light should then go out.
+    recommended_action: Release the parking brake using the control described in the driver’s guide.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.brake-system
+    name: Brake system
+    symbol_description: Brake warning in the red group, distinct from the parking-brake-set light.
+    colors: [red]
+    category: warning
+    meaning: >
+      The 2022 manual’s red-light section says the brake system is impaired.
+      Its instruction is to continue at a moderate pace and have the car
+      checked immediately.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: >
+      The manual explicitly says to continue moderately, not to treat every
+      red brake symbol as a parking brake that is merely on. Stopping ability
+      may be reduced.
+    recommended_action: Drive moderately to a place where the brake system can be checked the same day.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.abs
+    name: Antilock braking system
+    symbol_description: ABS letters or symbol in the yellow group.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      The manual says the brake assistant may not activate. Normal braking
+      remains, but stopping distance can be longer and abrupt braking should
+      be avoided.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: Drive so that you do not need a sudden stop. Have ABS checked immediately.
+    recommended_action: Have the ABS checked by a qualified shop before continued hard use.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.dsc-active
+    name: DSC regulating
+    symbol_description: DSC symbol flashing.
+    colors: [yellow]
+    category: indicator
+    meaning: >
+      While the symbol flashes, DSC is applying brake and drive torque to
+      stabilize the car. The manual says to slow down and match the conditions.
+    severity: status
+    can_drive: true
+    can_drive_notes: Flashing means the system is working, not that it has failed.
+    recommended_action: Reduce speed. If the light stays on after the car is stable, treat it as a fault.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.dsc-fault
+    name: DSC malfunction
+    symbol_description: DSC symbol lit continuously.
+    colors: [yellow]
+    category: warning
+    meaning: The manual says a continuous DSC light means DSC has malfunctioned.
+    severity: service_immediately
+    can_drive: true
+    can_drive_notes: Stability control may be unavailable. The manual says to have the system checked immediately.
+    recommended_action: Have DSC checked. Do not disable what is left of the system to “clear” the lamp.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.dsc-off
+    name: DSC off or DTC on
+    symbol_description: DSC-off symbol, steady.
+    colors: [yellow]
+    category: indicator
+    meaning: >
+      The manual uses this yellow light for DSC switched off or for DTC
+      dynamic traction control switched on. It is a mode, unless it appeared
+      without a button press.
+    severity: status
+    can_drive: true
+    can_drive_notes: Traction and stability help are reduced on purpose in these modes.
+    recommended_action: Switch DSC back on when the mode is no longer wanted. If the light was not selected, have the car checked.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.tire-ftm
+    name: Flat tire monitor
+    symbol_description: Tire-pressure warning associated with the flat tire monitor.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      The manual says FTM has detected a loss of pressure in a tire. The
+      instruction is to reduce speed and stop cautiously, without sudden
+      braking or steering.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: Only far enough to leave traffic and inspect the tire. A second tire failure is not guaranteed to be detected the same way.
+    recommended_action: Stop, inspect the tires, and repair or replace the damaged one before continuing.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.tpm
+    name: Tire pressure monitor
+    symbol_description: Tire symbol for the sensor-based pressure monitor.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      Steady light: the monitor reports low pressure or a flat tire. Follow
+      the Check Control text. A light that flashes and then stays on means
+      the system cannot detect a loss. The manual lists radio interference,
+      a failed reset, a wheel without electronics, or a malfunction.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: A reported flat is a stop-and-inspect condition. A monitoring fault still means a puncture might not be announced.
+    recommended_action: Set the pressures on the door placard, or have a wheel without a sensor repaired. Reset the monitor only after the pressures are correct.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.steering
+    name: Steering system
+    symbol_description: Steering warning in the yellow group.
+    colors: [yellow]
+    category: warning
+    meaning: The manual says the steering system may not be working.
+    severity: service_immediately
+    can_drive: true
+    can_drive_notes: Power steering effort can change suddenly. The manual says to have the system checked.
+    recommended_action: Have the steering system checked before a long drive.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.emissions
+    name: Emissions warning
+    symbol_description: Engine or emissions symbol in the yellow group.
+    colors: [yellow]
+    category: warning
+    meaning: >
+      Steady: the manual says emissions are deteriorating and the car should
+      be checked as soon as possible. Flashing under some conditions: excessive
+      misfiring. The manual says to reduce speed and have the system checked
+      immediately because a short period of misfire can damage the catalytic
+      converter.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: A steady lamp can be driven to a shop. A flashing lamp means reduce speed now.
+    recommended_action: Read the codes. Do not keep a flashing misfire lamp at highway load.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.high-beam
+    name: High beams
+    symbol_description: Blue high-beam symbol.
+    colors: [blue]
+    category: indicator
+    meaning: The manual lists this blue light as the high beams being on.
+    severity: status
+    can_drive: true
+    recommended_action: Dip the beams for oncoming traffic. A failed bulb is not what this blue light means.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.turn-signal
+    name: Turn signal
+    symbol_description: Green arrow for the selected direction.
+    colors: [green]
+    category: indicator
+    meaning: >
+      The manual says the green indicator shows the turn signal is on, and
+      that unusually fast blinking means a turn-signal bulb has failed.
+    severity: status
+    can_drive: true
+    can_drive_notes: Fast blinking is still drivable. Replace the failed bulb so the signal is visible.
+    recommended_action: If the click is rapid, find the failed bulb on that side.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.low-beam
+    name: Low beams
+    symbol_description: Green headlamp symbol.
+    colors: [green]
+    category: indicator
+    meaning: The manual lists this green light as the low beams being switched on.
+    severity: status
+    can_drive: true
+    recommended_action: No repair. Confirm the exterior lamps actually light if the symbol and the road do not agree.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.fuel-reserve
+    name: Fuel reserve
+    symbol_description: Yellow indicator next to the fuel gauge once the reserve is reached.
+    colors: [yellow]
+    category: indicator
+    meaning: >
+      The manual says a yellow indicator illuminates when the fuel reserve is
+      reached. Range is estimated. With less than about 30 miles or 50 km
+      remaining, the manual warns that engine operation is no longer assured.
+    severity: informational
+    can_drive: true
+    can_drive_notes: Drive to fuel. Do not count on the last displayed mile.
+    recommended_action: Refuel. The filler side is marked by the arrow next to the pump symbol.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.oil-temp
+    name: High engine oil temperature
+    symbol_description: Red temperature indicator associated with the oil-temperature display.
+    colors: [red]
+    category: warning
+    meaning: >
+      The manual’s oil-temperature section says a hot engine puts the pointer
+      or the LEDs at the high end and that a red indicator is displayed, with
+      a Check Control message. Cold oil is the low end of the same gauge and
+      is not this warning.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: Ease off and let the temperature fall. Do not keep high rpm with the red temperature warning showing.
+    recommended_action: Reduce load. If the warning returns at normal driving, have the cooling and oil level checked.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.drivetrain-hot
+    name: Reduced drive power, hot drivetrain
+    symbol_description: Power-gauge icon for an overheated drivetrain, listed with the red lights.
+    colors: [red]
+    category: warning
+    meaning: The manual says drive power is reduced because the drivetrain is overheated.
+    severity: drive_with_caution
+    can_drive: true
+    can_drive_notes: The car may continue with less power. Forcing it will not restore output.
+    recommended_action: Drive gently until the warning clears. Have the cooling system checked if it returns in ordinary use.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.drivetrain-cold
+    name: Reduced drive power, cold drivetrain
+    symbol_description: Power-gauge icon for a cold drivetrain, listed with the blue lights.
+    colors: [blue]
+    category: indicator
+    meaning: The manual says available drive power can be reduced because the drivetrain is cold.
+    severity: status
+    can_drive: true
+    can_drive_notes: This is a warm-up limit, not a failure.
+    recommended_action: Drive moderately until the power gauge returns to its normal range.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.pedestrian
+    name: Pedestrian warning
+    symbol_description: Forward-collision symbol aimed at a person or cyclist, in the red group.
+    colors: [red]
+    category: driver_assistance
+    meaning: >
+      The manual says a flashing light and a chime mean a collision with a
+      detected person or cyclist is imminent. The driver has to brake or
+      steer. This is an assistance warning, not a fault lamp.
+    severity: informational
+    can_drive: true
+    can_drive_notes: The immediate action is to avoid the collision. The lamp is not stored as a workshop fault by itself.
+    recommended_action: Brake or evade. Do not rely on the system to finish the stop.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual]
+
+  - id: bmw.3.g20.wl.check-control-stored
+    name: Stored Check Control messages
+    symbol_description: Check Control symbol indicating at least one message is displayed or stored.
+    colors: [unspecified]
+    category: check_control
+    meaning: >
+      The 2022 manual says a Check Control message is a symbol plus text in
+      the cluster and, if fitted, the Head-up Display, sometimes with a sound
+      and a Control Display note. Some messages stay until the fault is gone
+      and can be hidden for about 8 seconds. Others hide after about 20
+      seconds and remain stored.
+    severity: informational
+    can_drive: true
+    can_drive_notes: Read the specific stored message. This symbol only means one exists.
+    recommended_action: >
+      In iDrive, open CAR, then Vehicle status, then Check Control messages.
+      Urgent messages can show extra text on the Control Display automatically.
+    applies_to:
+      chassis_codes: [G20]
+    source_ids: [bmw.3.g20.owners-manual, bmw.common.check-control-faq]

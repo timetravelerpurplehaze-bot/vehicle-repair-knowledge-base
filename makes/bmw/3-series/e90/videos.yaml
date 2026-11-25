@@ -1,0 +1,96 @@
+schema_version: "1.0.0"
+make: BMW
+model: 3 Series
+scope: e90
+notes: >
+  Titles and channels were read from YouTube oEmbed on 2026-11-25. Duration
+  was not returned by oEmbed, so it is omitted. None of these are BMW’s own
+  channel.
+videos:
+  - id: bmw.3.e90.video-n52-water-pump
+    title: "BMW N52 electric water pump thermostat replacement n53 n54 n55 e90 e91 e91 e93 e81 e82 e84 e87 e88"
+    url: https://www.youtube.com/watch?v=qnnEmeoV7gs
+    channel: VYS Garage
+    accessed: "2026-11-25"
+    tier: community
+    tier_rationale: >
+      Independent DIY channel, not a parts retailer or BMW. The title
+      explicitly names the N52 pump and thermostat and the E90 family, so
+      it is indexed as a community walkthrough rather than a specialist
+      production.
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+      engines: [N52, N53, N54, N55]
+      notes: Title also names 1 Series chassis that share these engines.
+    procedure_tags: [cooling, water-pump, thermostat]
+    summary: >
+      Community video whose title covers electric water-pump and thermostat
+      replacement on the N52 and related N5x engines, including E90-family
+      chassis. Pair it with the Pelican E90 pump article.
+    license:
+      status: public_webpage
+      note: YouTube video. The catalog stores the watch URL only.
+
+  - id: bmw.3.e90.video-n55-water-pump
+    title: "DIY: BMW electric water pump replacement N55 X1 335i 535i 335xi"
+    url: https://www.youtube.com/watch?v=LOB0frIfOZ8
+    channel: Ovalbore
+    accessed: "2026-11-25"
+    tier: community
+    tier_rationale: >
+      Independent DIY channel. The car in the title is an X1, and the
+      description discusses an N55 and says the job resembles a 335xi.
+      Indexed as related-engine footage, not as an E90-filmed FCP Euro video.
+    applies_to:
+      engines: [N55, N54, N52]
+      notes: Filmed on an X1 N55. Title also names 335i, 535i, and 335xi.
+    procedure_tags: [cooling, water-pump]
+    summary: >
+      Electric water-pump replacement on an N55, with the presenter
+      comparing the layout to turbo and non-turbo N5x cars including the
+      335xi. Use the E90 Pelican article for the sedan-specific access notes.
+    license:
+      status: public_webpage
+      note: YouTube video. URL and metadata only.
+
+  - id: bmw.3.e90.video-battery
+    title: "Do you need to register/code a new battery? Does your E90 have IBS?"
+    url: https://www.youtube.com/watch?v=DnEqHfa747A
+    channel: Adrian B.
+    accessed: "2026-11-25"
+    tier: community
+    tier_rationale: >
+      Independent explainer, not BMW training and not a shop series. It is
+      useful because the title is specifically about whether an E90 has an
+      intelligent battery sensor. Registration itself should still be done
+      with a tool that implements BMW’s service function.
+    applies_to:
+      chassis_codes: [E90, E91, E92, E93]
+    procedure_tags: [battery, ibs]
+    summary: >
+      Short community explanation of when an E90 battery replacement needs
+      registration or coding. Read it with the E90Post written guide. It is
+      not an ISTA demonstration.
+    license:
+      status: public_webpage
+      note: YouTube video. URL only.
+
+  - id: bmw.3.e90.video-ofhg-de
+    title: "BMW N52 Ölfiltergehäusedichtungen wechseln"
+    url: https://www.youtube.com/watch?v=8h1nouIEpw8
+    channel: AcureTech
+    accessed: "2026-11-25"
+    tier: community
+    tier_rationale: >
+      German independent DIY channel. The title is specifically the N52 oil
+      filter housing gasket. Indexed as a community visual reference next to
+      the English FCP Euro article.
+    applies_to:
+      engines: [N52]
+    procedure_tags: [ofhg]
+    summary: >
+      German-language N52 oil-filter-housing gasket replacement. The spoken
+      procedure is not transcribed here.
+    license:
+      status: public_webpage
+      note: YouTube video. URL and title only.
