@@ -1,0 +1,69 @@
+schema_version: 1.0.0
+id: bmw.5.e12
+make: BMW
+model: 5 Series
+generation_code: e12
+chassis_codes:
+- E12
+name: BMW 5 Series (E12)
+production:
+  start_year: 1972
+  end_year: 1981
+  ongoing: false
+  notes: BMW Group Classic dates E12 sedan production 06/1972–07/1981 and calls it the first 5 Series,
+    successor to the New Class. The April 2010 BMW Group history does not print the E12 code. It dates
+    the debut to the 1972 Frankfurt show and says the first generation sold almost 700,000 units.
+body_styles:
+- name: Sedan
+  production_notes: Four-door sedan. Classic notes a minor visual change for model year 1977. Paul Bracq
+    design with double headlamps.
+  source_ids:
+  - bmw.5.e12.source.e12-classic
+variants:
+- name: '520'
+  engine_codes: []
+  notes: '1972 debut April 2010 BMW history: four-cylinder, 115 hp, shown at Frankfurt 1972. Engine code
+    is not printed.'
+  source_ids:
+  - bmw.5.e12.source.e12-classic
+- name: 520i
+  engine_codes: []
+  notes: '1972 debut April 2010 BMW history: four-cylinder, 130 hp. Engine code is not printed.'
+  source_ids:
+  - bmw.5.e12.source.e12-classic
+- name: '525'
+  engine_codes: []
+  notes: 'second year of production April 2010 BMW history: first six-cylinder in the line, 145 hp. Engine
+    code is not printed.'
+  source_ids:
+  - bmw.5.e12.source.e12-classic
+- name: M535i
+  engine_codes: []
+  notes: '1980 April 2010 BMW history: 160 kW/218 hp six-cylinder, presented by BMW Motorsport.'
+  source_ids:
+  - bmw.5.e12.source.e12-classic
+- name: 518 / 518i / 528 / 528i / 530i / 535i
+  engine_codes: []
+  notes: summer 1972 to mid-1981, as grouped by BMW Group Classic reproductions Named together on the
+    BMW Group Classic reproductions page for the E12. That page does not assign an engine code or power
+    figure to each name.
+  source_ids:
+  - bmw.5.e12.source.e12-classic
+engines: []
+transmissions: []
+drivetrains:
+- rear-wheel drive
+notes: No all-wheel-drive system is described for the E12 on the Classic page or the 2010 history. The
+  xDrive name is not used.
+gaps:
+- Classic leaves displacement, output, and engine type blank on the E12 model page. Do not fill those
+  blanks from memory.
+- A hydrogen test car based on the first-generation 5 Series is mentioned for 1976 in the April 2010 history.
+  It is a research vehicle, not a series model.
+- No public repair procedure with printed torque values was found for the E12 in this pass. Parts identification
+  is the practical public source.
+source_ids:
+- bmw.5.e12.source.e12-classic
+- bmw.5.e12.source.e12-history-2010
+- bmw.5.e12.source.e12-classic-parts
+- bmw.5.e12.source.e12-realoem

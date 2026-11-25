@@ -1,0 +1,6 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: e12
+warning_lights: []
+notes: Only messages with a cited page are listed. Generic BMW lamps stay out of this file.

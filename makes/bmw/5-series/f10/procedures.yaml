@@ -1,0 +1,259 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: f10
+procedures:
+- id: bmw.5.f10.procedure.f10-n20-ofhg
+  name: N20 oil-filter housing gasket
+  summary: The N20 and N26 housing gasket dries out and leaks at the front of the block. FCP Euro includes
+    the 2012–2016 528i and xDrive. The intake and the DME have to move to reach the rear bolt, and the
+    cooling system is drained because the cooler is part of the housing. BMW’s mix on that page is 50/50
+    coolant to water. Walk the housing bolts in evenly. The article says this leak does not throw the
+    belt the way older BMW housings did, and it still says not to leave the leak.
+  difficulty: moderate
+  tools:
+  - 8 mm, 10 mm, 11 mm, and 13 mm sockets
+  - E10 and E12 sockets
+  - T30 Torx
+  - oil-filter cap socket
+  - torque wrench
+  source_ids:
+  - bmw.5.f10.source.f10-n20-ofhg
+  torque_specs:
+  - fastener: oil-filter housing bolts
+    value: 22
+    unit: Nm
+    notes: 22 Nm
+    source_id: bmw.5.f10.source.f10-n20-ofhg
+  - fastener: oil-cooler bolts
+    value: 18
+    unit: Nm
+    notes: 18 Nm plus 20 degrees in the step text; the summary line at the end of the article prints 18
+      Nm without the angle
+    source_id: bmw.5.f10.source.f10-n20-ofhg
+  - fastener: oil-filter cap
+    value: 25
+    unit: Nm
+    notes: 25 Nm
+    source_id: bmw.5.f10.source.f10-n20-ofhg
+  - fastener: DME bolts
+    value: 12
+    unit: Nm
+    notes: 12 Nm
+    source_id: bmw.5.f10.source.f10-n20-ofhg
+  - fastener: intake-manifold nuts
+    value: 15
+    unit: Nm
+    notes: 15 Nm, from the center outward
+    source_id: bmw.5.f10.source.f10-n20-ofhg
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N20
+    - N26
+    year_from: 2012
+    year_to: 2016
+    notes: 'Models named on the page: 528i.'
+- id: bmw.5.f10.procedure.f10-n20-valve-cover
+  name: N20 valve cover gasket
+  summary: The plastic N20 cover uses a rubber gasket that hardens and leaks. FCP Euro includes the 2012–2016
+    528i. The fuel system, vacuum pump, and camshaft adjusters come off before the twenty cover bolts.
+    The article says to check the timing chain while the cover is off, because the N20 chain is a known
+    failure, and to keep debris out of the valvetrain. A cracked cover is called out as roughly a $450
+    part on that page. Fuel lines are under pressure.
+  difficulty: difficult
+  tools:
+  - E6, E8, E10, and E18 sockets
+  - T30 and a stubby T40
+  - 8 mm, 10 mm, 12 mm, 14 mm, and 17 mm sockets
+  - torque wrench
+  source_ids:
+  - bmw.5.f10.source.f10-n20-vcg
+  - bmw.5.f10.source.f10-n20-chain-1
+  - bmw.5.f10.source.f10-nhtsa-n20-chain
+  torque_specs:
+  - fastener: valve cover bolts
+    value: 9
+    unit: Nm
+    notes: 9 Nm, in the pattern the article shows, in two passes
+    source_id: bmw.5.f10.source.f10-n20-vcg
+  - fastener: high-pressure fuel-pump bolts
+    value: 12
+    unit: Nm
+    notes: 12 Nm, with the cam lobe at its lowest point
+    source_id: bmw.5.f10.source.f10-n20-vcg
+  - fastener: camshaft-adjuster fasteners
+    value: 5.5
+    unit: Nm
+    notes: 5.5 Nm
+    source_id: bmw.5.f10.source.f10-n20-vcg
+  - fastener: injector line fittings
+    value: 13
+    unit: Nm
+    notes: 13 Nm
+    source_id: bmw.5.f10.source.f10-n20-vcg
+  - fastener: strut-brace bolts
+    value: 56
+    unit: Nm
+    notes: 56 Nm plus 90 degrees
+    source_id: bmw.5.f10.source.f10-n20-vcg
+  video_ids:
+  - bmw.5.f10.video.f10-n20-valvetronic
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N20
+    - N26
+    year_from: 2012
+    year_to: 2016
+    notes: 'Models named on the page: 528i.'
+- id: bmw.5.f10.procedure.f10-n20-timing-chain
+  name: N20 timing chain and oil-pump chain
+  summary: FCP Euro’s two-part N20 chain articles include the 2012–2016 528i. Part 1 is removal and part
+    2 prints the reassembly torque table, including the crankshaft bolt angle. Those angles are left on
+    the article rather than copied into a second list here. The NHTSA-hosted warranty extension covers
+    F10 528i and 528i xDrive sedans with the N20 built from 22 August 2011 to 29 June 2015, for 7 years
+    or 70,000 miles in the US. That bulletin is a warranty action, not a DIY. The chain job is an engine-timing
+    procedure. A wrong crank or cam position bends valves.
+  difficulty: difficult
+  tools: []
+  source_ids:
+  - bmw.5.f10.source.f10-n20-chain-1
+  - bmw.5.f10.source.f10-n20-chain-2
+  - bmw.5.f10.source.f10-nhtsa-n20-chain
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N20
+    year_from: 2012
+    year_to: 2016
+    notes: 'Models named on the page: 528i.'
+- id: bmw.5.f10.procedure.f10-n20-water-pump
+  name: N20 electric water pump and thermostat
+  summary: FCP Euro’s pump-and-thermostat article includes the 2012–2016 528i and xDrive. The pump is
+    electric. The page prints a 50/50 coolant-to-water mix for warm climates and 60/40 for colder climates,
+    and it does not print a fastener torque. This is not the N52 or N54 pump procedure.
+  difficulty: moderate
+  tools: []
+  source_ids:
+  - bmw.5.f10.source.f10-n20-pump
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N20
+    - N26
+    year_from: 2012
+    year_to: 2016
+    notes: 'Models named on the page: 528i.'
+- id: bmw.5.f10.procedure.f10-n55-leaks
+  name: N55 oil leaks, valve cover and filter housing
+  summary: FCP Euro’s N55 guide puts the N55B30M0 in the 2009–2017 F10, F11, and F07 535i and says every
+    N55 it lists holds 6.5 litres (6.9 US quarts) of Longlife-01 or Longlife-01 FE oil. The same page
+    describes the plastic valve cover, which is also the PCV reservoir, and the oil-filter housing gasket.
+    Housing oil can reach the belt and be driven through the front crank seal. No housing or cover torque
+    for the N55 was printed on the pages opened. ECS Tuning’s film is the N55 cover and names the 535i.
+  difficulty: moderate
+  tools: []
+  source_ids:
+  - bmw.5.f10.source.f10-n55-guide
+  video_ids:
+  - bmw.5.f10.video.f10-n55-vcg
+  - bmw.5.f10.video.f10-n55-oil
+  applies_to:
+    chassis_codes:
+    - F10
+    - F11
+    - F07
+    engines:
+    - N55
+    year_from: 2009
+    year_to: 2017
+    notes: 'Models named on the page: 535i.'
+- id: bmw.5.f10.procedure.f10-n63-care
+  name: Original N63 customer-care inspection
+  summary: The NHTSA-hosted customer-care bulletin covers F10 550i cars built from March 2010 to July
+    2013 and F07 Gran Turismo cars built from September 2009 to June 2012, on the original N63. It is
+    not a recall. The inspection can replace the hot-film air-mass sensors, piezo high-pressure injectors,
+    vacuum pump, low-pressure fuel sensor and feed line, turbo intake seals, and crankcase-ventilation
+    hoses. The companion timing-chain bulletin checks the chains, reprograms a shorter oil interval, and
+    then changes the oil and filter. IA Euro’s guide separates this original N63, which has no Valvetronic
+    and holds about 9.0 to 9.5 litres depending on drivetrain, from the later N63TU. The FCP Euro oil
+    video is titled for the N63TU and is not the customer-care procedure.
+  difficulty: difficult
+  tools: []
+  source_ids:
+  - bmw.5.f10.source.f10-nhtsa-n63-ccp
+  - bmw.5.f10.source.f10-nhtsa-n63-chain
+  - bmw.5.f10.source.f10-n63-guide
+  video_ids:
+  - bmw.5.f10.video.f10-n63-oil
+  applies_to:
+    chassis_codes:
+    - F10
+    - F07
+    engines:
+    - N63
+    year_from: 2009
+    year_to: 2013
+    notes: 'Models named on the page: 550i.'
+- id: bmw.5.f10.procedure.f10-n63-valve-seals
+  name: N63 and S63 valve-stem seals, scope only
+  summary: Oil use on the N63 is not one fault. IA Euro separates valve-stem seals, turbo seals, and crankcase
+    ventilation, and it says BMW’s timing-chain check names original-N63 dates only. ECS Tuning sells
+    an in-car seal tool for N63 and S63 and lists the F07 550i, F10 550i, F10 M5, F90 M5, and G30 M550i
+    xDrive. The page says the N62 tool does not fit. No seal-job torque was copied from a bulletin into
+    this entry. This is not a driveway gasket job.
+  difficulty: difficult
+  tools:
+  - AGA N63 valve-stem-seal tool kit
+  source_ids:
+  - bmw.5.f10.source.f10-n63-guide
+  - bmw.5.f10.source.f10-ecs-vss-tool
+  applies_to:
+    chassis_codes:
+    - F10
+    - F07
+    - F90
+    - G30
+    engines:
+    - N63
+    - S63
+    notes: 'Models named on the page: 550i, M5, M550i.'
+- id: bmw.5.f10.procedure.f10-battery-registration
+  name: Register a replacement battery
+  summary: The NHTSA-hosted battery bulletin includes F10 and F07 cars produced from September 2010. Registration
+    uses the ISTA test plan it names, “Register battery replacement,” under Service functions, Body, Power
+    supply, Battery. Replacing the battery without that step leaves the charging system on the old battery’s
+    profile. The Kies Motorsports video shows the idea on other F chassis with My Carly and is not an
+    F10-specific menu.
+  difficulty: moderate
+  tools:
+  - BMW ISTA, or a scan tool that can run the battery-registration service function
+  source_ids:
+  - bmw.5.f10.source.f10-nhtsa-battery
+  video_ids:
+  - bmw.5.f10.video.f10-battery-registration
+  applies_to:
+    chassis_codes:
+    - F10
+    - F07
+    year_from: 2010
+- id: bmw.5.f10.procedure.f11-air-spring
+  name: F11 air suspension, community video only
+  summary: No Pelican, FCP Euro, or BMW bulletin page for the F11 or F07 air springs was opened. MiroGT’s
+    video is titled as an F11 air-suspension replacement in under an hour. It is catalogued so the job
+    is not invisible, and it is not a verified factory procedure. The car should be supported so a collapsed
+    air spring is not holding the body. F07 is not in the title.
+  difficulty: moderate
+  tools: []
+  source_ids:
+  - bmw.5.f10.source.f10-specs-2011
+  video_ids:
+  - bmw.5.f10.video.f11-air-suspension
+  applies_to:
+    chassis_codes:
+    - F11

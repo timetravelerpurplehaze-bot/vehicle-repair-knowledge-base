@@ -1,0 +1,351 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: g30
+videos:
+- id: bmw.5.g30.video.g30-530-oil
+  title: BMW 530i (G30) Oil Change with Reminder Reset
+  url: https://www.youtube.com/watch?v=mGohpP64Qxo
+  channel: EuroCars LLC
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: The title is a G30 530i oil change and reminder reset. EuroCars LLC is not one of the
+    large BMW parts publishers. No written torque was found to check the film against. RealOEM is the
+    source that the US 530i sample is a B46.
+  procedure_tags:
+  - oil_service
+  - service_reset
+  summary: The title is a G30 530i oil change and reminder reset. EuroCars LLC is not one of the large
+    BMW parts publishers. No written torque was found to check the film against. RealOEM is the source
+    that the US 530i sample is a B46.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 695
+  applies_to:
+    chassis_codes:
+    - G30
+    engines:
+    - B46
+    notes: 'Models named on the page: 530i.'
+- id: bmw.5.g30.video.g30-cabin
+  title: How to replace cabin filter on BMW 5series G30 540i
+  url: https://www.youtube.com/watch?v=gnaAp8eHh2U
+  channel: MvpFix
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: Title names the G30 540i cabin filter. Short community video. No FCP Euro or Pelican
+    G30 cabin-filter article was opened.
+  procedure_tags:
+  - cabin_filter
+  summary: Title names the G30 540i cabin filter. Short community video. No FCP Euro or Pelican G30 cabin-filter
+    article was opened.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 121
+  applies_to:
+    chassis_codes:
+    - G30
+    engines:
+    - B58
+    notes: 'Models named on the page: 540i.'
+- id: bmw.5.g30.video.g30-b58-ofh
+  title: BMW B58 Oil Filter Housing Replacement | ECS DIY
+  url: https://www.youtube.com/watch?v=vzExYwr-Y4o
+  channel: ECS Tuning
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ECS Tuning housing replacement for the B58. The title does not say G30. FCP Euro’s 540i
+    fitment is the link to the G30.
+  procedure_tags:
+  - oil_filter_housing
+  summary: ECS Tuning housing replacement for the B58. The title does not say G30. FCP Euro’s 540i fitment
+    is the link to the G30.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 2799
+  applies_to:
+    engines:
+    - B58
+- id: bmw.5.g30.video.g30-b58-pump
+  title: BMW B58 Water Pump & Thermostat Housing Replacement | ECS Tuning DIY
+  url: https://www.youtube.com/watch?v=jzy7ya6cnuo
+  channel: ECS Tuning
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ECS Tuning B58 water-pump and thermostat housing DIY. Chassis is not in the title. Relevant
+    to the G30 540i because that car’s parts listing uses the B58.
+  procedure_tags:
+  - cooling_system
+  summary: ECS Tuning B58 water-pump and thermostat housing DIY. Chassis is not in the title. Relevant
+    to the G30 540i because that car’s parts listing uses the B58.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 2851
+  applies_to:
+    engines:
+    - B58
+- id: bmw.5.g30.video.g30-zf8
+  title: ZF 8-Speed Transmission Oil Change (BMW, Audi, VW, Dodge, Land Rover, Toyota, & More)
+  url: https://www.youtube.com/watch?v=kXKhZievmSI
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro ZF 8HP fluid service. It does not name the G30. The M550i press release does
+    say that model uses an eight-speed Steptronic. Fill method still has to match the exact 8HP variant.
+  procedure_tags:
+  - zf_fluid_service
+  summary: FCP Euro ZF 8HP fluid service. It does not name the G30. The M550i press release does say that
+    model uses an eight-speed Steptronic. Fill method still has to match the exact 8HP variant.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 1046
+- id: bmw.5.g30.video.f90-oil
+  title: BMW F90 M5 Oil Change DIY (2017-2024) + RESET THE OIL LIGHT
+  url: https://www.youtube.com/watch?v=JXZl1WznHkg
+  channel: Kies Motorsports
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Kies Motorsports titles the film as an F90 M5 oil change with the oil-light reset. This
+    is one of the public places the F90 code appears. BMW’s 2017 M5 press text does not print F90.
+  procedure_tags:
+  - oil_service
+  - service_reset
+  summary: Kies Motorsports titles the film as an F90 M5 oil change with the oil-light reset. This is
+    one of the public places the F90 code appears. BMW’s 2017 M5 press text does not print F90.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 360
+  applies_to:
+    chassis_codes:
+    - F90
+    engines:
+    - S63
+    year_from: 2017
+    year_to: 2024
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.g30.video.f90-brakes
+  title: 'HOW TO: Change your FRONT + REAR Brake Pads | BMW F90 M5'
+  url: https://www.youtube.com/watch?v=MR0xWR7hKsY
+  channel: Kies Motorsports
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Kies Motorsports front and rear pad procedure titled for the F90 M5. Rotors are not
+    in the title.
+  procedure_tags:
+  - brakes
+  summary: Kies Motorsports front and rear pad procedure titled for the F90 M5. Rotors are not in the
+    title.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 883
+  applies_to:
+    chassis_codes:
+    - F90
+    engines:
+    - S63
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.g30.video.f90-brakes-full
+  title: BMW F90 M5 - Upgrading BRAKE PADS, ROTORS, & BRAKE FLUID
+  url: https://www.youtube.com/watch?v=aVpdZZe9-OM
+  channel: Kies Motorsports
+  duration_seconds: 1209
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Kies Motorsports shop video titled for the F90 M5 brakes and fluid.
+  procedure_tags:
+  - brakes
+  summary: Kies Motorsports replaces F90 M5 pads, rotors, and brake fluid. This is a larger job than the
+    pads-only film already in the catalog.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - F90
+    engines:
+    - S63
+- id: bmw.5.g30.video.f90-plugs
+  title: UPGRADING your F90 M5 (S63) with NGK SPARK PLUGS and DINAN IGNITION COILS
+  url: https://www.youtube.com/watch?v=FVpmIJDI8SM
+  channel: Kies Motorsports
+  duration_seconds: 843
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Kies Motorsports titles the film as an F90 M5 S63 plug and coil job.
+  procedure_tags:
+  - spark-plugs
+  - ignition-coils
+  summary: Kies Motorsports installs spark plugs and ignition coils on an F90 M5 and names the S63. The
+    parts in the title are an upgrade, so torque still has to match the engine.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - F90
+    engines:
+    - S63
+- id: bmw.5.g30.video.f90-intercoolers
+  title: How to UPGRADE your M5 (F90) INTERCOOLERS with CSF
+  url: https://www.youtube.com/watch?v=AnU-3IJONb0
+  channel: Kies Motorsports
+  duration_seconds: 787
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Kies Motorsports shop installation titled for the F90 M5 intercoolers.
+  procedure_tags:
+  - cooling
+  summary: Kies Motorsports installs CSF intercoolers on an F90 M5. It is an upgrade of the charge coolers,
+    not the N63 low-temperature radiator bulletin.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - F90
+    engines:
+    - S63
+- id: bmw.5.g30.video.f90-exhaust
+  title: DINAN Exhaust for M5 2017-2024 | Installation and Review
+  url: https://www.youtube.com/watch?v=CPuuuIjB8rw
+  channel: Kies Motorsports
+  duration_seconds: 488
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Kies Motorsports installation film for the 2017-2024 M5, which is the F90.
+  procedure_tags:
+  - exhaust
+  summary: Kies Motorsports installs a Dinan exhaust on the 2017-2024 M5 and reviews it. Aftermarket exhaust,
+    so hanger and tip details differ from the original system.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - F90
+    engines:
+    - S63
+- id: bmw.5.g30.video.f90-suspension
+  title: Upgrading our F90 M5 SUSPENSION with DINAN suspension links!
+  url: https://www.youtube.com/watch?v=DzIPpwVmKPA
+  channel: Kies Motorsports
+  duration_seconds: 351
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Kies Motorsports shop video titled for F90 M5 suspension links.
+  procedure_tags:
+  - suspension
+  summary: Kies Motorsports installs Dinan suspension links on an F90 M5. Link geometry is an alignment
+    job afterward.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - F90
+    engines:
+    - S63
+- id: bmw.5.g30.video.b58-guide
+  title: 'BMW B58 Engine Guide: Everything You Need To Know'
+  url: https://www.youtube.com/watch?v=XEP-P6nkAAM
+  channel: FCP Euro
+  duration_seconds: 2268
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro engine guide for the B58, which is the G30 540i engine on the parts listing
+    cited in this folder.
+  procedure_tags:
+  - engine-guide
+  summary: FCP Euro overview of the B58. The G30 540i uses the B58B30M0 on the FCP Euro gasket fitment.
+    The film is not shot as a G30-only procedure.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    engines:
+    - B58
+- id: bmw.5.g30.video.b58tu-ofh
+  title: BMW X3 Oil Filter Housing Replacement DIY (2020-2024 BMW G01 X3, G02 X4, M40i, B58TU Engine)
+  url: https://www.youtube.com/watch?v=CPd2gkeEyvc
+  channel: FCP Euro
+  duration_seconds: 4470
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro DIY for the B58TU housing. The title is an X3, not a G30. Indexed as the same
+    engine-family job.
+  procedure_tags:
+  - oil-filter-housing
+  summary: FCP Euro oil-filter housing replacement on a B58TU, filmed on an X3 M40i. Later B58 cars share
+    the plastic housing theme. Confirm the housing part against the 540i before using the film.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    engines:
+    - B58
+- id: bmw.5.g30.video.b58-oil-pump
+  title: BMW G20 M340i B58 Oil Pump Replacement | ECS DIY
+  url: https://www.youtube.com/watch?v=6veoT50tsSQ
+  channel: ECS Tuning
+  duration_seconds: 2181
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ECS Tuning shop DIY for the B58 oil pump. Filmed on a G20, catalogued because the G30
+    540i uses a B58.
+  procedure_tags:
+  - oil-pump
+  summary: ECS Tuning replaces the B58 oil pump on a G20 M340i. The title is not a G30. Use it only after
+    the pump part number matches the 540i.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    engines:
+    - B58
+- id: bmw.5.g30.video.f90-build
+  title: Building my Dad's 700+ HP "Sleeper" BMW F90 M5
+  url: https://www.youtube.com/watch?v=W_ycg2BiFAQ
+  channel: Kies Motorsports
+  duration_seconds: 1474
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Kies Motorsports titles the film as their F90 M5. It shows shop work on that chassis
+    rather than a single DIY.
+  procedure_tags:
+  - inspection
+  summary: Kies Motorsports shop film of work on an F90 M5. It is a project build rather than one service
+    procedure, so it is tagged as an inspection of that car.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - F90
+    engines:
+    - S63
+- id: bmw.5.g30.video.ewp-bleed
+  title: BMW Electric Water Pump Bleeding Procedure
+  url: https://www.youtube.com/watch?v=zXhwpFzsySw
+  channel: FCP Euro
+  duration_seconds: 230
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro bleed film. No chassis in the title. Indexed as the shared electric-pump bleed
+    used on later 5 Series engines.
+  procedure_tags:
+  - cooling
+  - bleed
+  summary: Short FCP Euro bleed procedure for BMW electric water pumps. It does not name the G30. It applies
+    where the car has an electric pump, which the B58 and B46 cars do.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+notes: Titles and channels were read from YouTube oEmbed on 2026-11-25. duration_seconds comes from YouTube
+  metadata because oEmbed does not return length.

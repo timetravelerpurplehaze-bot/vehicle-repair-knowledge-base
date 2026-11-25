@@ -1,0 +1,7 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: g60
+videos: []
+notes: Titles and channels were checked with YouTube oEmbed. duration_seconds is the watch-page length
+  captured with the title, which oEmbed does not return.

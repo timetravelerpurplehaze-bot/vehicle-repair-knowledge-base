@@ -1,0 +1,134 @@
+schema_version: 1.0.0
+id: bmw.5.e34
+make: BMW
+model: 5 Series
+generation_code: e34
+chassis_codes:
+- E34
+name: BMW 5 Series (E34)
+production:
+  start_year: 1987
+  end_year: 1996
+  ongoing: false
+  notes: 'BMW Group Classic: presented January 1988, production 11/1987–06/1996, sedan or Touring, more
+    than 1,300,000 units. April 2010 history, which does not print the E34 code, matches the 1988 introduction
+    and the 1.3 million sales figure.'
+body_styles:
+- name: Sedan
+  production_notes: 'Launch body. April 2010 history: longer than the previous sedan, with more interior
+    space.'
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+- name: Touring
+  production_notes: First 5 Series Touring, revealed at Frankfurt 1992. Self-levelling rear axle from
+    the start. About 125,000 Touring sales by 1996.
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+variants:
+- name: 520i / 525i / 530i / 535i / 524td
+  engine_codes: []
+  notes: '1988 April 2010 history: first 1988 models, all six-cylinders, 115–211 hp.'
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+- name: 525i
+  engine_codes:
+  - M20
+  - M50
+  - M50TU
+  notes: 1989-1995 Bentley coverage Bentley E34 manual lists 525i engines M20, M50, and M50TU with VANOS.
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+- name: 530i
+  engine_codes:
+  - M60
+  notes: 1992 April 2010 history introduces V8 530i and 540i in 1992. Bentley lists the 530i on the M60.
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+- name: 535i
+  engine_codes:
+  - M30
+  notes: 1989-1995 Bentley coverage Bentley lists the 535i on the M30.
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+- name: 540i
+  engine_codes:
+  - M60
+  notes: 1992 V8 introduced in 1992 per the April 2010 history. Bentley lists the 540i on the M60, including
+    Touring.
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+- name: 518i
+  engine_codes: []
+  notes: '1993 April 2010 history: four-cylinder entry model. Engine code is not printed there.'
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+- name: M5
+  engine_codes:
+  - S38B36
+  - S38B38
+  notes: '1988-09 to 1995-07 Classic: S38B36, 3,535 cc, 315 hp, used up until January 1992, production
+    09/1988–09/1993. S38B38, 3,795 cc, 340 hp, launched January 1992, production 12/1991–07/1995. April
+    2010 history: M5 Touring joined in 1992. Both Classic pages limit top speed to 250 km/h.'
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+engines:
+- engine_code: M20
+  name: M20
+  notes: Bentley E34 manual, 525i.
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+- engine_code: M50
+  name: M50
+  notes: Bentley E34 manual, 525i.
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+- engine_code: M50TU
+  name: M50TU
+  notes: Bentley E34 manual, 525i with VANOS.
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+- engine_code: M30
+  name: M30
+  notes: Bentley E34 manual, 535i.
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+- engine_code: M60
+  name: M60
+  notes: Bentley E34 manual, 530i and 540i V8.
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+- engine_code: S38B36
+  name: S38B36
+  notes: E34 M5, 3,535 cc, 315 hp (232 kW) at 6,900 rpm, individual throttles. Classic.
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+- engine_code: S38B38
+  name: S38B38
+  notes: E34 M5 from January 1992, 3,795 cc, 340 hp (250 kW) at 6,900 rpm. Classic calls it the biggest
+    six-cylinder BMW had built.
+  source_ids:
+  - bmw.5.e34.source.e34-classic
+transmissions: []
+drivetrains:
+- rear-wheel drive
+notes: 'The xDrive brand is not used on these pages. All-wheel drive does exist: Classic says rear-wheel
+  or four-wheel drive, and the April 2010 history says the first 5 Series with electronically controlled
+  all-wheel drive launched in 1991, with variable front-to-rear distribution and a rear differential lock.
+  Touring could be ordered with all-wheel drive.'
+gaps:
+- Classic also lists natural gas alongside petrol and diesel, and four-, six-, or eight-cylinder engines.
+  It does not name the gas model.
+- 'April 2010 history: six-cylinder engines later gained four-valve heads and VANOS. Catalyst emission
+  control was standard from the start of this generation.'
+- ASC was available in addition to ABS. Electronically controlled dampers and Servotronic were options.
+- Haynes 81–91 petrol manual covers early E34 518i, 520i, 525i, 530i, and 535i through 1991 and excludes
+  DOHC, V8, diesel, and 4x4. It does not cover the later M50/M60 cars. Use the Bentley E34 book for those.
+source_ids:
+- bmw.5.e34.source.e34-classic
+- bmw.5.e34.source.e34-m5-315
+- bmw.5.e34.source.e34-m5-340
+- bmw.5.e34.source.e34-history-2010
+- bmw.5.e34.source.e34-bentley
+- bmw.5.e34.source.e34-haynes-81-91
+- bmw.5.e34.source.e34-bimmerforums
+- bmw.5.e34.source.e34-realoem

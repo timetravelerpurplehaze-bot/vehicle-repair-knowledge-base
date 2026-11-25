@@ -1,0 +1,194 @@
+schema_version: 1.0.0
+id: bmw.5.e39
+make: BMW
+model: 5 Series
+generation_code: e39
+chassis_codes:
+- E39
+name: BMW 5 Series (E39)
+production:
+  start_year: 1995
+  end_year: 2004
+  ongoing: false
+  notes: 'BMW Group Classic: fourth generation, production 04/1995–05/2004, sales almost 1.5 million.
+    April 2010 history: debut at Frankfurt 1995, Touring in 1997, 1.47 million units by early 2004. US
+    Bentley coverage is 1997–2003.'
+body_styles:
+- name: Sedan
+  production_notes: Debut body, 1995. Light-alloy suspension. April 2010 history says this was the first
+    large-scale production car made almost completely of light alloy.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: Touring
+  production_notes: 'Introduced 1997. Classic: Touring rear axles have air suspension and level control.'
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+variants:
+- name: 520i / 523i
+  engine_codes: []
+  notes: April 1996 – August 2003 Haynes petrol coverage Named on the Haynes six-cylinder petrol manual.
+    That page prints capacities 2.0 litre (1991 cc) and does not print engine codes. Bentley US manual
+    does not list 520i or 523i.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: 525i
+  engine_codes:
+  - M52
+  - M52TU
+  - M54
+  notes: 1997-2003 Bentley; Pelican sedan/wagon 2001-2003 Bentley covers 525i with M52, M52 TU, and M54.
+    Pelican oil article dates the 525i sedan and wagon to 2001–03.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: 528i
+  engine_codes:
+  - M52
+  - M52TU
+  notes: 1997-2000 Pelican; within 1997-2003 Bentley Pelican dates the 528i sedan and wagon to 1997–00.
+    FCP Euro valve-cover article treats the E39 528i with the E46.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: 530i
+  engine_codes:
+  - M54
+  notes: 2001-2003 Pelican dates the 530i sedan to 2001–03. RealOEM sample catalog is a US sedan, M54,
+    automatic, left-hand drive. Haynes lists a 3.0 litre (2979 cc) six.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: 535i
+  engine_codes: []
+  notes: 1996-2004 Haynes exclusion Named only as an exclusion on the Haynes six-cylinder petrol manual.
+    No engine code was printed for an E39 535i on the pages opened.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: 540i
+  engine_codes:
+  - M62
+  - M62TU
+  notes: 1997-2003 Bentley V8 coverage. Pelican dates the 540i sedan and wagon to 1997–03 and uses it
+    for the remote oil-filter housing.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: M5
+  engine_codes:
+  - S62B50
+  notes: '1998-10 to 2003-06 Classic: S62B50, 4,941 cc, 400 hp (294 kW) at 6,600 rpm, individual throttles,
+    double VANOS, six-speed manual, 0–100 km/h in 5.3 s, top speed 250 km/h. No M5 Touring is described
+    on that page.'
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+engines:
+- engine_code: M52
+  name: M52
+  notes: 'Bentley: early six-cylinder, with M52 TU update. Pelican engine-management article distinguishes
+    single VANOS and double VANOS on the E39 sixes.'
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- engine_code: M52TU
+  name: M52TU
+  notes: Bentley spelling M52 TU. Technical update of the M52.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- engine_code: M54
+  name: M54
+  notes: Bentley six-cylinder. RealOEM E39 530i sample is M54. Pelican 525i/530i from 2001.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- engine_code: M62
+  name: M62
+  notes: Bentley V8, with M62 TU update, used in the 540i.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- engine_code: M62TU
+  name: M62TU
+  notes: Bentley spelling M62 TU.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- engine_code: S62B50
+  name: S62B50
+  notes: 'E39 M5. Classic: first V8 in an M car, 4,941 cc, 400 hp, double VANOS.'
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+transmissions:
+- name: Getrag S5D 250G
+  type: manual
+  notes: Listed on the Bentley E39 manual product page.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: Getrag S6S 420G
+  type: manual
+  notes: Listed on the Bentley E39 manual product page. Classic separately says the M5 uses a six-speed
+    manual.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: ZF S5D 320Z
+  type: manual
+  notes: Listed on the Bentley E39 manual product page.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: A4S 270R
+  type: automatic
+  notes: Bentley E39 automatic coverage.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: A4S 310R
+  type: automatic
+  notes: Bentley E39 automatic coverage.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: A5S 360R
+  type: automatic
+  notes: Bentley E39 automatic coverage.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: A5S 390R
+  type: automatic
+  notes: Bentley E39 automatic coverage.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: A5S 325Z
+  type: automatic
+  notes: Bentley E39 automatic coverage.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: A5S 560Z
+  type: automatic
+  notes: Bentley E39 automatic coverage.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+- name: A5S 440Z
+  type: automatic
+  notes: Bentley E39 automatic coverage.
+  source_ids:
+  - bmw.5.e39.source.e39-classic
+drivetrains:
+- rear-wheel drive
+notes: None of the opened E39 sources describe all-wheel drive or xDrive. Bentley’s covered models are
+  525i, 528i, 530i, and 540i.
+gaps:
+- US owner literature of this era uses Sport Wagon for the Touring. Pelican and Bentley both use that
+  US naming alongside Sedan.
+- 'April 2010 history: launch straight-sixes were 150–193 hp, V8s returned in 1996, and the 1998 M5 was
+  294 kW/400 hp. Light rings for the position lights were added in 2000.'
+- DSC, multifunction steering wheel, navigation, and active seats are named as equipment themes. They
+  are not universal standard equipment on every car.
+- Cooling-system, window-regulator, VANOS, and oil-leak work are the public DIY focus for this generation.
+  Subframe and bushing procedures were not found on a page opened for this catalog.
+source_ids:
+- bmw.5.e39.source.e39-classic
+- bmw.5.e39.source.e39-m5-classic
+- bmw.5.e39.source.e39-history-2010
+- bmw.5.e39.source.e39-bentley
+- bmw.5.e39.source.e39-haynes-petrol
+- bmw.5.e39.source.e39-pelican-index
+- bmw.5.e39.source.e39-pelican-oil
+- bmw.5.e39.source.e39-pelican-ofh
+- bmw.5.e39.source.e39-pelican-vcg
+- bmw.5.e39.source.e39-pelican-coolant
+- bmw.5.e39.source.e39-pelican-brakes
+- bmw.5.e39.source.e39-pelican-window
+- bmw.5.e39.source.e39-pelican-dme
+- bmw.5.e39.source.e39-fcp-vcg
+- bmw.5.e39.source.e39-realoem-530i
+- bmw.5.e39.source.e39-bimmerforums
+- bmw.5.e39.source.e39-owners-manual-portal

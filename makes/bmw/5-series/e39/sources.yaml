@@ -1,0 +1,337 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: e39
+sources:
+- id: bmw.5.e39.source.e39-classic
+  title: BMW 5 Series (E39)
+  url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-11-0.bmw-5-series-e39.html
+  source_type: specification
+  tier: official_oem
+  publisher: BMW Group Classic
+  accessed: '2026-11-25'
+  language: en
+  summary: BMW Group Classic. Production dates, Touring air suspension, and the 400 hp M5.
+  license:
+    status: official_public
+    note: BMW Group Classic. Production dates, Touring air suspension, and the 400 hp M5.
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1995
+    year_to: 2004
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.e39.source.e39-m5-classic
+  title: BMW M5 (E39)
+  url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-243-1.bmw-m5-e39.html
+  source_type: specification
+  tier: official_oem
+  publisher: BMW Group Classic
+  accessed: '2026-11-25'
+  language: en
+  summary: BMW Group Classic. Source for S62B50 displacement, output, and the six-speed manual.
+  license:
+    status: official_public
+    note: BMW Group Classic. Source for S62B50 displacement, output, and the six-speed manual.
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - S62B50
+    year_from: 1998
+    year_to: 2003
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.e39.source.e39-history-2010
+  title: Five Times Around. History of the BMW 5 Series.
+  url: https://newsroom.bmwgroup.com/global/five-times-around-history-of-the-bmw-5-series/
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Does not print E39. Use for launch power range, 1996 V8s, and 1997 Touring.
+  license:
+    status: official_public
+    note: Does not print E39. Use for launch power range, 1996 V8s, and 1997 Touring.
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1995
+    year_to: 2004
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.e39.source.e39-bentley
+  title: 'BMW 5 Series (E39) Service Manual: 1997–2003'
+  url: https://bentleypubs.com/product/b503/
+  source_type: repair_manual
+  tier: professional_publisher
+  publisher: Bentley Publishers
+  accessed: '2026-11-25'
+  language: en
+  summary: Paid two-volume manual, ISBN 978-0-8376-1672-8. Includes wiring. Do not copy the book. The
+    M5 is not in the covered-model list on this page.
+  license:
+    status: copyrighted_metadata_only
+    note: Paid two-volume manual, ISBN 978-0-8376-1672-8. Includes wiring. Do not copy the book. The M5
+      is not in the covered-model list on this page.
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - M52
+    - M52TU
+    - M54
+    - M62
+    - M62TU
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 525i, 528i, 530i, 540i.'
+- id: bmw.5.e39.source.e39-haynes-petrol
+  title: BMW 5-Series 6-cyl Petrol (April 96 - Aug 03) Haynes Repair Manual
+  url: https://us.haynes.com/products/bmw-5-series-6-cyl-petrol-april-96-aug-03-haynes-repair-manual
+  source_type: repair_manual
+  tier: professional_publisher
+  publisher: Haynes
+  accessed: '2026-11-25'
+  language: en
+  summary: Paid manual. Excludes 535i, 540i, M5, and the September 2003 5 Series.
+  license:
+    status: copyrighted_metadata_only
+    note: Paid manual. Excludes 535i, 540i, M5, and the September 2003 5 Series.
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1996
+    year_to: 2003
+    notes: 'Models named on the page: 520i, 523i, 525i, 528i, 530i.'
+- id: bmw.5.e39.source.e39-pelican-index
+  title: BMW E39 5-Series Technical Articles (1997-2003)
+  url: https://www.pelicanparts.com/BMW/techarticles/tech_main_E39.htm
+  source_type: web_article
+  tier: specialist
+  publisher: Pelican Parts
+  accessed: '2026-11-25'
+  language: en
+  summary: Index of Pelican's own illustrated articles. Link to the article rather than copying the photo
+    procedure.
+  license:
+    status: public_webpage
+    note: Index of Pelican's own illustrated articles. Link to the article rather than copying the photo
+      procedure.
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 525i, 528i, 530i, 540i.'
+- id: bmw.5.e39.source.e39-pelican-oil
+  title: BMW E39 Oil Change
+  url: https://www.pelicanparts.com/BMW/techarticles/BMW-5-Series-E39/10-BASICS-Changing_Engine_Oil/10-BASICS-Changing_Engine_Oil.htm
+  source_type: web_article
+  tier: specialist
+  publisher: Pelican Parts
+  accessed: '2026-11-25'
+  language: en
+  summary: Public DIY. Torque and fill figures used in procedures.yaml are quoted from this page.
+  license:
+    status: public_webpage
+    note: Public DIY. Torque and fill figures used in procedures.yaml are quoted from this page.
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 525i, 528i, 530i, 540i.'
+- id: bmw.5.e39.source.e39-pelican-ofh
+  title: BMW E39 Oil Filter Housing and Lines Removal
+  url: https://www.pelicanparts.com/BMW/techarticles/BMW-5-Series-E39/04-ENGINE-Oil_Filter_Housing_And_Lines_Removal/04-ENGINE-Oil_Filter_Housing_And_Lines_Removal.htm
+  source_type: web_article
+  tier: specialist
+  publisher: Pelican Parts
+  accessed: '2026-11-25'
+  language: en
+  summary: V8 remote oil-filter housing. The article does not print a torque on the product summary that
+    was opened.
+  license:
+    status: public_webpage
+    note: V8 remote oil-filter housing. The article does not print a torque on the product summary that
+      was opened.
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - M62
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 540i.'
+- id: bmw.5.e39.source.e39-pelican-vcg
+  title: BMW E39 Valve Cover Gasket Removal
+  url: https://www.pelicanparts.com/BMW/techarticles/BMW-5-Series-E39/94-ENGINE-Valve_Cover_Gasket_Removal/94-ENGINE-Valve_Cover_Gasket_Removal.htm
+  source_type: web_article
+  tier: specialist
+  publisher: Pelican Parts
+  accessed: '2026-11-25'
+  language: en
+  summary: Procedure text that was opened does not print a cover torque. A reader comment is not a specification.
+  license:
+    status: public_webpage
+    note: Procedure text that was opened does not print a cover torque. A reader comment is not a specification.
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 525i, 528i, 530i, 540i.'
+- id: bmw.5.e39.source.e39-pelican-coolant
+  title: BMW E39 5-Series Cooling System Bleeding and Filling
+  url: https://www.pelicanparts.com/BMW/techarticles/BMW-5-Series-E39/57-WATER-Cooling_System_Filling_and_Bleeding/57-WATER-Cooling_System_Filling_and_Bleeding.htm
+  source_type: web_article
+  tier: specialist
+  publisher: Pelican Parts
+  accessed: '2026-11-25'
+  language: en
+  summary: Bleed procedure. Fill volume is not printed in the procedure.
+  license:
+    status: public_webpage
+    note: Bleed procedure. Fill volume is not printed in the procedure.
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 525i, 528i, 530i, 540i.'
+- id: bmw.5.e39.source.e39-pelican-brakes
+  title: BMW E39 Brake Bleeding
+  url: https://www.pelicanparts.com/BMW/techarticles/BMW-5-Series-E39/44-BRAKES-Brake_Bleeding/44-BRAKES-Brake_Bleeding.htm
+  source_type: web_article
+  tier: specialist
+  publisher: Pelican Parts
+  accessed: '2026-11-25'
+  language: en
+  summary: Bleed order and the two-year flush interval. No caliper torque on the opened summary.
+  license:
+    status: public_webpage
+    note: Bleed order and the two-year flush interval. No caliper torque on the opened summary.
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 525i, 528i, 530i, 540i.'
+- id: bmw.5.e39.source.e39-pelican-window
+  title: BMW E39 Front Window Regulator Replacement
+  url: https://www.pelicanparts.com/BMW/techarticles/BMW-5-Series-E39/41-BODY-Window_Regulator_Replacement/41-BODY-Window_Regulator_Replacement.htm
+  source_type: web_article
+  tier: specialist
+  publisher: Pelican Parts
+  accessed: '2026-11-25'
+  language: en
+  summary: Body procedure. The door has a side airbag. No torque printed on the opened summary.
+  license:
+    status: public_webpage
+    note: Body procedure. The door has a side airbag. No torque printed on the opened summary.
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 525i, 528i, 530i, 540i, M5.'
+- id: bmw.5.e39.source.e39-pelican-dme
+  title: BMW E39 Engine Management Systems
+  url: https://www.pelicanparts.com/BMW/techarticles/BMW-5-Series-E39/61-FUEL-Engine_Management_Systems/61-FUEL-Engine_Management_Systems.htm
+  source_type: web_article
+  tier: specialist
+  publisher: Pelican Parts
+  accessed: '2026-11-25'
+  language: en
+  summary: Identifies Siemens and Bosch management and single versus double VANOS. Fuel-pressure figure
+    is the article's approximation.
+  license:
+    status: public_webpage
+    note: Identifies Siemens and Bosch management and single versus double VANOS. Fuel-pressure figure
+      is the article's approximation.
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - M52
+    - M52TU
+    - M54
+    - M62
+    - M62TU
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 525i, 528i, 530i, 540i.'
+- id: bmw.5.e39.source.e39-fcp-vcg
+  title: BMW E46 E39 528i Valve Cover & Gasket Replacement DIY
+  url: https://www.fcpeuro.com/blog/bmw-e46-e39-528i-valve-cover-gasket-replacement-diy
+  source_type: web_article
+  tier: specialist
+  publisher: FCP Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Short FCP Euro article plus the linked video. Part numbers on the page are sale listings, not
+    a procedure.
+  license:
+    status: public_webpage
+    note: Short FCP Euro article plus the linked video. Part numbers on the page are sale listings, not
+      a procedure.
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - M52
+    year_from: 1997
+    year_to: 2000
+    notes: 'Models named on the page: 528i.'
+- id: bmw.5.e39.source.e39-realoem-530i
+  title: BMW 5 Series E39 530i parts catalog
+  url: https://www.realoem.com/bmw/enUS/partgrp?id=DT63-USA---E39-BMW-530i
+  source_type: parts_catalog
+  tier: specialist
+  publisher: RealOEM
+  accessed: '2026-11-25'
+  language: en
+  summary: One US automatic sedan catalog. Other engines and the wagon need their own vehicle selection.
+  license:
+    status: public_webpage
+    note: One US automatic sedan catalog. Other engines and the wagon need their own vehicle selection.
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - M54
+    notes: 'Models named on the page: 530i.'
+- id: bmw.5.e39.source.e39-bimmerforums
+  title: 'Forum: 5 Series (E28, E34, E39, E60, E61, F10, G30)'
+  url: https://www.bimmerforums.com/forum/forumdisplay.php?31-5-Series-(E28-E34-E39-E60-E61-F10-G30)
+  source_type: forum_thread
+  tier: community
+  publisher: Bimmerforums
+  accessed: '2026-11-25'
+  language: en
+  summary: Forum index labels the section 1996–2003. Threads are not a torque source.
+  license:
+    status: public_webpage
+    note: Forum index labels the section 1996–2003. Threads are not a torque source.
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1996
+    year_to: 2003
+- id: bmw.5.e39.source.e39-owners-manual-portal
+  title: BMW Owner's Manuals
+  url: https://www.bmwusa.com/owners-manuals.html
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW of North America
+  accessed: '2026-11-25'
+  language: en
+  summary: VIN lookup. Digital manuals are only offered for select model years, so an E39 may not resolve.
+    Do not mirror PDFs.
+  license:
+    status: subscription
+    note: VIN lookup. Digital manuals are only offered for select model years, so an E39 may not resolve.
+      Do not mirror PDFs.
+  applies_to:
+    chassis_codes:
+    - E39

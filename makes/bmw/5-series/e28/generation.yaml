@@ -1,0 +1,126 @@
+schema_version: 1.0.0
+id: bmw.5.e28
+make: BMW
+model: 5 Series
+generation_code: e28
+chassis_codes:
+- E28
+name: BMW 5 Series (E28)
+production:
+  start_year: 1981
+  end_year: 1987
+  ongoing: false
+  notes: BMW Group Classic dates E28 sedan production 04/1981–12/1987. The April 2010 BMW history titles
+    this generation 1981 and also says the next model "launched in 1982." Both statements are on that
+    history page. Classic says the body is only a four-door sedan.
+body_styles:
+- name: Sedan
+  production_notes: Only a four-door sedan on the Classic page. No Touring is described.
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+variants:
+- name: 524d
+  engine_codes: []
+  notes: 1981-1987 generation Classic names the 524d as the first diesel in this generation. Output is
+    not printed on that page.
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+- name: 524td
+  engine_codes: []
+  notes: '1983 April 2010 history: 2.4-litre straight-six turbodiesel, 115 hp.'
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+- name: 525e
+  engine_codes: []
+  notes: '1981-1987 generation Classic calls it the eta engine. April 2010 history: 2.7 litres, 125 hp
+    at 4,250 rpm, 240 Nm at 3,250 rpm, five-speed with overdrive.'
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+- name: M535i
+  engine_codes: []
+  notes: '1984 April 2010 history: 218 hp sporting version, distinct from the later M5.'
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+- name: 528e
+  engine_codes:
+  - B27
+  notes: '1982-1988 Bentley coverage Bentley E28 service manual product page: 528e with the B27 2.7-litre
+    engine.'
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+- name: 533i
+  engine_codes:
+  - B32
+  notes: '1982-1988 Bentley coverage Bentley product page: 533i with the B32 3.2-litre engine.'
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+- name: 535i / 535is
+  engine_codes:
+  - B34
+  notes: '1982-1988 Bentley coverage Bentley product page: 535i and 535is with the B34 3.5-litre engine.'
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+- name: 518 / 518i / 525i / 528i
+  engine_codes: []
+  notes: 1981-1988 Haynes coverage Haynes 3- and 5-Series petrol manual lists E28 518, 518i, 525i, 528i,
+    535i, and M535i for 1981–88. SOHC petrol only.
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+- name: M5
+  engine_codes:
+  - M88/3
+  notes: '1984-10 to 1988-06 First M5. Classic M5 page: M88/3, 3,453 cc, 286 hp (210 kW) at 6,500 rpm,
+    five-speed manual, 0–100 km/h in 6.1 s, top speed 245 km/h.'
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+engines:
+- engine_code: M88/3
+  name: M88/3
+  notes: 'E28 M5. Classic: modified M1 inline-six, 3,453 cc, four valves per cylinder, 286 hp.'
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+- engine_code: B27
+  name: B27
+  notes: Bentley name for the 528e 2.7-litre engine. Not the same page as the 525e eta description.
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+- engine_code: B32
+  name: B32
+  notes: Bentley name for the 533i 3.2-litre engine.
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+- engine_code: B34
+  name: B34
+  notes: Bentley name for the 535i and 535is 3.5-litre engine.
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+transmissions:
+- name: five-speed manual
+  type: manual
+  notes: Classic specifies a manual five-speed for the E28 M5, shared with the M635 CSi. The 525e history
+    text says a five-speed with overdrive.
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+- name: five-speed with overdrive
+  type: manual
+  notes: April 2010 history, 525e only.
+  source_ids:
+  - bmw.5.e28.source.e28-classic
+drivetrains:
+- rear-wheel drive
+notes: No all-wheel drive is described for the E28 on the Classic or 2010 history pages. Haynes excludes
+  4x4 from the 81–91 petrol manual.
+gaps:
+- Classic says the first E28 engines were familiar from the E12. It does not print a full engine list
+  or power figures for the non-M cars.
+- April 2010 history gives a non-M power span of 90 to 184 hp and sales of more than 722,000 units.
+- US Bentley coverage (528e, 533i, 535i, 535is) is not the same model list as the European Haynes list.
+  Keep market fitment on the book that names the car.
+source_ids:
+- bmw.5.e28.source.e28-classic
+- bmw.5.e28.source.e28-m5-classic
+- bmw.5.e28.source.e28-history-2010
+- bmw.5.e28.source.e28-bentley
+- bmw.5.e28.source.e28-haynes-81-91
+- bmw.5.e28.source.e28-bimmerforums
+- bmw.5.e28.source.e28-realoem

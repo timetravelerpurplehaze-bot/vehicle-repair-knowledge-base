@@ -1,0 +1,208 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: f10
+warning_lights:
+- id: bmw.5.f10.light.check-control
+  source_ids:
+  - bmw.5.f10.source.owners-2016
+  name: Check Control
+  symbol_description: A combination of an indicator or warning light and a text message in the instrument
+    cluster and, when fitted, the Head-up Display.
+  colors:
+  - unspecified
+  category: check_control
+  meaning: The 2016 sedan manual says Check Control monitors functions and reports malfunctions. A chime
+    may sound, and text can also appear on the Control Display.
+  severity: informational
+  can_drive: true
+  recommended_action: Read the text. Urgent messages put extra text on the Control Display automatically.
+    Stored messages are under the Check Control menu.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2016
+    year_to: 2016
+- id: bmw.5.f10.light.parking-brake
+  source_ids:
+  - bmw.5.f10.source.owners-2016
+  name: Parking brake
+  symbol_description: Parking-brake lamp in the red group. The manual does not describe the icon beyond
+    that grouping.
+  colors:
+  - red
+  category: indicator
+  meaning: The parking brake is set.
+  severity: status
+  can_drive: false
+  can_drive_notes: Release the parking brake before driving. The manual points to the release procedure.
+  recommended_action: Release the parking brake using the control in the driver's guide.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2016
+- id: bmw.5.f10.light.brake-system
+  source_ids:
+  - bmw.5.f10.source.owners-2016
+  name: Brake system
+  symbol_description: Brake warning in the red group, separate from the parking-brake-set light.
+  colors:
+  - red
+  category: warning
+  meaning: The braking system is impaired. The manual says to continue at a moderate pace and have the
+    car checked immediately.
+  severity: drive_with_caution
+  can_drive: true
+  can_drive_notes: The manual explicitly allows continued moderate driving and asks for an immediate check.
+  recommended_action: Drive moderately to a BMW center or another qualified shop the same day.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2016
+- id: bmw.5.f10.light.abs
+  source_ids:
+  - bmw.5.f10.source.owners-2016
+  name: Antilock braking system
+  symbol_description: ABS lamp in the yellow group.
+  colors:
+  - yellow
+  category: warning
+  meaning: Brake-force boost may not be working. The manual says to avoid abrupt braking and to allow
+    a longer stopping distance.
+  severity: service_immediately
+  can_drive: true
+  can_drive_notes: Normal braking may remain, but assist and ABS behavior can change. Have it checked
+    immediately.
+  recommended_action: Have ABS checked before continued hard use.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2016
+- id: bmw.5.f10.light.dsc
+  source_ids:
+  - bmw.5.f10.source.owners-2016
+  name: DSC Dynamic Stability Control
+  symbol_description: DSC lamp in the yellow group. Flashing and steady are different states in the same
+    section.
+  colors:
+  - yellow
+  category: warning
+  meaning: Flashing means DSC is applying drive and braking forces to stabilize the car. A steady light
+    means DSC has malfunctioned.
+  severity: service_immediately
+  can_drive: true
+  can_drive_notes: A flash is the system working. A steady light means stability control may be unavailable
+    and should be checked.
+  recommended_action: Slow down while it flashes. If it stays on, have DSC checked.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2016
+- id: bmw.5.f10.light.ftm
+  source_ids:
+  - bmw.5.f10.source.owners-2016
+  name: Flat Tire Monitor
+  symbol_description: Tire-loss lamp in the yellow group.
+  colors:
+  - yellow
+  category: warning
+  meaning: The Flat Tire Monitor signals a loss of inflation pressure in a tire.
+  severity: drive_with_caution
+  can_drive: true
+  can_drive_notes: The manual says to reduce speed and stop cautiously, without sudden braking or steering.
+  recommended_action: Stop and inspect the tires before continuing.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2016
+- id: bmw.5.f10.light.steering
+  source_ids:
+  - bmw.5.f10.source.owners-2016
+  name: Steering system
+  symbol_description: Steering warning in the yellow group.
+  colors:
+  - yellow
+  category: warning
+  meaning: The steering system is in some cases not working.
+  severity: service_immediately
+  can_drive: true
+  can_drive_notes: The manual says to have the steering system checked. It does not give a roadside-stop
+    instruction in this lamp entry.
+  recommended_action: Have the steering system checked by a qualified shop before a long drive.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2016
+- id: bmw.5.f10.light.engine-functions
+  source_ids:
+  - bmw.5.f10.source.owners-2016
+  name: Engine functions
+  symbol_description: Engine-function lamp in the yellow group.
+  colors:
+  - yellow
+  category: warning
+  meaning: Engine function is impaired.
+  severity: service_soon
+  can_drive: true
+  recommended_action: Have the car checked. The manual points this lamp at the onboard diagnostics socket
+    section rather than a roadside stop.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2016
+- id: bmw.5.f10.light.lane-departure
+  source_ids:
+  - bmw.5.f10.source.owners-2016
+  name: Lane departure warning
+  symbol_description: Lane-departure lamp in the yellow group.
+  colors:
+  - yellow
+  category: driver_assistance
+  meaning: The system is switched on and, under some conditions, warns if the car leaves a detected lane
+    without the turn signal.
+  severity: status
+  can_drive: true
+  can_drive_notes: This entry describes the system being on, not a failure.
+  recommended_action: No repair is indicated by the system-on state. Use the turn signal when changing
+    lanes if the warning is unwanted.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2016
+- id: bmw.5.f10.light.high-beam-assistant
+  source_ids:
+  - bmw.5.f10.source.owners-2016
+  name: High-beam Assistant
+  symbol_description: High-beam Assistant lamp. The manual places the switched-on state with the green
+    lights.
+  colors:
+  - green
+  category: driver_assistance
+  meaning: High-beam Assistant is on. High beams switch on and off automatically with traffic.
+  severity: status
+  can_drive: true
+  recommended_action: No repair is indicated. Turn the assistant off if automatic high beams are not wanted.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2016
+- id: bmw.5.f10.light.automatic-hold
+  source_ids:
+  - bmw.5.f10.source.owners-2016
+  name: Automatic Hold
+  symbol_description: Automatic Hold lamp in the green group.
+  colors:
+  - green
+  category: indicator
+  meaning: Automatic Hold is activated. The car is held when it is stationary.
+  severity: status
+  can_drive: true
+  recommended_action: Leave it on or switch it off in the control the manual describes. A hold that will
+    not release is a different fault from this status lamp.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2016
+notes: Lamp entries added from the generation's US owner's manual are paraphrases of that book's displays
+  chapter. Earlier bulletin and FAQ entries remain. Generic BMW lamps that the manual also prints are
+  included here when the book is this generation's own manual.

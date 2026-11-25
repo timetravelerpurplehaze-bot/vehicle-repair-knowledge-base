@@ -1,0 +1,27 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: e28
+procedures:
+- id: bmw.5.e28.procedure.e28-oil-service
+  name: Engine oil and filter service, M30
+  summary: BIMMER ZEIT’s video shows an oil and filter change on the E28 M30 in the 533i, 535i, and 535is.
+    A written public torque for the drain plug was not found. Bentley’s E28 service manual is the paid
+    source for the factory procedure and for the oil-service indicator reset. Do not reuse a crush washer,
+    and do not treat the video runtime as the book time.
+  difficulty: easy
+  tools: []
+  source_ids:
+  - bmw.5.e28.source.e28-bentley
+  video_ids:
+  - bmw.5.e28.video.e28-m30-oil
+  applies_to:
+    chassis_codes:
+    - E28
+    engines:
+    - M30
+    - B32
+    - B34
+    year_from: 1982
+    year_to: 1988
+    notes: 'Models named on the page: 533i, 535i, 535is.'

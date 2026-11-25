@@ -1,0 +1,386 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: e60
+sources:
+- id: bmw.5.e60.source.e60-history-2010
+  title: Five Times Around. History of the BMW 5 Series.
+  url: https://newsroom.bmwgroup.com/global/five-times-around-history-of-the-bmw-5-series/
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Does not print E60 or E61. Source for the 2003/2004 launch, the power span, and the V10 M5.
+  license:
+    status: official_public
+    note: Does not print E60 or E61. Source for the 2003/2004 launch, the power span, and the V10 M5.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    engines:
+    - S85
+    year_from: 2003
+    year_to: 2008
+    notes: 'Models named on the page: 520i, 520d, 550i, M5.'
+- id: bmw.5.e60.source.e60-m5-touring-2007
+  title: La nuova BMW M5 Touring
+  url: https://www.press.bmwgroup.com/global/article/attachment/T0012001EN/16633
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Italian press attachment. Source for 4,999 cc, MS S85, 507 hp, and the seven-speed SMG. The
+    chassis code is not printed.
+  license:
+    status: official_public
+    note: Italian press attachment. Source for 4,999 cc, MS S85, 507 hp, and the seven-speed SMG. The
+      chassis code is not printed.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    engines:
+    - S85
+    year_from: 2007
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.e60.source.e60-bentley
+  title: 'BMW 5 Series (E60, E61) Service Manual: 2004–2010'
+  url: https://bentleypubs.com/product/b510/
+  source_type: repair_manual
+  tier: professional_publisher
+  publisher: Bentley Publishers
+  accessed: '2026-11-25'
+  language: en
+  summary: Paid two-volume manual, ISBN 978-0-8376-1689-6. Product page advertises CBS reset, wiring,
+    VANOS, Valvetronic, active steering, and xDrive. Torques are inside the book, not on the page.
+  license:
+    status: copyrighted_metadata_only
+    note: Paid two-volume manual, ISBN 978-0-8376-1689-6. Product page advertises CBS reset, wiring, VANOS,
+      Valvetronic, active steering, and xDrive. Torques are inside the book, not on the page.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    engines:
+    - M54
+    - N52
+    - N52K
+    - N54
+    - N62
+    - N62TU
+    year_from: 2004
+    year_to: 2010
+    notes: 'Models named on the page: 525i, 525xi, 528i, 528xi, 530i, 530xi, 535i, 535xi, 545i, 550i.'
+- id: bmw.5.e60.source.e60-haynes-diesel
+  title: BMW 5 Series Diesel (Sept 03 - 10) Haynes Repair Manual
+  url: https://us.haynes.com/products/bmw-5-series-diesel-sept-03-10-haynes-repair-manual
+  source_type: repair_manual
+  tier: professional_publisher
+  publisher: Haynes
+  accessed: '2026-11-25'
+  language: en
+  summary: Paid manual. Excludes F10/F11, petrol, 535d, and xDrive.
+  license:
+    status: copyrighted_metadata_only
+    note: Paid manual. Excludes F10/F11, petrol, 535d, and xDrive.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    engines:
+    - N47
+    - M47
+    - M57
+    year_from: 2003
+    year_to: 2010
+    notes: 'Models named on the page: 520d, 525d, 530d.'
+- id: bmw.5.e60.source.e60-pelican-disa
+  title: BMW E60 5-Series M54 6 Cylinder Engine DISA Valve Replacement
+  url: https://www.pelicanparts.com/techarticles/BMW-E60/26-FUEL-M54_6_Cylinder_DISA_Valve_Replacement/26-FUEL-M54_6_Cylinder_DISA_Valve_Replacement.htm
+  source_type: web_article
+  tier: specialist
+  publisher: Pelican Parts
+  accessed: '2026-11-25'
+  language: en
+  summary: Public illustrated procedure for the M54 DISA valve. No torque printed on the opened summary.
+  license:
+    status: public_webpage
+    note: Public illustrated procedure for the M54 DISA valve. No torque printed on the opened summary.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - M54
+    year_from: 2004
+    year_to: 2005
+    notes: 'Models named on the page: 525i, 530i.'
+- id: bmw.5.e60.source.e60-ecs-disa
+  title: BMW M54 DISA Valve Installation Instructions
+  url: https://blog.ecstuning.com/bmw-m54-disa-valve-installation-instructions/
+  source_type: web_article
+  tier: specialist
+  publisher: ECS Tuning
+  accessed: '2026-11-25'
+  language: en
+  summary: M54 procedure. The page does not list chassis codes. Fastener torque is printed.
+  license:
+    status: public_webpage
+    note: M54 procedure. The page does not list chassis codes. Fastener torque is printed.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E39
+    engines:
+    - M54
+- id: bmw.5.e60.source.e60-pelican-cbs
+  title: BMW E60 5-Series Condition Based Service Explained
+  url: https://www.pelicanparts.com/techarticles/BMW-E60/04-BASICS-Condition_Based_Service_Explained/04-BASICS-Condition_Based_Service_Explained.htm
+  source_type: web_article
+  tier: specialist
+  publisher: Pelican Parts
+  accessed: '2026-11-25'
+  language: en
+  summary: Explains which CBS items the cluster shows. It is not a reset procedure with scan-tool steps.
+  license:
+    status: public_webpage
+    note: Explains which CBS items the cluster shows. It is not a reset procedure with scan-tool steps.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    year_from: 2003
+    year_to: 2010
+- id: bmw.5.e60.source.e60-pelican-parking-brake
+  title: BMW E60 5-Series Parking Brake Adjustment
+  url: https://www.pelicanparts.com/techarticles/BMW-E60/44-BRAKES-Parking_Brake_Adjusting/44-BRAKES-Parking_Brake_Adjusting.htm
+  source_type: web_article
+  tier: specialist
+  publisher: Pelican Parts
+  accessed: '2026-11-25'
+  language: en
+  summary: Describes the mechanical parking-brake lever and the warning light used as an adjustment check.
+  license:
+    status: public_webpage
+    note: Describes the mechanical parking-brake lever and the warning light used as an adjustment check.
+  applies_to:
+    chassis_codes:
+    - E60
+    year_from: 2004
+    year_to: 2010
+- id: bmw.5.e60.source.e60-fcp-n52-vcg
+  title: How To Replace The Valve Cover Gasket On A BMW N51/N52N
+  url: https://www.fcpeuro.com/blog/n51-n52n-valve-cover-gasket-replacement
+  source_type: web_article
+  tier: specialist
+  publisher: FCP Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Includes 2008–2011 528i and xDrive. Also fits other chassis. Confirm the car is still an E60
+    before using the 2011 line.
+  license:
+    status: public_webpage
+    note: Includes 2008–2011 528i and xDrive. Also fits other chassis. Confirm the car is still an E60
+      before using the 2011 line.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - N52
+    - N52K
+    year_from: 2008
+    year_to: 2011
+    notes: 'Models named on the page: 528i, 528xi.'
+- id: bmw.5.e60.source.e60-fcp-brakes
+  title: BMW 650i, 535i, 550i, & More (E60 & E63) Brake Kit
+  url: https://www.fcpeuro.com/blog/bmw-650i-535i-550i-more-e60-e63-brake-kit-fitment-benefits-and-product-review
+  source_type: web_article
+  tier: specialist
+  publisher: FCP Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Product review and wear-symptom explainer, not a torque procedure.
+  license:
+    status: public_webpage
+    note: Product review and wear-symptom explainer, not a torque procedure.
+  applies_to:
+    chassis_codes:
+    - E60
+    year_from: 2004
+    year_to: 2010
+    notes: 'Models named on the page: 535i, 545i, 550i.'
+- id: bmw.5.e60.source.e60-realoem-550i
+  title: BMW 5 Series E60 550i parts catalog
+  url: https://www.realoem.com/bmw/enUS/partgrp?id=NB53-USA---E60-BMW-550i
+  source_type: parts_catalog
+  tier: specialist
+  publisher: RealOEM
+  accessed: '2026-11-25'
+  language: en
+  summary: One US sedan catalog. Engine field on the page is N62N.
+  license:
+    status: public_webpage
+    note: One US sedan catalog. Engine field on the page is N62N.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - N62N
+    notes: 'Models named on the page: 550i.'
+- id: bmw.5.e60.source.e60-realoem-530d
+  title: BMW 5 Series E60 530d parts catalog
+  url: https://www.realoem.com/bmw/enUS/partgrp?id=NC71-EUR---E60-BMW-530d
+  source_type: parts_catalog
+  tier: specialist
+  publisher: RealOEM
+  accessed: '2026-11-25'
+  language: en
+  summary: European sedan sample. Not a US 530i catalog.
+  license:
+    status: public_webpage
+    note: European sedan sample. Not a US 530i catalog.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - M57N
+    notes: 'Models named on the page: 530d.'
+- id: bmw.5.e60.source.e60-realoem-535d
+  title: BMW 5 Series E60 535d parts catalog
+  url: https://www.realoem.com/bmw/enUS/partgrp?id=NC91-EUR---E60-BMW-535d
+  source_type: parts_catalog
+  tier: specialist
+  publisher: RealOEM
+  accessed: '2026-11-25'
+  language: en
+  summary: European 535d sample. Haynes excludes this model.
+  license:
+    status: public_webpage
+    note: European 535d sample. Haynes excludes this model.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - M57N
+    notes: 'Models named on the page: 535d.'
+- id: bmw.5.e60.source.e60-s85-bearings
+  title: Rod Bearing Overhaul Kit (Basic), BMW Bearings - E60 M5, E63 M6
+  url: https://www.bimmerworld.com/Engine/BMW-Engine-Internals/Rod-Bearing-Overhaul-Kit-BMW-M5-M6-S85.html
+  source_type: parts_catalog
+  tier: specialist
+  publisher: BimmerWorld
+  accessed: '2026-11-25'
+  language: en
+  summary: Specialist parts page. Oil quantity printed there is for the kit contents, not a fastener torque.
+    Rod-bearing replacement is an engine-out specialist job.
+  license:
+    status: copyrighted_metadata_only
+    note: Specialist parts page. Oil quantity printed there is for the kit contents, not a fastener torque.
+      Rod-bearing replacement is an engine-out specialist job.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - S85
+    year_from: 2006
+    year_to: 2010
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.e60.source.e60-nhtsa-vanos
+  title: 'SI B12 14 12, N51, N52K, N52T and N55 Engine: VANOS faults'
+  url: https://static.nhtsa.gov/odi/tsbs/2014/MC-10149287-9999.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: Public service bulletin. The model list in the file is mostly 1, 3, X, and Z cars, plus F07
+    and F10 for the later fault codes. Read the model table before applying it to an E60.
+  license:
+    status: official_public
+    note: Public service bulletin. The model list in the file is mostly 1, 3, X, and Z cars, plus F07
+      and F10 for the later fault codes. Read the model table before applying it to an E60.
+  applies_to:
+    chassis_codes:
+    - E60
+    - F10
+    - F07
+    engines:
+    - N52
+    - N55
+    year_from: 2009
+    year_to: 2011
+- id: bmw.5.e60.source.e60-bimmerforums
+  title: 'Forum: 5 Series (E28, E34, E39, E60, E61, F10, G30)'
+  url: https://www.bimmerforums.com/forum/forumdisplay.php?31-5-Series-(E28-E34-E39-E60-E61-F10-G30)
+  source_type: forum_thread
+  tier: community
+  publisher: Bimmerforums
+  accessed: '2026-11-25'
+  language: en
+  summary: Forum index. e60.5post.com did not return a readable page during research.
+  license:
+    status: public_webpage
+    note: Forum index. e60.5post.com did not return a readable page during research.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    year_from: 2004
+    year_to: 2010
+- id: bmw.5.e60.source.e60-techinfo
+  title: BMW Group TIS
+  url: https://bmwtechinfo.bmwgroup.com/tisUI/
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Official US and Canada portal for ISTA, AIR, service bulletins, and operating fluids. Wiring
+    lives here, not in a free PDF mirror.
+  license:
+    status: copyrighted_metadata_only
+    note: Official US and Canada portal for ISTA, AIR, service bulletins, and operating fluids. Wiring
+      lives here, not in a free PDF mirror.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    year_from: 2004
+    year_to: 2010
+- id: bmw.5.e60.source.e60-owners-manual-portal
+  title: BMW Owner's Manuals
+  url: https://www.bmwusa.com/owners-manuals.html
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW of North America
+  accessed: '2026-11-25'
+  language: en
+  summary: VIN lookup for select model years. Do not redistribute the PDF.
+  license:
+    status: subscription
+    note: VIN lookup for select model years. Do not redistribute the PDF.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+- id: bmw.5.e60.source.owners-2009
+  title: 2009 BMW 5 Series owner's manual, online edition 01 41 2 600 721
+  url: https://www.carmanualdb.com/files/BMW%205%20Series%202009%20%28E60%29%20Owners%20Manual.pdf
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW AG, copy hosted by CarManualDB
+  accessed: '2026-11-25'
+  language: en
+  summary: US English online edition dated 08/08, part number 01 41 2 600 721, covering the 528i, 535i,
+    550i, and xDrive sedans of this generation. Used here for Check Control behavior and the active-steering
+    warning.
+  license:
+    status: third_party_host
+    note: BMW AG owner's manual hosted by a third party. This catalog paraphrases lamp meanings and does
+      not copy the manual.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61

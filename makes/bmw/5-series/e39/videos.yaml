@@ -1,0 +1,300 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: e39
+videos:
+- id: bmw.5.e39.video.e39-m5-oil
+  title: BMW E39 M5 - Oil Change & Oil Level Sensor Replacement
+  url: https://www.youtube.com/watch?v=FgIDBw8ELTQ
+  channel: M539 Restorations
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Shop channel filming the oil service and level sensor on its own E39 M5. The S62 fill
+    quantity is not taken from this video.
+  procedure_tags:
+  - oil_service
+  - oil_level_sensor
+  summary: Shop channel filming the oil service and level sensor on its own E39 M5. The S62 fill quantity
+    is not taken from this video.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 440
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - S62B50
+    year_from: 1998
+    year_to: 2003
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.e39.video.e39-pads
+  title: BMW E39 5-Series Brake Pad Replacement | 1997-2003 525i, 528i, 530i and 540i
+  url: https://www.youtube.com/watch?v=vE6sevJP_tI
+  channel: Pelican Parts
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Pelican Parts procedure video matched to the E39 pad article. Same publisher as the
+    written tech series.
+  procedure_tags:
+  - brakes
+  summary: Pelican Parts procedure video matched to the E39 pad article. Same publisher as the written
+    tech series.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 388
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 525i, 528i, 530i, 540i.'
+- id: bmw.5.e39.video.e39-bleed
+  title: BMW E39 5-Series Brake Bleeding | 1997-2003 525i, 528i, 530i and 540i
+  url: https://www.youtube.com/watch?v=wn0FUSn3AbA
+  channel: Pelican Parts
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Companion to Pelican’s written E39 bleed article, which states the wheel order.
+  procedure_tags:
+  - brakes
+  - brake_bleed
+  summary: Companion to Pelican’s written E39 bleed article, which states the wheel order.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 274
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 525i, 528i, 530i, 540i.'
+- id: bmw.5.e39.video.e39-m5-master
+  title: BMW M5 Brake Master Cylinder Replacement (1998-2003 BMW E39 M5)
+  url: https://www.youtube.com/watch?v=bHktEH8SXKs
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro technician DIY titled for the E39 M5 master cylinder.
+  procedure_tags:
+  - brakes
+  summary: FCP Euro technician DIY titled for the E39 M5 master cylinder.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 1782
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - S62B50
+    year_from: 1998
+    year_to: 2003
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.e39.video.e39-window
+  title: BMW E39 5-Series Front Window Regulator Replacement | 1997-2003 525i, 528i, 530i, 540i and M5
+  url: https://www.youtube.com/watch?v=nxXHH9_5McE
+  channel: Pelican Parts
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Pelican Parts video for the same front-door job as their written article, including
+    the M5 in the title.
+  procedure_tags:
+  - window_regulator
+  summary: Pelican Parts video for the same front-door job as their written article, including the M5
+    in the title.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 410
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 525i, 528i, 530i, 540i, M5.'
+- id: bmw.5.e39.video.e39-cabin
+  title: BMW E39 5-Series Cabin Microfilter Replacement | 1997-2003 525i, 528i, 530i and 540i
+  url: https://www.youtube.com/watch?v=T6qtgwJbAKo
+  channel: Pelican Parts
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Short Pelican Parts procedure for the E39 cabin filter. Runtime is too short to be a
+    full climate-housing job on every car.
+  procedure_tags:
+  - cabin_filter
+  summary: Short Pelican Parts procedure for the E39 cabin filter. Runtime is too short to be a full climate-housing
+    job on every car.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 75
+  applies_to:
+    chassis_codes:
+    - E39
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 525i, 528i, 530i, 540i.'
+- id: bmw.5.e39.video.e39-540-ofh
+  title: BMW E39 540i 5-Series Oil Filter Housing and Lines Replacement | 1997-2003
+  url: https://www.youtube.com/watch?v=nDHvlwR_5II
+  channel: Pelican Parts
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Pelican Parts clip for the 540i remote housing. Use the written article for the steps.
+    The clip is short.
+  procedure_tags:
+  - oil_filter_housing
+  summary: Pelican Parts clip for the 540i remote housing. Use the written article for the steps. The
+    clip is short.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 112
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - M62
+    year_from: 1997
+    year_to: 2003
+    notes: 'Models named on the page: 540i.'
+- id: bmw.5.e39.video.e39-m5-tank
+  title: BMW E39 M5 Coolant Expansion Tank Replacement DIY (1998-2003 BMW M5, S62 Engine)
+  url: https://www.youtube.com/watch?v=qCh1-TmcpSU
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro cooling DIY that names the E39 M5 and the S62 expansion tank.
+  procedure_tags:
+  - cooling_system
+  summary: FCP Euro cooling DIY that names the E39 M5 and the S62 expansion tank.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 904
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - S62B50
+    year_from: 1998
+    year_to: 2003
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.e39.video.e39-m5-radiator
+  title: BMW M5 CSF Aluminum Radiator Upgrade DIY (1998-2003 BMW E39 M5)
+  url: https://www.youtube.com/watch?v=hNEACB4xve4
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro radiator replacement filmed as an E39 M5 DIY. It is an aftermarket radiator,
+    so the mounting details can differ from the original part.
+  procedure_tags:
+  - cooling_system
+  summary: FCP Euro radiator replacement filmed as an E39 M5 DIY. It is an aftermarket radiator, so the
+    mounting details can differ from the original part.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 2094
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - S62B50
+    year_from: 1998
+    year_to: 2003
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.e39.video.e39-528-vcg
+  title: BMW Valve Cover Replacement (528i Ajusa)
+  url: https://www.youtube.com/watch?v=MUJpeSdiif8
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro’s own E39/E46 528i article embeds this video. The title does not print E39,
+    so confirm the cover part number before ordering.
+  procedure_tags:
+  - valve_cover_gasket
+  summary: FCP Euro’s own E39/E46 528i article embeds this video. The title does not print E39, so confirm
+    the cover part number before ordering.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 1524
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - M52
+    notes: 'Models named on the page: 528i.'
+- id: bmw.5.e39.video.e39-m54-vcg
+  title: E46/E39 M54 Valve Cover Gasket & Spark Plugs DIY
+  url: https://www.youtube.com/watch?v=aJrEa95dH9c
+  channel: ShopLifeTV
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ShopLifeTV shop DIY that names both the E39 and the E46 M54. Spark plugs are done in
+    the same film.
+  procedure_tags:
+  - valve_cover_gasket
+  - spark_plugs
+  summary: ShopLifeTV shop DIY that names both the E39 and the E46 M54. Spark plugs are done in the same
+    film.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 1172
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - M54
+- id: bmw.5.e39.video.e39-disa
+  title: BMW E39/E46 DISA Valve O-Ring DIY
+  url: https://www.youtube.com/watch?v=vxXXG7g_oKw
+  channel: ShopLifeTV
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ShopLifeTV names the E39. This is the O-ring, not a full DISA valve replacement. The
+    written E60 M54 DISA article is a different job.
+  procedure_tags:
+  - disa
+  summary: ShopLifeTV names the E39. This is the O-ring, not a full DISA valve replacement. The written
+    E60 M54 DISA article is a different job.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 336
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - M54
+- id: bmw.5.e39.video.e39-m5-vanos
+  title: BMW E39 M5 - New Vanos Pressure Accumulator Before/After
+  url: https://www.youtube.com/watch?v=Ivph9n6i-eE
+  channel: M539 Restorations
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Short before-and-after from M539 Restorations on an E39 M5 VANOS pressure accumulator.
+    It is not a seal-rebuild procedure.
+  procedure_tags:
+  - vanos
+  summary: Short before-and-after from M539 Restorations on an E39 M5 VANOS pressure accumulator. It is
+    not a seal-rebuild procedure.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 60
+  applies_to:
+    chassis_codes:
+    - E39
+    engines:
+    - S62B50
+    year_from: 1998
+    year_to: 2003
+    notes: 'Models named on the page: M5.'
+notes: Titles and channels were checked with YouTube oEmbed. duration_seconds is the watch-page length
+  captured with the title, which oEmbed does not return.

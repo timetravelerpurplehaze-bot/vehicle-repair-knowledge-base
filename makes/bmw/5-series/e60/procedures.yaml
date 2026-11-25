@@ -1,0 +1,167 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: e60
+procedures:
+- id: bmw.5.e60.procedure.e60-m54-disa
+  name: M54 DISA valve
+  summary: On the 2004–2005 525i and 530i the DISA valve sits on the M54 intake. Pelican’s article removes
+    it and vacuum-tests it. ECS Tuning’s M54 instructions, which do not list a chassis, say to tighten
+    the fasteners to 10 Nm. The ShopLifeTV O-ring film is the related E39/E46 job and is not a substitute
+    for replacing a failed valve. A failed flap can be swallowed by the engine, so the valve should be
+    inspected rather than ignored once it rattles.
+  difficulty: moderate
+  tools: []
+  source_ids:
+  - bmw.5.e60.source.e60-pelican-disa
+  - bmw.5.e60.source.e60-ecs-disa
+  torque_specs:
+  - fastener: DISA fasteners
+    value: 10
+    unit: Nm
+    notes: 10 Nm (7 ft-lb)
+    source_id: bmw.5.e60.source.e60-ecs-disa
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - M54
+    year_from: 2004
+    year_to: 2005
+    notes: 'Models named on the page: 525i, 530i.'
+- id: bmw.5.e60.procedure.e60-n52-valve-cover
+  name: N52N valve cover gasket
+  summary: FCP Euro’s N51/N52N article includes the 2008–2011 528i and the xDrive models. The updated
+    plastic cover has the PCV built in, and the cover screws are encapsulated and are not the single-use
+    aluminum screws of the earlier magnesium cover. Oil in the plug wells is the misfire path the article
+    describes. A cover-bolt torque is not printed in the section that was read. A 2011 528i may already
+    be an F10, so the chassis has to be checked before the parts are ordered.
+  difficulty: moderate
+  tools: []
+  source_ids:
+  - bmw.5.e60.source.e60-fcp-n52-vcg
+  - bmw.5.e60.source.e60-bentley
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - N52
+    - N52K
+    year_from: 2008
+    year_to: 2011
+    notes: 'Models named on the page: 528i, 528xi.'
+- id: bmw.5.e60.procedure.e60-n54-ofhg
+  name: N54 oil-filter housing gasket
+  summary: The E60 535i uses the N54. ShopLifeTV’s film covers the N54 housing gasket on the E90, E60,
+    and E92. Oil from this housing runs onto the belt on these engines. A written torque for the E60 N54
+    housing was not opened, so the video is the visual reference and the Bentley E60 manual is the paid
+    specification. Do not use the N20 housing torques from the F10 528i article on this engine.
+  difficulty: moderate
+  tools: []
+  source_ids:
+  - bmw.5.e60.source.e60-bentley
+  video_ids:
+  - bmw.5.e60.video.e60-n54-ofhg
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - N54
+    year_from: 2008
+    year_to: 2010
+    notes: 'Models named on the page: 535i, 535xi.'
+- id: bmw.5.e60.procedure.e60-n62-valve-cover
+  name: N62 valve cover gasket, 550i
+  summary: ShopLifeTV part 1 is the E60 550i valve-cover gasket. The N62 is a V8, so there are two covers.
+    The opened material does not print a torque and does not include the later parts of the series. Bentley
+    lists the 550i on the N62 TU for 2006–2010. Treat the video as the start of the job, not a complete
+    specification.
+  difficulty: difficult
+  tools: []
+  source_ids:
+  - bmw.5.e60.source.e60-bentley
+  video_ids:
+  - bmw.5.e60.video.e60-550-vcg
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - N62
+    - N62TU
+    year_from: 2006
+    year_to: 2010
+    notes: 'Models named on the page: 550i.'
+- id: bmw.5.e60.procedure.e60-cbs
+  name: Read Condition Based Service
+  summary: Pelican explains that the E60 shows remaining service for engine oil, front pads, rear pads,
+    and brake fluid, and that the cabin microfilter was on that list before the 2008 change. Resetting
+    a single item is described as something the CBS system allows. The Bentley product page says the paid
+    manual contains the CBS reset procedures. A free page that prints the iDrive button sequence was not
+    opened. The generic FCP Euro “service light without a scanner” video is not catalogued here because
+    it does not name the E60.
+  difficulty: easy
+  tools: []
+  source_ids:
+  - bmw.5.e60.source.e60-pelican-cbs
+  - bmw.5.e60.source.e60-bentley
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    year_from: 2003
+    year_to: 2010
+- id: bmw.5.e60.procedure.e60-parking-brake
+  name: Mechanical parking-brake adjustment check
+  summary: Pelican’s E60 article treats the parking brake as a mechanical lever. The warning light is
+    used as the check that the lever has reached the point where the rear wheels are held, which the article
+    describes as three notches. This is an adjustment of the shoes and cable, not the later electromechanical
+    actuator. No torque is printed on the opened summary.
+  difficulty: moderate
+  tools: []
+  source_ids:
+  - bmw.5.e60.source.e60-pelican-parking-brake
+  applies_to:
+    chassis_codes:
+    - E60
+    year_from: 2004
+    year_to: 2010
+- id: bmw.5.e60.procedure.e60-zf-6hp
+  name: ZF 6HP fluid service
+  summary: Bentley lists ZF GA6HP19Z and GA6HP26Z automatics, including the TU updates, plus the SMG boxes,
+    which are not this job. FCP Euro’s 6HP19 film names 525 and 530 among other BMWs. ShopLifeTV’s sleeve
+    film adds the mechatronic sleeve, fluid, and filter and does not name a chassis. Fill level on a 6HP
+    is temperature-dependent. No fill volume or pan torque was printed on a page opened for the E60, so
+    those numbers are left to the Bentley manual or ISTA rather than guessed.
+  difficulty: difficult
+  tools: []
+  source_ids:
+  - bmw.5.e60.source.e60-bentley
+  video_ids:
+  - bmw.5.e60.video.e60-6hp19
+  - bmw.5.e60.video.e60-zf-sleeves
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    year_from: 2004
+    year_to: 2010
+    notes: 'Models named on the page: 525i, 530i.'
+- id: bmw.5.e60.procedure.e60-s85-bearings
+  name: S85 rod-bearing service, scope only
+  summary: BimmerWorld’s S85 kit page lists the E60 M5 for 2006–2010 and says the engine takes 9.3 litres,
+    so the kit includes 10 litres or quarts. It names Genuine BMW 10W-60 or Red Line 15W-50 and says the
+    correct oil operating temperature is 220°F. No rod-bolt torque is printed. This is an engine-out bearing
+    job, not an oil service. The catalog entry exists so the oil specification and the scope are not confused
+    with the M54 or N62 oil change.
+  difficulty: difficult
+  tools: []
+  source_ids:
+  - bmw.5.e60.source.e60-s85-bearings
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - S85
+    year_from: 2006
+    year_to: 2010
+    notes: 'Models named on the page: M5.'

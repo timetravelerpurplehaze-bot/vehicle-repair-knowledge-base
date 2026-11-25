@@ -1,0 +1,176 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: e60
+warning_lights:
+- id: bmw.5.e60.light.e60-cbs-items
+  name: Condition Based Service items
+  symbol_description: not described
+  colors:
+  - unspecified
+  category: warning
+  meaning: The cluster or iDrive shows remaining time or distance for engine oil, front and rear brake
+    pads, brake fluid, and, before the 2008 change, the cabin microfilter.
+  severity: informational
+  can_drive: true
+  recommended_action: Service the item that is due, then reset that item. From 2008, Pelican says spark
+    plugs and the microfilter left CBS.
+  source_ids:
+  - bmw.5.e60.source.e60-pelican-cbs
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    year_from: 2003
+    year_to: 2010
+- id: bmw.5.e60.light.e60-parking-brake-on
+  name: Parking brake warning light
+  symbol_description: not described
+  colors:
+  - unspecified
+  category: warning
+  meaning: Pelican says the warning light is on when the mechanical lever is pulled three notches and
+    the rear wheels are held.
+  severity: informational
+  can_drive: true
+  recommended_action: No repair is indicated if the lever was applied on purpose. This is the mechanical
+    E60 lever, not the later electric parking brake.
+  source_ids:
+  - bmw.5.e60.source.e60-pelican-parking-brake
+  applies_to:
+    chassis_codes:
+    - E60
+    year_from: 2004
+    year_to: 2010
+- id: bmw.5.e60.light.check-control
+  source_ids:
+  - bmw.5.e60.source.owners-2009
+  name: Check Control
+  symbol_description: Indicator or warning lamps in the cluster, with text at the bottom of the Control
+    Display when the manual says a message is present.
+  colors:
+  - unspecified
+  category: check_control
+  meaning: The 2009 manual says Check Control watches vehicle functions and issues a message if a monitored
+    system malfunctions. A message is lamps in the cluster and, when needed, a chime and text.
+  severity: informational
+  can_drive: true
+  can_drive_notes: This describes the message system, not one fault. Whether to keep driving depends on
+    the particular lamp.
+  recommended_action: Read the text on the Control Display. Urgent text appears as soon as the lamp comes
+    on. Stored messages can be opened later from the turn-signal lever CHECK button.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    year_from: 2009
+    year_to: 2009
+- id: bmw.5.e60.light.messages-persist
+  source_ids:
+  - bmw.5.e60.source.owners-2009
+  name: Check Control messages that stay up
+  symbol_description: The manual describes the message behavior, not a separate icon.
+  colors:
+  - unspecified
+  category: check_control
+  meaning: Some Check Control messages stay on the display until the fault is fixed and cannot be hidden.
+    If several faults exist they appear one after another. Other messages hide after about 20 seconds
+    and remain stored.
+  severity: informational
+  can_drive: true
+  recommended_action: If a message will not clear, treat the underlying lamp as still active and have
+    that system checked rather than dismissing the text.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    year_from: 2009
+- id: bmw.5.e60.light.active-steering
+  source_ids:
+  - bmw.5.e60.source.owners-2009
+  name: Active steering
+  symbol_description: Warning lamp that the manual says lights yellow, together with a Control Display
+    message.
+  colors:
+  - yellow
+  category: warning
+  meaning: Active steering has malfunctioned or is temporarily off. At low speed the steering wheel needs
+    larger movements. At higher speed the car reacts more sharply to steering-wheel movement.
+  severity: service_soon
+  can_drive: true
+  can_drive_notes: The manual tells the driver to proceed cautiously and drive defensively, and to have
+    the system checked. It does not say to stop in place.
+  recommended_action: Drive defensively, expect a change in steering ratio, and have active steering checked.
+  check_control_text: Active steering is malfunctioning or is temporarily deactivated.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    year_from: 2009
+- id: bmw.5.e60.light.handbrake
+  source_ids:
+  - bmw.5.e60.source.owners-2009
+  name: Handbrake applied
+  symbol_description: Handbrake indicator listed among the lamps that can appear without a separate text
+    message. A Canadian-market variant is also listed. The icon shape is not described in the section
+    that was read.
+  colors:
+  - unspecified
+  category: indicator
+  meaning: The 2009 manual lists this lamp as the handbrake being applied.
+  severity: status
+  can_drive: false
+  can_drive_notes: Release the handbrake before driving. This is the mechanical parking brake of this
+    generation, not a later electric switch.
+  recommended_action: Release the handbrake. If the lamp stays on with the lever released, have the brake
+    checked.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    year_from: 2009
+- id: bmw.5.e60.light.dsc-active
+  source_ids:
+  - bmw.5.e60.source.owners-2009
+  name: DSC or DTC regulating
+  symbol_description: Lamp that flashes while DSC or DTC controls drive and braking forces. The manual
+    does not name the color in the sentence that was read.
+  colors:
+  - unspecified
+  category: indicator
+  meaning: While the lamp flashes, DSC or DTC is using drive and braking forces to keep the car stable.
+  severity: status
+  can_drive: true
+  can_drive_notes: Flashing means the system is working. Reduce speed if the car is sliding.
+  recommended_action: Ease off and match the road. A lamp that stays on after the car is stable is a different
+    condition from this flash.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    year_from: 2009
+- id: bmw.5.e60.light.tpm-fault
+  source_ids:
+  - bmw.5.e60.source.owners-2009
+  name: Tire pressure monitor malfunction
+  symbol_description: The manual says the warning lamp flashes and then stays on, and the tires are shown
+    in gray on the Control Display.
+  colors:
+  - unspecified
+  category: warning
+  meaning: No flat can be detected. The manual lists a system malfunction, a wheel without TPM electronics,
+    or temporary radio interference.
+  severity: service_soon
+  can_drive: true
+  can_drive_notes: The car can be driven, but a pressure loss may not be announced until the monitor works
+    again.
+  recommended_action: Have the system checked if it is a malfunction or a wheel has no sensor. Interference
+    can clear after leaving the area.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E61
+    year_from: 2009
+notes: Lamp entries added from the generation's US owner's manual are paraphrases of that book's displays
+  chapter. Earlier bulletin and FAQ entries remain. Generic BMW lamps that the manual also prints are
+  included here when the book is this generation's own manual.

@@ -1,0 +1,341 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: g60
+sources:
+- id: bmw.5.g60.source.g60-super-bowl
+  title: BMW is “Talkin’ Like Walken” During This Year’s Super Bowl.
+  url: https://www.press.bmwgroup.com/global/article/detail/T0439506EN/bmw-is-%E2%80%9Ctalkin%E2%80%99-like-walken%E2%80%9D-during-this-year%E2%80%99s-super-bowl?language=en
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Eighth-generation 5 Series and the first fully electric i5. Highway Assistant to 85 mph. i5
+    M60 xDrive WLTP figures are in the footer. G60 is not printed in the article body.
+  license:
+    status: official_public
+    note: Eighth-generation 5 Series and the first fully electric i5. Highway Assistant to 85 mph. i5
+      M60 xDrive WLTP figures are in the footer. G60 is not printed in the article body.
+  applies_to:
+    chassis_codes:
+    - G60
+    year_from: 2024
+    notes: 'Models named on the page: i5.'
+- id: bmw.5.g60.source.g60-mexico-launch
+  title: El nuevo BMW Serie 5 Sedán
+  url: https://www.press.bmwgroup.com/mexico/article/detail/T0418998ES/el-nuevo-bmw-serie-5-sed%C3%A1n:-la-estrategia-de-electrificaci%C3%B3n-de-bmw-group-contin%C3%BAa-con-el-sed%C3%A1n-ejecutivo-por-excelencia?language=es
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Spanish launch release, 24 May 2023. Dimensions, outputs, battery, and the October 2023 market
+    start.
+  license:
+    status: official_public
+    note: Spanish launch release, 24 May 2023. Dimensions, outputs, battery, and the October 2023 market
+      start.
+  applies_to:
+    chassis_codes:
+    - G60
+    year_from: 2023
+    notes: 'Models named on the page: i5 eDrive40, i5 M60 xDrive.'
+- id: bmw.5.g60.source.g60-i5-winter
+  title: The new BMW i5 performs impressively in winter testing
+  url: https://www.press.bmwgroup.com/united-kingdom/article/detail/T0412099EN_GB/from-the-arctic-circle-to-the-foothills-of-the-alps:-the-new-bmw-i5-performs-impressively-in-winter-testing-on-ice-and-snow?language=en_GB
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: First all-electric 5 Series and fifth-generation eDrive. No power or chassis code.
+  license:
+    status: official_public
+    note: First all-electric 5 Series and fifth-generation eDrive. No power or chassis code.
+  applies_to:
+    chassis_codes:
+    - G60
+    year_from: 2023
+    notes: 'Models named on the page: i5.'
+- id: bmw.5.g60.source.g60-i5-wltp
+  title: '34th BMW International Open: a BMW i5 for a hole-in-one'
+  url: https://www.press.bmwgroup.com/global/article/detail/T0421078EN/34th-bmw-international-open:-%E2%80%9Ceagles-for-education%E2%80%9D-and-a-bmw-i5-for-a-hole-in-one?language=en
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: WLTP consumption and range for the i5 eDrive40, and the Dingolfing build note.
+  license:
+    status: official_public
+    note: WLTP consumption and range for the i5 eDrive40, and the Dingolfing build note.
+  applies_to:
+    chassis_codes:
+    - G60
+    year_from: 2023
+    notes: 'Models named on the page: i5 eDrive40.'
+- id: bmw.5.g60.source.g60-touring-2024
+  title: Nový model BMW radu 5 Touring
+  url: https://www.press.bmwgroup.com/slovak/article/attachment/T0439515SK/611561
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Slovak attachment with an English consumption block. Touring dimensions, boot, and the 520d
+    mild hybrid.
+  license:
+    status: official_public
+    note: Slovak attachment with an English consumption block. Touring dimensions, boot, and the 520d
+      mild hybrid.
+  applies_to:
+    chassis_codes:
+    - G61
+    year_from: 2024
+    notes: 'Models named on the page: i5 eDrive40, i5 M60 xDrive, 520d.'
+- id: bmw.5.g60.source.g60-m5-mexico
+  title: El totalmente nuevo BMW M5 ya está en México
+  url: https://www.press.bmwgroup.com/mexico/article/detail/T0446099ES/el-totalmente-nuevo-bmw-m5-ya-est%C3%A1-en-m%C3%A9xico?language=es
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Seventh-generation plug-in-hybrid M5. 727 hp, 18.6 kWh, AC up to 7.4 kW on this page. Does
+    not print G90 or S68.
+  license:
+    status: official_public
+    note: Seventh-generation plug-in-hybrid M5. 727 hp, 18.6 kWh, AC up to 7.4 kW on this page. Does not
+      print G90 or S68.
+  applies_to:
+    chassis_codes:
+    - G90
+    year_from: 2024
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.g60.source.g60-m5-touring
+  title: The all-new BMW M5 Touring
+  url: https://www.press.bmwgroup.com/italy/article/attachment/T0450734IT/633039
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW M
+  accessed: '2026-11-25'
+  language: en
+  summary: English attachment. Touring performance and the sedan WLTP block. Does not print G90. AC up
+    to 11 kW on this page.
+  license:
+    status: official_public
+    note: English attachment. Touring performance and the sedan WLTP block. Does not print G90. AC up
+      to 11 kW on this page.
+  applies_to:
+    chassis_codes:
+    - G90
+    - G99
+    year_from: 2024
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.g60.source.g60-m5-pricelist
+  title: Listino BMW M5 e BMW M5 Touring
+  url: https://www.press.bmwgroup.com/italy/article/detail/T0448682IT/listino-bmw-m5-e-bmw-m5-touring?language=it
+  source_type: specification
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Italy price list. This is the page that prints M5 (G90) and M5 Touring (G99). Power figures
+    are not in the article text.
+  license:
+    status: official_public
+    note: Italy price list. This is the page that prints M5 (G90) and M5 Touring (G99). Power figures
+      are not in the article text.
+  applies_to:
+    chassis_codes:
+    - G90
+    - G99
+    year_from: 2026
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.g60.source.g60-m5-safety-car
+  title: MotoGP Season Launch, BMW M5 Touring MotoGP Safety Car
+  url: https://www.press.bmwgroup.com/global/article/attachment/T0447984EN/627915
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW M
+  accessed: '2026-11-25'
+  language: en
+  summary: Confirms the M5 Touring launch in November 2024 and the 727 hp M Hybrid system.
+  license:
+    status: official_public
+    note: Confirms the M5 Touring launch in November 2024 and the 727 hp M Hybrid system.
+  applies_to:
+    chassis_codes:
+    - G99
+    year_from: 2024
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.g60.source.g60-faq-charge-colors
+  title: Charging socket status display
+  url: https://faq.bmwusa.com/s/article/Electromobility-Charging-Charging-socket-Status-display-flashes-kTQGq?language=en_US
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW of North America
+  accessed: '2026-11-25'
+  language: en
+  summary: BMW FAQ for electric and plug-in cars. Colors are the socket LED, not a cluster icon. The page
+    is not 5 Series-only.
+  license:
+    status: official_public
+    note: BMW FAQ for electric and plug-in cars. Colors are the socket LED, not a cluster icon. The page
+      is not 5 Series-only.
+  applies_to:
+    chassis_codes:
+    - G60
+    notes: 'Models named on the page: i5, 530e, 550e.'
+- id: bmw.5.g60.source.g60-faq-charge-fault
+  title: Standard charging cable, charging problems
+  url: https://faq.bmwusa.com/s/article/Electromobility-Charging-Standard-Equipped-Charging-Cable-Charging-problems-wd9K5?language=en_US
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW of North America
+  accessed: '2026-11-25'
+  language: en
+  summary: Owner action when the socket reports a charging fault.
+  license:
+    status: official_public
+    note: Owner action when the socket reports a charging fault.
+  applies_to:
+    chassis_codes:
+    - G60
+    notes: 'Models named on the page: i5.'
+- id: bmw.5.g60.source.g60-faq-i5-socket
+  title: BMW i5 2024 charging socket flap
+  url: https://faq.bmwusa.com/s/article/BMW-i5-2023-Charging-Charging-socket-flap-MY24-MCylz?language=en_US
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW of North America
+  accessed: '2026-11-25'
+  language: en
+  summary: Confirms a charging-socket status light on the 2024 i5. Does not list the colors.
+  license:
+    status: official_public
+    note: Confirms a charging-socket status light on the 2024 i5. Does not list the colors.
+  applies_to:
+    chassis_codes:
+    - G60
+    year_from: 2024
+    notes: 'Models named on the page: i5.'
+- id: bmw.5.g60.source.g60-faq-parking-brake
+  title: How do I use the parking brake in my BMW with BMW Operating System 7 and newer?
+  url: https://faq.bmwusa.com/s/article/FAQ-How-do-I-use-the-parking-brake-in-my-BMW-with-BMW-Operating-System-7-and-newer-VTBEq?language=en_US
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW of North America
+  accessed: '2026-11-25'
+  language: en
+  summary: Electromechanical parking brake on Operating System 7 and newer, which includes the G60.
+  license:
+    status: official_public
+    note: Electromechanical parking brake on Operating System 7 and newer, which includes the G60.
+  applies_to:
+    chassis_codes:
+    - G60
+    - G30
+- id: bmw.5.g60.source.g60-nhtsa-parking-brake
+  title: SIB 34 11 25, parking brake failed
+  url: https://static.nhtsa.gov/odi/tsbs/2025/MC-11022100-0001.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: Limited build range. Quotes the Parking brake failed message.
+  license:
+    status: official_public
+    note: Limited build range. Quotes the Parking brake failed message.
+  applies_to:
+    chassis_codes:
+    - G60
+    year_from: 2024
+    year_to: 2025
+    notes: 'Models named on the page: 5 Series, i5.'
+- id: bmw.5.g60.source.g60-nhtsa-lane
+  title: SIB 66 05 23, Lane Departure Warning Check Control 930
+  url: https://static.nhtsa.gov/odi/tsbs/2023/MC-10244242-0001.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: G60 is one of the ADCAM models. The complaint is a camera limitation, not a steering failure.
+  license:
+    status: official_public
+    note: G60 is one of the ADCAM models. The complaint is a camera limitation, not a steering failure.
+  applies_to:
+    chassis_codes:
+    - G60
+- id: bmw.5.g60.source.g60-nhtsa-hv
+  title: SIB 61 03 26, high-voltage system message on the 550e
+  url: https://static.nhtsa.gov/odi/tsbs/2026/MC-11040055-0001.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: G60 550e xDrive only. The i5 is not listed. Software update, not a parts replacement.
+  license:
+    status: official_public
+    note: G60 550e xDrive only. The i5 is not listed. Software update, not a parts replacement.
+  applies_to:
+    chassis_codes:
+    - G60
+    notes: 'Models named on the page: 550e.'
+- id: bmw.5.g60.source.g60-faq-lane
+  title: What does the green car with the line mean?
+  url: https://faq.bmwusa.com/s/article/Driver-assistance-systems-Intelligent-driving-Lane-Departure-Warning-Icon-in-instrument-cluster-H0SKs?language=en_US
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW of North America
+  accessed: '2026-11-25'
+  language: en
+  summary: Operating System 7 and 8 lane-departure icon. The page does not name the 5 Series. Included
+    because G30 and G60 use those operating systems.
+  license:
+    status: official_public
+    note: Operating System 7 and 8 lane-departure icon. The page does not name the 5 Series. Included
+      because G30 and G60 use those operating systems.
+  applies_to:
+    chassis_codes:
+    - G60
+    - G30
+- id: bmw.5.g60.source.g60-owners-manual-portal
+  title: BMW Owner's Manuals
+  url: https://www.bmwusa.com/owners-manuals.html
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW of North America
+  accessed: '2026-11-25'
+  language: en
+  summary: VIN lookup for the digital owner's manual.
+  license:
+    status: subscription
+    note: VIN lookup for the digital owner's manual.
+  applies_to:
+    chassis_codes:
+    - G60
+    - G61
+    year_from: 2024
+- id: bmw.5.g60.source.g60-techinfo
+  title: BMW Group TIS
+  url: https://bmwtechinfo.bmwgroup.com/tisUI/
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Official workshop system. No public G60 repair procedure was found outside the bulletins above.
+  license:
+    status: copyrighted_metadata_only
+    note: Official workshop system. No public G60 repair procedure was found outside the bulletins above.
+  applies_to:
+    chassis_codes:
+    - G60
+    - G61
+    - G90
+    - G99
