@@ -1,0 +1,230 @@
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "2448", "schema_name": "BMW Schema for WBA/WBX - 2010", "year_from": 2010, "year_to": 2010, "org_id": "6192"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "2486", "schema_name": "BMW Schema for 5UX - 2012", "year_from": 2012, "year_to": 2012, "org_id": "6194"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "2564", "schema_name": "BMW Schema for WBA - 2014", "year_from": 2014, "year_to": 2014, "org_id": "29714"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "2253", "schema_name": "BMW Schema for WBS - 2011", "year_from": 2011, "year_to": 2011, "org_id": "6193"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "2255", "schema_name": "BMW Schema for 5UX - 2011", "year_from": 2011, "year_to": 2011, "org_id": "6193"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "2455", "schema_name": " BMW Schema for WBS - 2010  ", "year_from": 2010, "year_to": 2010, "org_id": "6192"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "2487", "schema_name": "BMW Schema for 5UX - 2013", "year_from": 2013, "year_to": 2013, "org_id": "6195"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "2544", "schema_name": "BMW Schema for WBA - 2013", "year_from": 2013, "year_to": 2013, "org_id": "6195"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "2565", "schema_name": "BMW Schema for WBS - 2013", "year_from": 2013, "year_to": 2013, "org_id": "6195"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "2891", "schema_name": "BMW GVWR/Restraint System Schema for WBA - (2007-2009)", "year_from": 2007, "year_to": 2009, "org_id": "3056"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "2920", "schema_name": " BMW Schema for WBS - 2007", "year_from": 2007, "year_to": 2007, "org_id": "941"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "2494", "schema_name": "BMW Schema for WBS - 2012", "year_from": 2012, "year_to": 2012, "org_id": "6194"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "2883", "schema_name": " BMW Schema for WBS - 2008", "year_from": 2008, "year_to": 2008, "org_id": "2165"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "2888", "schema_name": " BMW Schema for 5UX - 2008", "year_from": 2008, "year_to": 2008, "org_id": "2165"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "2568", "schema_name": "BMW Schema for 5UX - 2014", "year_from": 2014, "year_to": 2014, "org_id": "29714"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "2916", "schema_name": "BMW Schema for WBS - 2014", "year_from": 2014, "year_to": 2014, "org_id": "29714"}
+{"wmi": "5UM", "wmi_id": "2158", "vinschema_id": "2446", "schema_name": " BMW Manufacturing Plant Schema - (2005 - 2021)", "year_from": 2006, "year_to": 2008, "org_id": "3056"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "2975", "schema_name": "BMW GVWR/Restraint System Schema for WBA/WBX (2005 - 2006)", "year_from": 2005, "year_to": 2006, "org_id": "553"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "3148", "schema_name": "BMW Schema for WBA/WBX - 2005", "year_from": 2005, "year_to": 2005, "org_id": "5839"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "3162", "schema_name": " BMW Schema for WBS - 2005", "year_from": 2005, "year_to": 2005, "org_id": "5839"}
+{"wmi": "4US", "wmi_id": "2016", "vinschema_id": "2890", "schema_name": "BMW Schema for 4US - 2008", "year_from": 2008, "year_to": 2008, "org_id": "2165"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "2919", "schema_name": " BMW Schema for 5UX - 2007", "year_from": 2007, "year_to": 2007, "org_id": "941"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "2446", "schema_name": " BMW Manufacturing Plant Schema - (2005 - 2021)", "year_from": 2005, "year_to": 2021, "org_id": "3056"}
+{"wmi": "5UM", "wmi_id": "2158", "vinschema_id": "2984", "schema_name": "BMW Schema for 5UM - 2006", "year_from": 2006, "year_to": 2006, "org_id": "664"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "3102", "schema_name": "BMW Schema for WBA - 2015", "year_from": 2015, "year_to": 2015, "org_id": "6197"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "2259", "schema_name": "BMW Schmea for 5YM - 2011", "year_from": 2011, "year_to": 2011, "org_id": "6193"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "2456", "schema_name": " BMW Schema for 5UX - 2010  ", "year_from": 2010, "year_to": 2010, "org_id": "6192"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "2489", "schema_name": "BMW Schema for 5UX - 2015", "year_from": 2015, "year_to": 2015, "org_id": "6197"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "2861", "schema_name": " BMW Schema for 5UX - 2009", "year_from": 2009, "year_to": 2009, "org_id": "3056"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "2446", "schema_name": " BMW Manufacturing Plant Schema - (2005 - 2021)", "year_from": 2005, "year_to": 2021, "org_id": "3056"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "2930", "schema_name": "BMW Schema for WBA/WBX - 2006", "year_from": 2006, "year_to": 2006, "org_id": "553"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "3033", "schema_name": "BMW Schema for WBY - 2015", "year_from": 2015, "year_to": 2015, "org_id": "6197"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "2492", "schema_name": "BMW Schema for 5YM - 2014", "year_from": 2014, "year_to": 2014, "org_id": "29714"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "2553", "schema_name": "BMW GVWR/Restraint System Schema for WBA/WBX - 2010 ", "year_from": 2010, "year_to": 2010, "org_id": "6192"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "2575", "schema_name": "BMW Schema for WBY - 2014", "year_from": 2014, "year_to": 2014, "org_id": "29714"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "2863", "schema_name": "BMW Schema for WBA/WBX - 2008", "year_from": 2008, "year_to": 2008, "org_id": "2165"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "2446", "schema_name": " BMW Manufacturing Plant Schema - (2005 - 2021)", "year_from": 2005, "year_to": 2021, "org_id": "3056"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "2932", "schema_name": "BMW Schema for WBS - 2015", "year_from": 2015, "year_to": 2015, "org_id": "6197"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "3159", "schema_name": "BMW Schema for 5UX - 2005", "year_from": 2005, "year_to": 2005, "org_id": "5839"}
+{"wmi": "4US", "wmi_id": "2016", "vinschema_id": "5785", "schema_name": "BMW Schema for 4US - 2003", "year_from": 2003, "year_to": 2003, "org_id": "11213"}
+{"wmi": "4US", "wmi_id": "2016", "vinschema_id": "5829", "schema_name": "BMW Schema for 4US - 2004", "year_from": 2004, "year_to": 2004, "org_id": "213"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "5839", "schema_name": "BMW Plant Schema - 2003", "year_from": 2003, "year_to": 2003, "org_id": "11213"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "5723", "schema_name": "BMW Schema for WBA - 2001", "year_from": 2001, "year_to": 2001, "org_id": "10936"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "5756", "schema_name": "BMW Schema for WBA - 2003", "year_from": 2003, "year_to": 2003, "org_id": "11213"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "5775", "schema_name": "BMW Schema for 5UX - 2003", "year_from": 2003, "year_to": 2003, "org_id": "11213"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "5815", "schema_name": "BMW Schema for WBA/WBX - 2004", "year_from": 2004, "year_to": 2004, "org_id": "213"}
+{"wmi": "4US", "wmi_id": "2016", "vinschema_id": "5549", "schema_name": "BMW Schema for 4US - 1995", "year_from": 1995, "year_to": 1995, "org_id": "11466"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "5815", "schema_name": "BMW Schema for WBA/WBX - 2004", "year_from": 2004, "year_to": 2004, "org_id": "213"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "5839", "schema_name": "BMW Plant Schema - 2003", "year_from": 2003, "year_to": 2003, "org_id": "11213"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "2461", "schema_name": "BMW Schema for WBA - 2012", "year_from": 2012, "year_to": 2012, "org_id": "6194"}
+{"wmi": "5UM", "wmi_id": "2158", "vinschema_id": "2917", "schema_name": "BMW Schema for 5UM - 2007", "year_from": 2007, "year_to": 2007, "org_id": "941"}
+{"wmi": "4US", "wmi_id": "2016", "vinschema_id": "2982", "schema_name": "BMW Schema for 4US - 2006", "year_from": 2006, "year_to": 2006, "org_id": "664"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "5544", "schema_name": "BMW Schema for WBA - 1995", "year_from": 1995, "year_to": 1995, "org_id": "11466"}
+{"wmi": "4US", "wmi_id": "2016", "vinschema_id": "5607", "schema_name": "BMW Schema for 4US - 1996", "year_from": 1996, "year_to": 1996, "org_id": "11496"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "5558", "schema_name": "BMW Schema for WBS - 1995", "year_from": 1995, "year_to": 1995, "org_id": "11466"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "5831", "schema_name": "BMW Schema for 5UX - 2004", "year_from": 2004, "year_to": 2004, "org_id": "213"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "5652", "schema_name": "BMW Schema for WBA - (1999)", "year_from": 1999, "year_to": 1999, "org_id": "11670"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "5759", "schema_name": "BMW Schema for WBS - 2003", "year_from": 2003, "year_to": 2003, "org_id": "11213"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "5611", "schema_name": "BMW Schema for WBA - 1996", "year_from": 1996, "year_to": 1996, "org_id": "11496"}
+{"wmi": "4US", "wmi_id": "2016", "vinschema_id": "5671", "schema_name": "BMW Schema for 4US - (1997-2001)", "year_from": 1997, "year_to": 2001, "org_id": "11670"}
+{"wmi": "WAP", "wmi_id": "3821", "vinschema_id": "5790", "schema_name": "BMW Alpina Schema for WAP - 2003", "year_from": 2003, "year_to": 2003, "org_id": "11049"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "5839", "schema_name": "BMW Plant Schema - 2003", "year_from": 2003, "year_to": 2003, "org_id": "11213"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "5675", "schema_name": "BMW Schema for WBS - 1999", "year_from": 1999, "year_to": 1999, "org_id": "11670"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "5725", "schema_name": "BMW Schema for WBS - 2000", "year_from": 2000, "year_to": 2000, "org_id": "10936"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "5828", "schema_name": "BMW Schema for WBS - 2004", "year_from": 2004, "year_to": 2004, "org_id": "213"}
+{"wmi": "4US", "wmi_id": "2016", "vinschema_id": "5839", "schema_name": "BMW Plant Schema - 2003", "year_from": 2003, "year_to": 2003, "org_id": "11213"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "2249", "schema_name": "BMW Schema for WBA - 2011", "year_from": 2011, "year_to": 2011, "org_id": "43665"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "2493", "schema_name": "BMW Schema for 5YM - 2015", "year_from": 2015, "year_to": 2015, "org_id": "6197"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "2569", "schema_name": "BMW Schema for 5YM - 2013", "year_from": 2013, "year_to": 2013, "org_id": "6195"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "2855", "schema_name": " BMW Schema for WBS - 2009", "year_from": 2009, "year_to": 2009, "org_id": "3056"}
+{"wmi": "4US", "wmi_id": "2016", "vinschema_id": "2915", "schema_name": "BMW Schema for 4US - 2007", "year_from": 2007, "year_to": 2007, "org_id": "941"}
+{"wmi": "4US", "wmi_id": "2016", "vinschema_id": "2446", "schema_name": " BMW Manufacturing Plant Schema - (2005 - 2021)", "year_from": 2005, "year_to": 2008, "org_id": "3056"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "2975", "schema_name": "BMW GVWR/Restraint System Schema for WBA/WBX (2005 - 2006)", "year_from": 2005, "year_to": 2006, "org_id": "553"}
+{"wmi": "4US", "wmi_id": "2016", "vinschema_id": "3161", "schema_name": "BMW Schema for 4US - 2005", "year_from": 2005, "year_to": 2005, "org_id": "5839"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "2458", "schema_name": " BMW Schema for 5YM - 2010", "year_from": 2010, "year_to": 2010, "org_id": "6192"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "2490", "schema_name": "BMW Schema for 5YM - 2012", "year_from": 2012, "year_to": 2012, "org_id": "6194"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "2553", "schema_name": "BMW GVWR/Restraint System Schema for WBA/WBX - 2010 ", "year_from": 2010, "year_to": 2010, "org_id": "6192"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "2837", "schema_name": "BMW Schema for WBA/WBX - 2009", "year_from": 2009, "year_to": 2009, "org_id": "3056"}
+{"wmi": "5UM", "wmi_id": "2158", "vinschema_id": "2894", "schema_name": "BMW Schema for 5UM - 2008", "year_from": 2008, "year_to": 2008, "org_id": "2165"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "2446", "schema_name": " BMW Manufacturing Plant Schema - (2005 - 2021)", "year_from": 2005, "year_to": 2021, "org_id": "3056"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "2978", "schema_name": "BMW Schema for 5UX - 2006", "year_from": 2006, "year_to": 2006, "org_id": "553"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "2986", "schema_name": " BMW Schema for WBS - 2006", "year_from": 2006, "year_to": 2006, "org_id": "553"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "9945", "schema_name": "BMW Schema for WBA - 2002", "year_from": 2002, "year_to": 2002, "org_id": "28961"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "10011", "schema_name": "BMW Schema for 5UX - 2016", "year_from": 2016, "year_to": 2016, "org_id": "32978"}
+{"wmi": "5UM", "wmi_id": "2158", "vinschema_id": "9951", "schema_name": "BMW Schema for 5UM - 2002", "year_from": 2002, "year_to": 2002, "org_id": "28961"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "9948", "schema_name": "BMW Schema for WBS - 2002", "year_from": 2002, "year_to": 2002, "org_id": "28961"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "9953", "schema_name": "BMW Schema for WBS - 1998", "year_from": 1998, "year_to": 1998, "org_id": "28958"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "10009", "schema_name": "BMW Schema for 5YM - 2016", "year_from": 2016, "year_to": 2016, "org_id": "32978"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "9943", "schema_name": "BMW Schema for WBA - 1997", "year_from": 1997, "year_to": 1997, "org_id": "28957"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "9952", "schema_name": "BMW Schema for 5UX - 2002", "year_from": 2002, "year_to": 2002, "org_id": "28961"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "9999", "schema_name": "BMW Schema for WBA - 2016", "year_from": 2016, "year_to": 2016, "org_id": "32978"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "10008", "schema_name": "BMW Schema for WBX - 2016", "year_from": 2016, "year_to": 2016, "org_id": "32978"}
+{"wmi": "4US", "wmi_id": "2016", "vinschema_id": "9950", "schema_name": "BMW Schema for 4US - 2002", "year_from": 2002, "year_to": 2002, "org_id": "28961"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "9996", "schema_name": "BMW Schema for WBY - 2016", "year_from": 2016, "year_to": 2016, "org_id": "32978"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "10010", "schema_name": "BMW Schema for WBS - 2016", "year_from": 2016, "year_to": 2016, "org_id": "32978"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "12159", "schema_name": "BMW Schema for WBA - 1985", "year_from": 1985, "year_to": 1985, "org_id": "8893"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "12134", "schema_name": "BMW Schema for WBA - 1994 ", "year_from": 1994, "year_to": 1994, "org_id": "11466"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "12156", "schema_name": "BMW Schema for WBA - 1988", "year_from": 1988, "year_to": 1988, "org_id": "11315"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "12151", "schema_name": "BMW Schema for WBA - 1989", "year_from": 1989, "year_to": 1989, "org_id": "11320"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "12157", "schema_name": "BMW Schema for WBA - 1987", "year_from": 1987, "year_to": 1987, "org_id": "11281"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "12488", "schema_name": "BMW Schema for WBX - 2017", "year_from": 2017, "year_to": 2017, "org_id": "32975"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "12142", "schema_name": "BMW Schema for WBA - 1992 ", "year_from": 1992, "year_to": 1992, "org_id": "30314"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "12489", "schema_name": "BMW Schema for 5UX - 2017", "year_from": 2017, "year_to": 2017, "org_id": "32975"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "12476", "schema_name": "BMW Schema for WBY - 2017 ", "year_from": 2017, "year_to": 2017, "org_id": "32975"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "12508", "schema_name": "BMW Schema for WBA - 2007", "year_from": 2007, "year_to": 2007, "org_id": "941"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "12137", "schema_name": "BMW Schema for WBA - 1993", "year_from": 1993, "year_to": 1993, "org_id": "11434"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "12146", "schema_name": "BMW Schema for WBA - 1991 ", "year_from": 1991, "year_to": 1991, "org_id": "11373"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "12158", "schema_name": "BMW Schema for WBA - 1986", "year_from": 1986, "year_to": 1986, "org_id": "8902"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "2446", "schema_name": " BMW Manufacturing Plant Schema - (2005 - 2021)", "year_from": 2005, "year_to": 2021, "org_id": "32762"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "12149", "schema_name": "BMW Schema for WBA - 1990", "year_from": 1990, "year_to": 1990, "org_id": "11368"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "12477", "schema_name": "BMW Schema for WBA - 2017", "year_from": 2017, "year_to": 2017, "org_id": "32975"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "12485", "schema_name": "BMW Schema for WBS - 2017 ", "year_from": 2017, "year_to": 2017, "org_id": "32975"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "12491", "schema_name": "BMW Schema for 5YM - 2017", "year_from": 2017, "year_to": 2017, "org_id": "32975"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "12509", "schema_name": "BMW GVWR/Restraint System Schema for WBX - (2007-2009)", "year_from": 2007, "year_to": 2009, "org_id": "3056"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "13563", "schema_name": "BMW Schema for WBA - 1983", "year_from": 1983, "year_to": 1983, "org_id": "11368"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "13569", "schema_name": "BMW Schema for WBA - 1981", "year_from": 1981, "year_to": 1981, "org_id": "11368"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "13565", "schema_name": "BMW Schema for WBA - 1982", "year_from": 1982, "year_to": 1982, "org_id": "8898"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "12134", "schema_name": "BMW Schema for WBA - 1994 ", "year_from": 1994, "year_to": 1994, "org_id": "30804"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "12156", "schema_name": "BMW Schema for WBA - 1988", "year_from": 1988, "year_to": 1988, "org_id": "11291"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "13558", "schema_name": "BMW Schema for WBA - 1984", "year_from": 1984, "year_to": 1984, "org_id": "8898"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "17563", "schema_name": "BMW Schema for WBS - 2018", "year_from": 2018, "year_to": 2018, "org_id": "39501"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "17556", "schema_name": "BMW Schema for WBA - 2018", "year_from": 2018, "year_to": 2018, "org_id": "39501"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "17565", "schema_name": "BMW Schema for WBX - 2018", "year_from": 2018, "year_to": 2018, "org_id": "39501"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "17566", "schema_name": "BMW Schema for 5UX - 2018", "year_from": 2018, "year_to": 2018, "org_id": "40259"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "17567", "schema_name": "BMW Schema for 5YM - 2018", "year_from": 2018, "year_to": 2018, "org_id": "39501"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "20151", "schema_name": "BMW Schema for WBY - 2018", "year_from": 2018, "year_to": 2018, "org_id": "40259"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "20398", "schema_name": "BMW Schema for 5UX - 2019", "year_from": 2019, "year_to": 2019, "org_id": "41401"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "20397", "schema_name": "BMW Schema for WBX - 2019", "year_from": 2019, "year_to": 2019, "org_id": "41401"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "20399", "schema_name": "BMW Schema for 5YM - 2019", "year_from": 2019, "year_to": 2019, "org_id": "41401"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "20394", "schema_name": "BMW Schema for WBY - 2019", "year_from": 2019, "year_to": 2019, "org_id": "41401"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "20395", "schema_name": "BMW Schema for WBA - 2019", "year_from": 2019, "year_to": 2019, "org_id": "41401"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "21247", "schema_name": "BMW Schema for WBX - 2020", "year_from": 2020, "year_to": 2020, "org_id": "41982"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "20396", "schema_name": "BMW Schema for WBS - 2019", "year_from": 2019, "year_to": 2019, "org_id": "41401"}
+{"wmi": "3MW", "wmi_id": "11781", "vinschema_id": "20914", "schema_name": "BMW PC Schema for 3MW - 2019", "year_from": 2019, "year_to": 2019, "org_id": "41401"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "21248", "schema_name": "BMW Schema for 5UX - 2020", "year_from": 2020, "year_to": 2020, "org_id": "41982"}
+{"wmi": "3MW", "wmi_id": "11781", "vinschema_id": "21246", "schema_name": "BMW PC Schema for 3MW - 2020", "year_from": 2020, "year_to": 2020, "org_id": "41982"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "21245", "schema_name": "BMW Schema for WBS - 2020", "year_from": 2020, "year_to": 2020, "org_id": "43667"}
+{"wmi": "3MW", "wmi_id": "11781", "vinschema_id": "2446", "schema_name": " BMW Manufacturing Plant Schema - (2005 - 2021)", "year_from": 2019, "year_to": 2021, "org_id": "41401"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "21249", "schema_name": "BMW Schema for 5YM - 2020", "year_from": 2020, "year_to": 2020, "org_id": "41982"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "21243", "schema_name": "BMW Schema for WBY - 2020", "year_from": 2020, "year_to": 2020, "org_id": "41982"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "21244", "schema_name": "BMW Schema for WBA - 2020", "year_from": 2020, "year_to": 2020, "org_id": "43667"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "22348", "schema_name": "BMW MPV Schema for WBX (MY2021)", "year_from": 2021, "year_to": 2021, "org_id": "43250"}
+{"wmi": "3MW", "wmi_id": "11781", "vinschema_id": "22347", "schema_name": "BMW PC Schema for 3MW (MY2021)", "year_from": 2021, "year_to": 2021, "org_id": "43250"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "21326", "schema_name": "BMW Schema for WBS (NICB) - (1996-1997)", "year_from": 1996, "year_to": 1997, "org_id": "28958"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "22349", "schema_name": "BMW MPV Schema for 5UX (MY2021)", "year_from": 2021, "year_to": 2021, "org_id": "43250"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "2448", "schema_name": "BMW Schema for WBA/WBX - 2010", "year_from": 2010, "year_to": 2010, "org_id": "6192"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "2837", "schema_name": "BMW Schema for WBA/WBX - 2009", "year_from": 2009, "year_to": 2009, "org_id": "3056"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "22346", "schema_name": "BMW PC Schema for WBS (MY2021)", "year_from": 2021, "year_to": 2021, "org_id": "43250"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "2446", "schema_name": " BMW Manufacturing Plant Schema - (2005 - 2021)", "year_from": 2014, "year_to": 2021, "org_id": "29714"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "22343", "schema_name": "BMW PC Schema for WBY (MY2021)", "year_from": 2021, "year_to": 2021, "org_id": "43250"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "22350", "schema_name": "BMW MPV Schema for 5YM (MY2021)", "year_from": 2021, "year_to": 2021, "org_id": "43250"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "3148", "schema_name": "BMW Schema for WBA/WBX - 2005", "year_from": 2005, "year_to": 2005, "org_id": "5839"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "2908", "schema_name": "BMW Schema for WBX - 2007", "year_from": 2007, "year_to": 2007, "org_id": "941"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "22345", "schema_name": "BMW PC Schema for WBA (MY2021)", "year_from": 2021, "year_to": 2021, "org_id": "43250"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "2930", "schema_name": "BMW Schema for WBA/WBX - 2006", "year_from": 2006, "year_to": 2006, "org_id": "553"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "2863", "schema_name": "BMW Schema for WBA/WBX - 2008", "year_from": 2008, "year_to": 2008, "org_id": "2185"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "23348", "schema_name": "BMW PC Schema for WBS (MY2022)", "year_from": 2022, "year_to": 2022, "org_id": "45074"}
+{"wmi": "3MW", "wmi_id": "11781", "vinschema_id": "23481", "schema_name": "BMW PC Schema for 3MW (MY2022)", "year_from": 2022, "year_to": 2022, "org_id": "45074"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "23347", "schema_name": "BMW PC Schema for WBA (MY2022)", "year_from": 2022, "year_to": 2022, "org_id": "45481"}
+{"wmi": "WB5", "wmi_id": "12964", "vinschema_id": "2446", "schema_name": " BMW Manufacturing Plant Schema - (2005 - 2021)", "year_from": 2021, "year_to": 2021, "org_id": "44524"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "23981", "schema_name": "BMW Manufacturing Plant Schema (MY2022-MY2024)", "year_from": 2022, "year_to": 2024, "org_id": "45118"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "23981", "schema_name": "BMW Manufacturing Plant Schema (MY2022-MY2024)", "year_from": 2022, "year_to": 2024, "org_id": "45118"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "24161", "schema_name": "BMW PC Schema for WBS (MY2023)", "year_from": 2023, "year_to": 2023, "org_id": "45263"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "24519", "schema_name": "BMW PC Schema for WBY (MY2023)", "year_from": 2023, "year_to": 2023, "org_id": "45978"}
+{"wmi": "WB5", "wmi_id": "12964", "vinschema_id": "23808", "schema_name": "BMW MPV Schema for WB5 (MY2022)", "year_from": 2022, "year_to": 2022, "org_id": "44740"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "23981", "schema_name": "BMW Manufacturing Plant Schema (MY2022-MY2024)", "year_from": 2022, "year_to": 2024, "org_id": "45118"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "24162", "schema_name": "BMW PC Schema for WBA (MY2023)", "year_from": 2023, "year_to": 2023, "org_id": "45263"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "23476", "schema_name": "BMW MPV Schema for WBX (MY2022)", "year_from": 2022, "year_to": 2022, "org_id": "44524"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "23981", "schema_name": "BMW Manufacturing Plant Schema (MY2022-MY2024)", "year_from": 2022, "year_to": 2024, "org_id": "45118"}
+{"wmi": "3MF", "wmi_id": "13261", "vinschema_id": "23981", "schema_name": "BMW Manufacturing Plant Schema (MY2022-MY2024)", "year_from": 2023, "year_to": 2024, "org_id": "45263"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "23478", "schema_name": "BMW MPV Schema for 5YM (MY2022)", "year_from": 2022, "year_to": 2022, "org_id": "44063"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "23981", "schema_name": "BMW Manufacturing Plant Schema (MY2022-MY2024)", "year_from": 2022, "year_to": 2024, "org_id": "45118"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "24160", "schema_name": "BMW MPV Schema for WBX (MY2023)", "year_from": 2023, "year_to": 2023, "org_id": "45263"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "23981", "schema_name": "BMW Manufacturing Plant Schema (MY2022-MY2024)", "year_from": 2022, "year_to": 2024, "org_id": "45118"}
+{"wmi": "WB5", "wmi_id": "12964", "vinschema_id": "24159", "schema_name": "BMW MPV Schema for WB5 (MY2023)", "year_from": 2023, "year_to": 2023, "org_id": "45263"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "23475", "schema_name": "BMW MPV Schema for 5UX (MY2022)", "year_from": 2022, "year_to": 2022, "org_id": "44524"}
+{"wmi": "3MW", "wmi_id": "11781", "vinschema_id": "23981", "schema_name": "BMW Manufacturing Plant Schema (MY2022-MY2024)", "year_from": 2022, "year_to": 2024, "org_id": "45118"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "23810", "schema_name": "BMW PC Schema for WBY (MY2022)", "year_from": 2022, "year_to": 2022, "org_id": "44740"}
+{"wmi": "WB5", "wmi_id": "12964", "vinschema_id": "23981", "schema_name": "BMW Manufacturing Plant Schema (MY2022-MY2024)", "year_from": 2022, "year_to": 2024, "org_id": "45118"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "24345", "schema_name": "BMW Schema for WBA - (2000)", "year_from": 2000, "year_to": 2000, "org_id": "11670"}
+{"wmi": "3MW", "wmi_id": "11781", "vinschema_id": "24517", "schema_name": "BMW PC Schema for 3MW (MY2023)", "year_from": 2023, "year_to": 2023, "org_id": "45978"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "24524", "schema_name": "BMW MPV Schema for 5YM (MY2023)", "year_from": 2023, "year_to": 2023, "org_id": "51164"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "24523", "schema_name": "BMW MPV Schema for 5UX (MY2023)", "year_from": 2023, "year_to": 2023, "org_id": "46183"}
+{"wmi": "3MF", "wmi_id": "13261", "vinschema_id": "24518", "schema_name": "BMW PC Schema for 3MF (MY2023)", "year_from": 2023, "year_to": 2023, "org_id": "45263"}
+{"wmi": "3MF", "wmi_id": "13261", "vinschema_id": "25672", "schema_name": "BMW PC Schema for 3MF MY(2024-", "year_from": 2024, "year_to": 2024, "org_id": "46483"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "25151", "schema_name": "BMW MPV Schema for 5YM (MY2024)", "year_from": 2024, "year_to": 2024, "org_id": "46483"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "25145", "schema_name": "BMW PC Schema for WBS (MY2024)", "year_from": 2024, "year_to": 2024, "org_id": "46483"}
+{"wmi": "WB5", "wmi_id": "12964", "vinschema_id": "25148", "schema_name": "BMW MPV Schema for WB5 (MY2024)", "year_from": 2024, "year_to": 2024, "org_id": "46040"}
+{"wmi": "3MW", "wmi_id": "11781", "vinschema_id": "25671", "schema_name": "BMW PC Schema for 3MW MY(2024)", "year_from": 2024, "year_to": 2024, "org_id": "46483"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "25150", "schema_name": "BMW MPV Schema for 5UX (MY2024)", "year_from": 2024, "year_to": 2024, "org_id": "46483"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "25706", "schema_name": "BMW MPV Schema for WBX - 2024", "year_from": 2024, "year_to": 2024, "org_id": "46836"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "25677", "schema_name": "BMW PC Schema for WBY MY(2024)", "year_from": 2024, "year_to": 2024, "org_id": "46483"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "26593", "schema_name": "BMW PC Schema for WBA - 2025", "year_from": 2025, "year_to": 2025, "org_id": "49573"}
+{"wmi": "3MW", "wmi_id": "11781", "vinschema_id": "26595", "schema_name": "BMW Manufacturing Plant Schema (MY2025-", "year_from": 2025, "year_to": null, "org_id": "47327"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "25154", "schema_name": "BMW PC Schema for WBA (MY2024)", "year_from": 2024, "year_to": 2024, "org_id": "46836"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "26588", "schema_name": "BMW PC Schema for WBY MY(2025)", "year_from": 2025, "year_to": 2025, "org_id": "47810"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "26595", "schema_name": "BMW Manufacturing Plant Schema (MY2025-", "year_from": 2025, "year_to": null, "org_id": "47327"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "26550", "schema_name": "BMW Schema for WBS - 2001", "year_from": 2001, "year_to": 2001, "org_id": "10936"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "26589", "schema_name": "BMW MPV Schema for 5YM - 2025", "year_from": 2025, "year_to": 2025, "org_id": "47810"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "26595", "schema_name": "BMW Manufacturing Plant Schema (MY2025-", "year_from": 2025, "year_to": null, "org_id": "47327"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "26595", "schema_name": "BMW Manufacturing Plant Schema (MY2025-", "year_from": 2025, "year_to": null, "org_id": "47327"}
+{"wmi": "WB5", "wmi_id": "12964", "vinschema_id": "26587", "schema_name": "BMW MPV Schema for WB5 - 2025", "year_from": 2025, "year_to": 2025, "org_id": "47327"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "26595", "schema_name": "BMW Manufacturing Plant Schema (MY2025-", "year_from": 2025, "year_to": null, "org_id": "47327"}
+{"wmi": "3MF", "wmi_id": "13261", "vinschema_id": "26595", "schema_name": "BMW Manufacturing Plant Schema (MY2025-", "year_from": 2025, "year_to": null, "org_id": "47327"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "26530", "schema_name": "BMW Schema for WBA - 1998", "year_from": 1998, "year_to": 1998, "org_id": "28957"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "26595", "schema_name": "BMW Manufacturing Plant Schema (MY2025-", "year_from": 2025, "year_to": null, "org_id": "47327"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "27099", "schema_name": "BMW MPV Schema for WBX - 2025", "year_from": 2025, "year_to": 2025, "org_id": "47810"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "26594", "schema_name": "BMW PC Schema for WBS MY(2025)", "year_from": 2025, "year_to": 2025, "org_id": "48280"}
+{"wmi": "WB5", "wmi_id": "12964", "vinschema_id": "26595", "schema_name": "BMW Manufacturing Plant Schema (MY2025-", "year_from": 2025, "year_to": null, "org_id": "47327"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "26591", "schema_name": "BMW MPV Schema for 5UX - 2025", "year_from": 2025, "year_to": 2025, "org_id": "47810"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "26595", "schema_name": "BMW Manufacturing Plant Schema (MY2025-", "year_from": 2025, "year_to": null, "org_id": "47327"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "27908", "schema_name": "BMW Schema for WBY (MY2026)", "year_from": 2026, "year_to": 2026, "org_id": "49434"}
+{"wmi": "3MW", "wmi_id": "11781", "vinschema_id": "27095", "schema_name": "BMW PC Schema for 3MW MY(2025)", "year_from": 2025, "year_to": 2025, "org_id": "47810"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "27907", "schema_name": "BMW Schema for 5YM (MY2026)", "year_from": 2026, "year_to": 2026, "org_id": "49434"}
+{"wmi": "3MF", "wmi_id": "13261", "vinschema_id": "27096", "schema_name": "BMW PC Schema for 3MF MY(2025)", "year_from": 2025, "year_to": 2025, "org_id": "47810"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "27906", "schema_name": "BMW Schema for 5UX (MY2026)", "year_from": 2026, "year_to": 2026, "org_id": "49024"}
+{"wmi": "3MF", "wmi_id": "13261", "vinschema_id": "28271", "schema_name": "BMW Schema for 3MF (MY2026)", "year_from": 2026, "year_to": 2026, "org_id": "49024"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "27904", "schema_name": "BMW Schema for WBS (MY2026)", "year_from": 2026, "year_to": 2026, "org_id": "49024"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "27909", "schema_name": "BMW Schema for WBA (MY2026)", "year_from": 2026, "year_to": 2026, "org_id": "49024"}
+{"wmi": "WB5", "wmi_id": "12964", "vinschema_id": "27905", "schema_name": "BMW Schema for WB5 (MY2026-", "year_from": 2026, "year_to": null, "org_id": "49024"}
+{"wmi": "3MW", "wmi_id": "11781", "vinschema_id": "28270", "schema_name": "BMW Schema for 3MW (MY2026)", "year_from": 2026, "year_to": 2026, "org_id": "49024"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "28273", "schema_name": "BMW Schema for WBX (MY2026)", "year_from": 2026, "year_to": 2026, "org_id": "49024"}
+{"wmi": "WBS", "wmi_id": "2013", "vinschema_id": "28960", "schema_name": "BMW Schema for WBS MY(2027-", "year_from": 2027, "year_to": null, "org_id": "51603"}
+{"wmi": "5UX", "wmi_id": "2019", "vinschema_id": "28958", "schema_name": "BMW Schema for 5UX MY(2027-", "year_from": 2027, "year_to": null, "org_id": "51603"}
+{"wmi": "3MW", "wmi_id": "11781", "vinschema_id": "29415", "schema_name": "BMW Schema for 3MW MY(2027-", "year_from": 2027, "year_to": null, "org_id": "51603"}
+{"wmi": "WBX", "wmi_id": "2014", "vinschema_id": "28959", "schema_name": "BMW Schema for WBX MY(2027-", "year_from": 2027, "year_to": null, "org_id": "51603"}
+{"wmi": "5YM", "wmi_id": "2020", "vinschema_id": "28957", "schema_name": "BMW Schema for 5YM MY(2027-", "year_from": 2027, "year_to": null, "org_id": "51603"}
+{"wmi": "3MF", "wmi_id": "13261", "vinschema_id": "29414", "schema_name": "BMW Schema for 3MF MY(2027-", "year_from": 2027, "year_to": null, "org_id": "51603"}
+{"wmi": "WBA", "wmi_id": "2012", "vinschema_id": "28962", "schema_name": "BMW Schema for WBA MY(2027-", "year_from": 2027, "year_to": null, "org_id": "51603"}
+{"wmi": "WBY", "wmi_id": "2260", "vinschema_id": "28961", "schema_name": "BMW Schema for WBY MY(2027-", "year_from": 2027, "year_to": null, "org_id": "51603"}

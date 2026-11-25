@@ -1,0 +1,1232 @@
+series,wmi,year_from,year_to,model,model_keys,engine_model,displacement_l,cylinders,fuel_primary,drive_type,transmission_style,body_class,doors,plant_city,plant_country,plant_company,schema_name,schema_id,model_pattern_id
+3,WBA,2011,2011,328i,DW3C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2011,2249,1935
+3,WBA,2011,2011,328i,DW7C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2011,2249,1951
+3,WBA,2011,2011,328i,KE3C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2011,2249,1968
+3,WBA,2011,2011,328i,KE5C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2011,2249,1984
+3,WBA,2011,2011,328i,PH7C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2001
+3,WBA,2011,2011,328i,PH5C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2055
+3,WBA,2011,2011,328i,PH7G5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2072
+3,WBA,2011,2011,328i,PH5G5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2090
+3,WBA,2011,2011,328i,UU3C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2011,2249,2197
+3,WBA,2011,2011,328i,KF5C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2011,2249,2127
+3,WBA,2011,2011,328i,UT9C5,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA - 2011,2249,2180
+5,WBA,2011,2011,550i,FU9C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2566
+3,WBS,2011,2011,M3,DX9C5,,4.0,8,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBS - 2011,2253,2349
+5,WBA,2011,2011,535i,FU7C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2497
+3,WBA,2011,2011,328i,PK5C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2163
+5,WBA,2011,2011,550i,FR9C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2532
+5,WBA,2011,2011,550i,SN4C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2548
+3,WBA,2011,2011,328i,PK7C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2145
+5,WBA,2011,2011,535i,SP2C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2515
+3,WBA,2011,2011,335i,DX7C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2011,2249,2215
+3,WBA,2011,2011,335is,DX1C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2011,2249,2231
+3,WBA,2011,2011,335i,PM5G5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2633
+3,WBA,2011,2011,335i,PL5C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,3561
+3,WBA,2011,2011,328i,KF3C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2011,2249,2109
+3,WBA,2011,2011,335i,PM5C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2281
+3,WBA,2011,2011,335d,PN7C5,,3.0,6,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2297
+3,WBA,2011,2011,335i,KF9C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2011,2249,2314
+3,WBS,2011,2011,M3,KG9C5,,4.0,8,Gasoline,,,Coupe,2,,,,BMW Schema for WBS - 2011,2253,2415
+3,WBS,2011,2011,M3,PM9C5,,4.0,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2011,2253,2431
+5,WBA,2011,2011,528i,FR1C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2447
+5,WBA,2011,2011,535i,FR7C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2463
+5,WBA,2011,2011,535i,SN2C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2479
+5,WBA,2011,2011,550i,SP4C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,2584
+3,WBA,2011,2011,335i,KG7C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2011,2249,2248
+3,WBA,2011,2011,335is,KG1C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2011,2249,2264
+3,WBA,2010,2010,328i,PK7C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17809
+3,WBX,2010,2010,328i,PK7C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17809
+3,WBA,2010,2010,328i,UU3C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17812
+3,WBX,2010,2010,328i,UU3C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17812
+3,WBA,2010,2010,328i,PK5C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17810
+3,WBX,2010,2010,328i,PK5C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17810
+3,WBA,2010,2010,328i,PH5G,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17806
+3,WBX,2010,2010,328i,PH5G,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17806
+3,WBA,2010,2010,335i,WL7C,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2010,2448,19262
+3,WBX,2010,2010,335i,WL7C,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2010,2448,19262
+3,WBA,2010,2010,328i,PH7C,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17803
+3,WBX,2010,2010,328i,PH7C,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17803
+3,WBA,2010,2010,335d,PN7C,,3.0,6,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17818
+3,WBX,2010,2010,335d,PN7C,,3.0,6,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17818
+3,WBA,2010,2010,328i,PH5C,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17804
+3,WBX,2010,2010,328i,PH5C,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17804
+5,WBA,2010,2010,550i,SN4C,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17826
+5,WBX,2010,2010,550i,SN4C,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17826
+3,WBA,2010,2010,328i,UT9C,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17811
+3,WBX,2010,2010,328i,UT9C,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17811
+3,WBA,2010,2010,328i,PH7G,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17805
+3,WBX,2010,2010,328i,PH7G,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,17805
+3,WBA,2010,2010,328i,WV5C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA/WBX - 2010,2448,19241
+3,WBX,2010,2010,328i,WV5C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA/WBX - 2010,2448,19241
+3,WBA,2010,2010,335i,WB7C,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2010,2448,19274
+3,WBX,2010,2010,335i,WB7C,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2010,2448,19274
+3,WBA,2010,2010,335i,PM7C,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19290
+3,WBX,2010,2010,335i,PM7C,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19290
+3,WBA,2010,2010,328i,WR3C,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2010,2448,19190
+3,WBX,2010,2010,328i,WR3C,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2010,2448,19190
+3,WBA,2010,2010,328i,WV1C,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2010,2448,19215
+3,WBX,2010,2010,328i,WV1C,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2010,2448,19215
+3,WBA,2010,2010,328i,WL1C,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2010,2448,19178
+3,WBX,2010,2010,328i,WL1C,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2010,2448,19178
+3,WBA,2010,2010,328i,WB3C,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2010,2448,19203
+3,WBX,2010,2010,328i,WB3C,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2010,2448,19203
+3,WBA,2010,2010,328i,WC3C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA/WBX - 2010,2448,19228
+3,WBX,2010,2010,328i,WC3C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA/WBX - 2010,2448,19228
+5,WBA,2010,2010,550i,NW5C,,4.8,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19440
+5,WBX,2010,2010,550i,NW5C,,4.8,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19440
+3,WBA,2012,2012,328i,DW7C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2012,2461,20638
+3,WBA,2012,2012,335is,DX1C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2012,2461,20652
+5,WBA,2012,2012,535i,SP2C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,20662
+5,WBA,2010,2010,535i,PT7C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19427
+5,WBX,2010,2010,535i,PT7C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19427
+3,WBS,2010,2010,M3,PM9C,,4.0,8,Gasoline,,,Sedan/Saloon,4,,,, BMW Schema for WBS - 2010  ,2455,19696
+3,WBS,2010,2010,M3,WL9C,,4.0,8,Gasoline,,,Convertible/Cabriolet,2,,,, BMW Schema for WBS - 2010  ,2455,19720
+3,WBA,2012,2012,328i,KF3C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2012,2461,20645
+3,WBA,2012,2012,335i,KF9C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2012,2461,20657
+5,WBA,2012,2012,550i,FU9C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,20665
+5,WBA,2010,2010,528i,NU5C,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19377
+5,WBX,2010,2010,528i,NU5C,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19377
+3,WBA,2012,2012,328i,KE3C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2012,2461,20639
+3,WBA,2012,2012,335i,KG7C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2012,2461,20653
+5,WBA,2012,2012,550i,FR9C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,20663
+3,WBA,2010,2010,335i,PM7G,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19302
+3,WBX,2010,2010,335i,PM7G,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19302
+5,WBA,2010,2010,535i,NW1C,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19402
+5,WBX,2010,2010,535i,NW1C,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19402
+3,WBA,2012,2012,328i,KE5C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2012,2461,20640
+3,WBA,2012,2012,335is,KG1C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2012,2461,20654
+5,WBA,2012,2012,550i,SN4C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,20664
+5,WBA,2010,2010,528i,NV1C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19389
+5,WBX,2010,2010,528i,NV1C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19389
+3,WBA,2012,2012,328i,UU3C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2012,2461,20650
+5,WBA,2012,2012,535i,SN2C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,20660
+3,WBA,2010,2010,335i,PL3C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19328
+3,WBX,2010,2010,335i,PL3C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19328
+5,WBA,2010,2010,535i,NV9C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19412
+5,WBX,2010,2010,535i,NV9C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,19412
+3,WBA,2010,2010,335i,WC7C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA/WBX - 2010,2448,19315
+3,WBX,2010,2010,335i,WC7C,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA/WBX - 2010,2448,19315
+5,WBS,2010,2010,M5,NB9C,,5.0,10,Gasoline,,,Sedan/Saloon,4,,,, BMW Schema for WBS - 2010  ,2455,19684
+3,WBS,2010,2010,M3,WD9C,,4.0,8,Gasoline,,,Coupe,2,,,, BMW Schema for WBS - 2010  ,2455,19708
+3,WBA,2012,2012,328i,DW3C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2012,2461,20637
+3,WBA,2012,2012,335i,DX7C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2012,2461,20651
+5,WBA,2012,2012,535i,FU7C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,20661
+3,WBA,2012,2012,328i,3A5G5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,22106
+3,WBA,2012,2012,328i,KF5C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2012,2461,20646
+5,WBA,2012,2012,528i,FR1C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,20658
+5,WBA,2012,2012,550i,SP4C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,20666
+3,WBA,2012,2012,328i,UT9C5,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA - 2012,2461,20649
+5,WBA,2012,2012,535i,FR7C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,20659
+3,WBA,2012,2012,328i,3C1C5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,22094
+3,WBA,2012,2012,328i,3A5C5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,22084
+3,WBS,2012,2012,M3,KG9C5,,4.0,8,Gasoline,,,Coupe,2,,,,BMW Schema for WBS - 2012,2494,26906
+5,WBA,2012,2012,528i,XG5C5,,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,28194
+3,WBS,2012,2012,M3,DX9C5,,4.0,8,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBS - 2012,2494,26905
+3,WBA,2012,2012,335i,3A9C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,27157
+3,WBA,2012,2012,335i,3A9G5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,27168
+5,WBA,2012,2012,ActiveHybrid 5,FZ9C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,28451
+5,WBA,2012,2012,528xi,XH5C5,,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2012,2461,28349
+3,WBA,2013,2013,328i,KF5C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2013,2544,33341
+5,WBA,2013,2013,535i,FU7C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33352
+5,WBA,2013,2013,528xi,XH5C5,,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33377
+3,WBA,2013,2013,335i,3A9C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33385
+5,WBA,2013,2013,535i,SN2C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33351
+5,WBA,2013,2013,ActiveHybrid 5,FZ9C5,,3.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33376
+3,WBA,2013,2013,328i,UU3C5,,2.00,6,Gasoline,,,Wagon,,,,,BMW Schema for WBA - 2013,2544,33384
+3,WBA,2013,2013,328i,KE5C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2013,2544,33339
+3,WBA,2013,2013,328i,DW7C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2013,2544,33337
+5,WBA,2013,2013,528i,FR1C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33349
+5,WBA,2013,2013,550i,SP4C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33357
+3,WBA,2013,2013,328i,3A5G5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33382
+3,WBA,2013,2013,335is,KG1C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2013,2544,33347
+5,WBA,2013,2013,550i,SN4C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33355
+3,WBA,2013,2013,328i,3A5C5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33380
+3,WBA,2013,2013,335i,DX7C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2013,2544,33344
+3,WBA,2013,2013,328i,DW3C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2013,2544,33336
+3,WBA,2013,2013,335i,KG7C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2013,2544,33346
+5,WBA,2013,2013,550i,FR9C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33354
+5,WBA,2013,2013,528i,XG5C5,,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33387
+3,WBA,2013,2013,328i,3B3C5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,35056
+3,WBA,2013,2013,328i,3B5C5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,35303
+3,WBA,2013,2013,328i,KE3C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2013,2544,33338
+3,WBA,2013,2013,335i,KF9C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2013,2544,33348
+5,WBA,2013,2013,550i,FU9C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33356
+3,WBA,2013,2013,328i,3C1C5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33381
+3,WBA,2013,2013,328i,KF3C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2013,2544,33340
+5,WBA,2013,2013,535i,FR7C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33350
+3,WBA,2013,2013,328i,UT9C5,,2.00,4,Gasoline,,,Wagon,,,,,BMW Schema for WBA - 2013,2544,33383
+3,WBA,2013,2013,335i,3F9C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,35316
+3,WBA,2014,2014,328i,KF5C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2014,2564,37375
+5,WBA,2014,2014,535i,FR7C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37384
+3,WBA,2014,2014,328i,3B5C5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37424
+3,WBA,2013,2013,328i,3B3G5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,35337
+3,WBA,2014,2014,328i,UT9C5,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA - 2014,2564,37376
+5,WBA,2013,2013,550i,SP0C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,35390
+3,WBA,2014,2014,328i,DW7C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2014,2564,37371
+3,WBA,2014,2014,335is,DX1C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2014,2564,37379
+5,WBA,2014,2014,550i,FR9C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37388
+3,WBA,2014,2014,335i,3A9C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37419
+5,WBA,2014,2014,550i,SN0C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37428
+3,WBA,2013,2013,335is,DX1C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2013,2544,33345
+5,WBA,2013,2013,535i,SP2C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33353
+3,WBA,2013,2013,335i,3A9G5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,33386
+3,WBA,2013,2013,335i,3B9[CG]5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,35034
+5,WBA,2013,2013,550i,SN0C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,35377
+3,WBA,2014,2014,328i,UU3C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2014,2564,37377
+5,WBA,2014,2014,535i,FU7C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37386
+3,WBA,2014,2014,328i,DW3C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2014,2564,37370
+3,WBA,2014,2014,328i,3C1C5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37415
+3,WBA,2014,2014,328i,3B3G5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37426
+3,WBA,2014,2014,335i,DX7C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2014,2564,37378
+5,WBA,2014,2014,535i,SP2C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37387
+3,WBA,2014,2014,328i,3A5G5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37416
+3,WBA,2014,2014,328i,KE5C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2014,2564,37373
+3,WBA,2014,2014,335is,KG1C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2014,2564,37381
+5,WBA,2014,2014,550i,FU9C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37390
+3,WBA,2014,2014,328i,KE3C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2014,2564,37372
+3,WBA,2014,2014,335i,KG7C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2014,2564,37380
+5,WBA,2014,2014,550i,SN4C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37389
+3,WBA,2014,2014,335i,3A9G5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37420
+5,WBA,2014,2014,550i,SP0C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37429
+5,WBS,2013,2013,M5,FV9C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2013,2565,38199
+5,WBA,2014,2014,535i,SN2C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37385
+3,WBA,2014,2014,328i,3A5C5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37414
+3,WBA,2014,2014,ActiveHybrid 3,3F9C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37425
+3,WBA,2014,2014,328i,KF3C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2014,2564,37374
+3,WBA,2014,2014,335i,KF9C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2014,2564,37382
+5,WBA,2014,2014,550i,SP4C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37391
+3,WBA,2014,2014,328i,3B3C5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37423
+3,WBA,2014,2014,335i,3B9C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,37422
+3,WBS,2013,2013,M3,DX9C5,,4.0,8,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBS - 2013,2565,38152
+3,WBS,2013,2013,M3,KG9C5,,4.0,8,Gasoline,,,Coupe,2,,,,BMW Schema for WBS - 2013,2565,38153
+3,WBA,2014,2014,320i,3C3G5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,39048
+3,WBA,2014,2014,328i,3B5G5,,2.0,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,39100
+3,WBA,2014,2014,328d,3K5C5,,2.0,4,Diesel,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2014,2564,39087
+3,WBA,2014,2014,320i,3C3C5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,39022
+3,WBA,2014,2014,320i,3B1G5,,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,39035
+3,WBA,2014,2014,328i,3C1G5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,39061
+3,WBA,2014,2014,328i,3G7C5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2014,2564,39074
+3,WBA,2014,2014,328i,3X5C5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,39113
+3,WBA,2014,2014,328d,3D5C5,,2.00,4,Diesel,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,40164
+3,WBA,2014,2014,328d,3D3C5,,2.0,4,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,40157
+5,WBA,2014,2014,550i,KN9C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,40755
+5,WBA,2014,2014,535d,FV3C5,,3.0,6,Diesel,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,40742
+5,WBA,2014,2014,535i,5B3C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,40729
+5,WBA,2014,2014,535i,5B1C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,40716
+5,WBA,2014,2014,535i,5M2C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,41882
+5,WBA,2014,2014,550i,5M6C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,41978
+5,WBA,2014,2014,528i,5A5C5,,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,40690
+5,WBA,2014,2014,528i,5A7C5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,40703
+5,WBA,2014,2014,ActiveHybrid 5,5E1C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,41359
+5,WBA,2014,2014,535i,5M4C5,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,41891
+5,WBA,2014,2014,550i,5M0C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,41991
+5,WBA,2009,2009,535i,NW13,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57127
+5,WBX,2009,2009,535i,NW13,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57127
+3,WBA,2009,2009,328i,PH57,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57177
+3,WBX,2009,2009,328i,PH57,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57177
+3,WBA,2009,2009,335i,PL33,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57241
+3,WBX,2009,2009,335i,PL33,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57241
+5,WBA,2009,2009,528i,NV13,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57101
+5,WBX,2009,2009,528i,NV13,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57101
+3,WBA,2009,2009,328i,PK53,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57215
+3,WBX,2009,2009,328i,PK53,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57215
+3,WBA,2009,2009,335d,PN73,,3.0,6,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57279
+3,WBX,2009,2009,335d,PN73,,3.0,6,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57279
+3,WBA,2009,2009,335i,WL73,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2009,2837,57479
+3,WBX,2009,2009,335i,WL73,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2009,2837,57479
+3,WBA,2009,2009,328i,WV13,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2009,2837,57504
+3,WBX,2009,2009,328i,WV13,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2009,2837,57504
+3,WBA,2009,2009,328i,PH73,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57190
+3,WBX,2009,2009,328i,PH73,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57190
+3,WBA,2009,2009,335i,PM73,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57254
+3,WBX,2009,2009,335i,PM73,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57254
+3,WBA,2009,2009,335i,WC73,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA/WBX - 2009,2837,57454
+3,WBX,2009,2009,335i,WC73,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA/WBX - 2009,2837,57454
+3,WBA,2009,2009,328i,UT93,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57391
+3,WBX,2009,2009,328i,UT93,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57391
+5,WBA,2009,2009,535i,NV93,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57114
+5,WBX,2009,2009,535i,NV93,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57114
+3,WBA,2009,2009,328i,PK73,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57228
+3,WBX,2009,2009,328i,PK73,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57228
+3,WBA,2009,2009,328i,UU33,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57404
+3,WBX,2009,2009,328i,UU33,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57404
+5,WBA,2009,2009,528i,NU53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57089
+5,WBX,2009,2009,528i,NU53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57089
+5,WBA,2009,2009,535i,PT73,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57291
+5,WBX,2009,2009,535i,PT73,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57291
+3,WBA,2009,2009,328i,WL13,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2009,2837,57467
+3,WBX,2009,2009,328i,WL13,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2009,2837,57467
+3,WBA,2009,2009,328i,WR33,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2009,2837,57491
+3,WBX,2009,2009,328i,WR33,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2009,2837,57491
+3,WBA,2009,2009,328i,WV53,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA/WBX - 2009,2837,57517
+3,WBX,2009,2009,328i,WV53,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA/WBX - 2009,2837,57517
+3,WBA,2009,2009,328i,PH77,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57202
+3,WBX,2009,2009,328i,PH77,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57202
+3,WBA,2009,2009,335i,PM77,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57266
+3,WBX,2009,2009,335i,PM77,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57266
+5,WBA,2009,2009,550i,NW53,,4.8,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57139
+5,WBX,2009,2009,550i,NW53,,4.8,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57139
+3,WBA,2009,2009,328i,PH53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57164
+3,WBX,2009,2009,328i,PH53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2009,2837,57164
+3,WBA,2009,2009,335i,WB73,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2009,2837,57429
+3,WBX,2009,2009,335i,WB73,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2009,2837,57429
+3,WBA,2008,2008,328xi,VC93,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59119
+3,WBX,2008,2008,328xi,VC93,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59119
+3,WBA,2008,2008,335i,VB73,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59145
+3,WBX,2008,2008,335i,VB73,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59145
+3,WBA,2008,2008,328i,VS13,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59269
+3,WBX,2008,2008,328i,VS13,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59269
+3,WBA,2009,2009,328i,WB33,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2009,2837,57417
+3,WBX,2009,2009,328i,WB33,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2009,2837,57417
+3,WBA,2009,2009,328i,WC33,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA/WBX - 2009,2837,57441
+3,WBX,2009,2009,328i,WC33,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA/WBX - 2009,2837,57441
+5,WBS,2009,2009,M5,NB93,,5.0,10,Gasoline,,,Sedan/Saloon,4,,,, BMW Schema for WBS - 2009,2855,58518
+3,WBS,2009,2009,M3,WD93,,4.0,8,Gasoline,,,Coupe,2,,,, BMW Schema for WBS - 2009,2855,58542
+3,WBS,2009,2009,M3,PM93,,4.0,8,Gasoline,,,Sedan/Saloon,4,,,, BMW Schema for WBS - 2009,2855,58530
+3,WBS,2009,2009,M3,WL93,,4.0,8,Gasoline,,,Convertible/Cabriolet,2,,,, BMW Schema for WBS - 2009,2855,58554
+5,WBA,2008,2008,528xi,NV13,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,58992
+5,WBX,2008,2008,528xi,NV13,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,58992
+5,WBA,2008,2008,535i,NW13,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59018
+5,WBX,2008,2008,535i,NW13,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59018
+3,WBA,2008,2008,328i,VA37,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59093
+3,WBX,2008,2008,328i,VA37,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59093
+5,WBA,2008,2008,528i,NU53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,58980
+5,WBX,2008,2008,528i,NU53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,58980
+5,WBA,2008,2008,535xi,NV93,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59005
+5,WBX,2008,2008,535xi,NV93,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59005
+5,WBA,2008,2008,550i,NW53,,4.8,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59030
+5,WBX,2008,2008,550i,NW53,,4.8,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59030
+3,WBA,2008,2008,328i,VA33,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59081
+3,WBX,2008,2008,328i,VA33,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59081
+3,WBA,2008,2008,328xi,VC73,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59106
+3,WBX,2008,2008,328xi,VC73,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59106
+3,WBA,2008,2008,335xi,VD53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59132
+3,WBX,2008,2008,335xi,VD53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59132
+5,WBA,2008,2008,535xi,PT73,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59182
+5,WBX,2008,2008,535xi,PT73,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59182
+3,WBA,2008,2008,328xi,VT73,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59282
+3,WBX,2008,2008,328xi,VT73,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2008,2863,59282
+3,WBA,2008,2008,335i,WB73,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2008,2863,59307
+3,WBX,2008,2008,335i,WB73,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2008,2863,59307
+3,WBA,2008,2008,335xi,WC73,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2008,2863,59332
+3,WBX,2008,2008,335xi,WC73,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2008,2863,59332
+3,WBA,2008,2008,335i,WL73,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2008,2863,59357
+3,WBX,2008,2008,335i,WL73,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2008,2863,59357
+3,WBA,2008,2008,328i,WV13,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2008,2863,59382
+3,WBX,2008,2008,328i,WV13,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2008,2863,59382
+3,WBA,2008,2008,328i,WB33,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2008,2863,59295
+3,WBX,2008,2008,328i,WB33,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2008,2863,59295
+3,WBA,2008,2008,328xi,WC33,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2008,2863,59319
+3,WBX,2008,2008,328xi,WC33,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2008,2863,59319
+3,WBA,2008,2008,328i,WL13,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2008,2863,59345
+3,WBX,2008,2008,328i,WL13,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2008,2863,59345
+3,WBA,2008,2008,328i,WR33,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2008,2863,59369
+3,WBX,2008,2008,328i,WR33,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2008,2863,59369
+3,WBA,2008,2008,328xi,WV53,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2008,2863,59395
+3,WBX,2008,2008,328xi,WV53,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2008,2863,59395
+5,WBS,2008,2008,M5,NB93,,5.0,10,Gasoline,,,Sedan/Saloon,4,,,, BMW Schema for WBS - 2008,2883,60433
+3,WBS,2008,2008,M3,WD93,,4.0,8,Gasoline,,,Coupe,2,,,, BMW Schema for WBS - 2008,2883,60457
+3,WBS,2008,2008,M3,VA93,,4.0,8,Gasoline,,,Sedan/Saloon,4,,,, BMW Schema for WBS - 2008,2883,60445
+3,WBS,2008,2008,M3,WL93,,4.0,8,Gasoline,,,Convertible/Cabriolet,2,,,, BMW Schema for WBS - 2008,2883,60469
+5,WBS,2007,2007,M5,NB93,,5.0,10,Gasoline,,,Sedan/Saloon,4,,,, BMW Schema for WBS - 2007,2920,63711
+5,WBS,2014,2014,M5,FV9C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2014,2916,63519
+3,WBA,2006,2006,330Ci,BD53,,3,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2006,2930,66162
+3,WBX,2006,2006,330Ci,BD53,,3,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2006,2930,66162
+3,WBA,2006,2006,330xi,VD33,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66451
+3,WBX,2006,2006,330xi,VD33,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66451
+5,WBA,2006,2006,525i,NE53,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66702
+5,WBX,2006,2006,525i,NE53,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66702
+3,WBA,2006,2006,325Ci,BW33,,2.5,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2006,2930,65406
+3,WBX,2006,2006,325Ci,BW33,,2.5,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2006,2930,65406
+3,WBA,2006,2006,325Ci,BD33,,2.5,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2006,2930,66006
+3,WBX,2006,2006,325Ci,BD33,,2.5,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2006,2930,66006
+3,WBA,2006,2006,325xi,VD13,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66296
+3,WBX,2006,2006,325xi,VD13,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66296
+3,WBA,2006,2006,325xi,VT13,,3,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66567
+3,WBX,2006,2006,325xi,VT13,,3,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66567
+5,WBA,2006,2006,530xi,NF73,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66908
+5,WBX,2006,2006,530xi,NF73,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66908
+5,WBS,2015,2015,M5,FV9C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2015,2932,64546
+3,WBA,2006,2006,325i,VB17,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66260
+3,WBX,2006,2006,325i,VB17,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66260
+3,WBA,2006,2006,330i,VB33,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66410
+3,WBX,2006,2006,330i,VB33,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66410
+5,WBA,2006,2006,530i,NE73,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66873
+5,WBX,2006,2006,530i,NE73,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66873
+3,WBA,2006,2006,325i,VB13,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66180
+3,WBX,2006,2006,325i,VB13,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66180
+3,WBA,2006,2006,330Ci,BW53,,3,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2006,2930,65645
+3,WBX,2006,2006,330Ci,BW53,,3,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2006,2930,65645
+5,WBA,2006,2006,530xi,NN73,,3,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2006,2930,67013
+5,WBX,2006,2006,530xi,NN73,,3,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2006,2930,67013
+5,WBA,2006,2006,525xi,NF33,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66720
+5,WBX,2006,2006,525xi,NF33,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66720
+5,WBA,2006,2006,550i,NB53,,4.8,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66998
+5,WBX,2006,2006,550i,NB53,,4.8,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2006,2930,66998
+3,WBS,2006,2006,M3,BL93,,3.2,6,Gasoline,,,Coupe,2,,,, BMW Schema for WBS - 2006,2986,68781
+5,WBS,2006,2006,M5,NB93,,5,10,Gasoline,,,Sedan/Saloon,4,,,, BMW Schema for WBS - 2006,2986,68782
+3,WBA,2006,2006,325Ci,BV13,,2.5,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2006,2930,66119
+3,WBX,2006,2006,325Ci,BV13,,2.5,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2006,2930,66119
+3,WBA,2015,2015,328i,3A5G5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80408
+3,WBA,2015,2015,335i,3B9C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80416
+3,WBA,2015,2015,335is,DX1C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2015,3102,80456
+3,WBA,2015,2015,328i,KF3C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2015,3102,80474
+5,WBA,2015,2015,550i,SN0C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80497
+3,WBA,2015,2015,328i,3B5C5,,2.00,5,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80414
+3,WBA,2015,2015,328i,3G7C5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2015,3102,80426
+3,WBA,2015,2015,328i,DW3C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2015,3102,80454
+3,WBA,2015,2015,328i,KE3C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2015,3102,80472
+3,WBA,2015,2015,328i,UT9C5,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA - 2015,3102,80512
+3,WBA,2015,2015,335i,3A9G5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80410
+3,WBA,2015,2015,328i,3C1G5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80419
+3,WBA,2015,2015,328i,3X5C5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80440
+5,WBA,2015,2015,535i,FR7C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80459
+3,WBA,2015,2015,335i,KF9C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2015,3102,80476
+5,WBA,2015,2015,550i,SN4C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80499
+3,WBA,2015,2015,320i,3B1G5,,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80411
+3,WBA,2015,2015,320i,3C3C5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80420
+5,WBA,2015,2015,550i,FR9C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80460
+3,WBA,2015,2015,335is,KG1C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2015,3102,80477
+5,WBA,2015,2015,535i,SP2C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80500
+3,WBA,2015,2015,328i,3A5C5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80407
+3,WBA,2015,2015,328i,3B5G5,,2.0,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80415
+3,WBA,2015,2015,328d,3K5C5,,2.0,4,Diesel,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2015,3102,80428
+3,WBA,2015,2015,328i,DW7C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2015,3102,80455
+3,WBA,2015,2015,328i,KE5C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2015,3102,80473
+3,WBA,2015,2015,328i,UU3C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2015,3102,80513
+3,WBA,2015,2015,328i,3B3G5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80413
+3,WBA,2015,2015,ActiveHybrid 3,3F9C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80425
+5,WBA,2015,2015,550i,FU9C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80462
+5,WBA,2015,2015,550i,KP9C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80483
+5,WBA,2015,2015,550i,SP0C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80506
+3,WBA,2015,2015,328i,3B3C5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80412
+3,WBA,2015,2015,320i,3C3G5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80421
+5,WBA,2015,2015,535i,FU7C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80461
+3,WBA,2015,2015,335i,KG7C5,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2015,3102,80478
+5,WBA,2015,2015,550i,SP4C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80501
+3,WBA,2015,2015,335i,3A9C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80409
+3,WBA,2015,2015,328i,3C1C5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80418
+3,WBA,2015,2015,335i,DX7C5,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2015,3102,80457
+3,WBA,2015,2015,328i,KF5C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Coupe,2,,,,BMW Schema for WBA - 2015,3102,80475
+5,WBA,2015,2015,535i,SN2C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,80498
+3,WBA,2005,2005,330Ci,BW53,,3,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2005,3148,86012
+3,WBX,2005,2005,330Ci,BW53,,3,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2005,3148,86012
+3,WBA,2005,2005,325Ci,BW33,,2.5,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2005,3148,85994
+3,WBX,2005,2005,325Ci,BW33,,2.5,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA/WBX - 2005,3148,85994
+3,WBA,2005,2005,325i,AZ33,,2.5,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88355
+3,WBX,2005,2005,325i,AZ33,,2.5,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88355
+3,WBA,2005,2005,330i,EV53,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88380
+3,WBX,2005,2005,330i,EV53,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88380
+3,WBA,2005,2005,325Ci,BD33,,2.5,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2005,3148,86909
+3,WBX,2005,2005,325Ci,BD33,,2.5,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2005,3148,86909
+5,WBA,2005,2005,525i,NA53,,2.5,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88713
+5,WBX,2005,2005,525i,NA53,,2.5,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88713
+5,WBA,2005,2005,545i,NB33,,4.4,8,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88737
+5,WBX,2005,2005,545i,NB33,,4.4,8,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88737
+3,WBA,2005,2005,330Ci,BD53,,3,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2005,3148,87950
+3,WBX,2005,2005,330Ci,BD53,,3,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2005,3148,87950
+3,WBA,2005,2005,325i,ET37,,2.5,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88275
+3,WBX,2005,2005,325i,ET37,,2.5,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88275
+3,WBA,2005,2005,325i,EV33,,2.5,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88343
+3,WBX,2005,2005,325i,EV33,,2.5,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88343
+3,WBA,2005,2005,325xi,EU33,,2.5,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88368
+3,WBX,2005,2005,325xi,EU33,,2.5,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88368
+3,WBA,2005,2005,325Ci,BV13,,2.5,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2005,3148,86955
+3,WBX,2005,2005,325Ci,BV13,,2.5,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA/WBX - 2005,3148,86955
+3,WBA,2005,2005,325i,EN33,,2.5,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88427
+3,WBX,2005,2005,325i,EN33,,2.5,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88427
+3,WBA,2005,2005,325i,AX13,,2.5,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88651
+3,WBX,2005,2005,325i,AX13,,2.5,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88651
+3,WBA,2005,2005,330xi,EW53,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88415
+3,WBX,2005,2005,330xi,EW53,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88415
+3,WBA,2005,2005,325xi,EP33,,2.5,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88688
+3,WBX,2005,2005,325xi,EP33,,2.5,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88688
+5,WBA,2005,2005,530i,NA73,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88725
+5,WBX,2005,2005,530i,NA73,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2005,3148,88725
+3,WBS,2005,2005,M3,BL93,,3.2,6,Gasoline,,,Coupe,2,,,, BMW Schema for WBS - 2005,3162,89151
+3,WBA,2015,2015,320i,3B1C5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,103560
+3,WBA,2015,2015,335i,3B9G5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,103951
+3,WBA,2008,2008,328i,VC53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,107680
+3,WBX,2008,2008,328i,VC53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,107680
+5,WBA,2015,2015,528i,5A5C5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,137870
+5,WBA,2015,2015,535d,XA5C5,,3.0,6,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,148407
+5,WBA,2015,2015,528i,5A7C5,,2.00,,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,138986
+5,WBA,2015,2015,535d,FV3C5,,3.0,6,Diesel,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,156079
+3,WBA,1995,1995,318i,CA[56]3,4-Value,,4,Gasoline,,,Sedan/Saloon,4,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,233416
+3,WBA,1995,1995,318iS,BE[56]3,4-Value,,4,Gasoline,,,Coupe,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,233776
+3,4US,1995,1995,318i,CC[78]3,4-Value,,4,Gasoline,,,Sedan/Saloon,4,GREER,UNITED STATES (USA),,BMW Schema for 4US - 1995,5549,233568
+3,WBA,1995,1995,325iS,BF33,4-Value,,6,Gasoline,,,Coupe,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,234082
+5,WBA,1995,1995,525i,HD53,4-Value,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,234292
+5,WBA,1995,1995,540i,HE53,4-Value,,8,Gasoline,,,Sedan/Saloon,4,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,234839
+3,WBA,1995,1995,318iC,BK[56]3,4-Value,,4,Gasoline,,,Convertible/Cabriolet,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,233863
+3,WBA,1995,1995,325i,CB33,4-Value,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,233982
+3,WBA,1995,1995,325iC,BJ53,4-Value,,6,Gasoline,,,Convertible/Cabriolet,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,234207
+3,WBS,1995,1995,M3,BF03,4-Value,,6,Gasoline,,,Coupe,2,REGENSBURG,GERMANY,,BMW Schema for WBS - 1995,5558,234378
+5,WBA,1995,1995,525i,HD63,4-Value,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,234434
+5,WBA,1995,1995,530i,HE23,4-Value,,8,Gasoline,,,Sedan/Saloon,4,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,234787
+3,WBA,1995,1995,325i,CB43,4-Value,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,234055
+3,WBA,1995,1995,325iC,BJ63,4-Value,,6,Gasoline,,,Convertible/Cabriolet,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,234279
+3,WBS,1995,1995,M3,BF93,4-Value,,6,Gasoline,,,Coupe,2,REGENSBURG,GERMANY,,BMW Schema for WBS - 1995,5558,234323
+3,4US,1996,1996,318i,CD83,,1.90,4,Gasoline,,,Sedan/Saloon,4,GREER,UNITED STATES (USA),,BMW Schema for 4US - 1996,5607,236238
+3,WBA,1996,1996,318iS,BE73,,1.90,4,Gasoline,,,Coupe,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1996,5611,236371
+5,WBA,1995,1995,530i,HK23,4-Value,,8,Gasoline,,,Wagon,4,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,234815
+5,WBA,1995,1995,540i,HE63,4-Value,,8,Gasoline,,,Sedan/Saloon,4,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,234936
+3,WBA,1995,1995,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,236022
+5,WBA,1995,1995,525i,HJ63,4-Value,,6,Gasoline,,,Wagon,4,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,234615
+5,WBA,1995,1995,530i,HE13,4-Value,,8,Gasoline,,,Sedan/Saloon,4,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,234677
+3,4US,1996,1996,318i,CD73,,1.90,4,Gasoline,,,Sedan/Saloon,4,GREER,UNITED STATES (USA),,BMW Schema for 4US - 1996,5607,236189
+3,WBA,1995,1995,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,236041
+3,4US,1996,1996,328i,CD23,,2.79,6,Gasoline,,,Sedan/Saloon,4,GREER,UNITED STATES (USA),,BMW Schema for 4US - 1996,5607,237102
+3,WBA,1996,1996,328i,CD33,,2.79,6,Gasoline,,,Sedan/Saloon,4,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1996,5611,237402
+3,WBA,1996,1996,318iC,BH83,,1.90,4,Gasoline,,,Convertible/Cabriolet,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1996,5611,236697
+3,4US,1996,1996,328i,CD13,,2.79,6,Gasoline,,,Sedan/Saloon,4,GREER,UNITED STATES (USA),,BMW Schema for 4US - 1996,5607,237089
+3,WBA,1996,1996,318iC,BH73,,1.90,4,Gasoline,,,Convertible/Cabriolet,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1996,5611,236423
+3,WBA,1996,1996,318ti,CG83,,1.90,4,Gasoline,,,Hatchback/Liftback/Notchback,3,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1996,5611,236488
+3,WBA,1996,1996,328i,CD43,,2.79,6,Gasoline,,,Sedan/Saloon,4,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1996,5611,237478
+3,WBA,1996,1996,318ti,CG73,,1.90,4,Gasoline,,,Hatchback/Liftback/Notchback,3,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1996,5611,236475
+3,WBA,1996,1996,318iS,BE83,,1.90,4,Gasoline,,,Coupe,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1996,5611,236747
+3,WBA,1996,1996,328iS,BG23,,2.79,6,Gasoline,,,Coupe,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1996,5611,237956
+3,WBA,1999,1999,328i,AM53,,2.79,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,238602
+3,WBA,1996,1996,328iC,BK73,,2.79,6,Gasoline,,,Convertible/Cabriolet,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1996,5611,237917
+3,WBA,1996,1996,328iS,BG13,,2.79,6,Gasoline,,,Coupe,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1996,5611,237943
+3,WBA,1999,1999,328iC,BK73,,2.79,6,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,238576
+3,WBA,1996,1996,328iC,BK83,,2.79,6,Gasoline,,,Convertible/Cabriolet,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1996,5611,237930
+3,WBA,1999,1999,323iC,BJ73,,2.49,4,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,238550
+3,WBA,1999,1999,323is,BF73,,2.49,6,Gasoline,,,Coupe,2,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,238511
+3,WBA,1999,1999,328iC,BK83,,2.79,6,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,238589
+3,WBA,1999,1999,328iS,BG23,,2.79,6,Gasoline,,,Coupe,2,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,238537
+3,WBA,1999,1999,323is,BF83,,2.49,6,Gasoline,,,Coupe,2,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,238929
+3,WBA,1999,1999,323i,AM33,,2.49,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,238498
+3,WBA,1999,1999,323i,AM43,,2.49,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,238869
+3,WBA,1999,1999,328i,AM63,,2.79,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,239046
+3,WBA,1999,1999,328iS,BG13,,2.79,6,Gasoline,,,Coupe,2,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,238524
+3,WBA,1999,1999,323iC,BJ83,,2.49,4,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,239018
+3,WBA,1999,1999,318ti,CG83,,1.90,4,Gasoline,,,Hatchback/Liftback/Notchback,2,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,240398
+3,WBS,1999,1999,M3,BK93,,3.15,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBS - 1999,5675,240624
+3,WBS,1999,1999,M3,BG93,,3.15,6,Gasoline,,,Coupe,2,REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBS - 1999,5675,240554
+3,WBA,1999,1999,318ti,CG73,,1.90,4,Gasoline,,,Hatchback/Liftback/Notchback,2,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,240381
+3,WBS,1999,1999,M3,BK03,,3.15,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBS - 1999,5675,240660
+5,WBA,1999,1999,540i,DN63,,4.40,8,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,241282
+5,WBA,2001,2001,540i,DN53,,4.40,8,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,243283
+5,WBA,1999,1999,540i,DR63,,4.39,8,Gasoline,,,Wagon,4,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,241347
+3,WBA,2001,2001,325Ci,BN33,,2.5,6,Gasoline,,,Coupe,2,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,242569
+3,WBA,2001,2001,330i,AV53,,2.98,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,242658
+5,WBA,1999,1999,540i,DN53,,4.40,8,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,241269
+5,WBA,1999,1999,528i,DM63,,2.79,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,241745
+3,WBA,2001,2001,330Ci,BS53,,2.98,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,242710
+5,WBA,1999,1999,528i,DM53,,2.79,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,241195
+3,WBA,2001,2001,325i,AW33,,2.5,6,Gasoline,,,Wagon,4,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,242608
+5,WBA,1999,1999,540i,DN83,,4.40,8,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,241303
+5,WBA,1999,1999,528i,DP53,,2.79,6,Gasoline,,,Wagon,4,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,241225
+5,WBA,1999,1999,528i,DP63,,2.79,6,Gasoline,,,Wagon,4,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,241256
+3,WBA,2001,2001,330Ci,BN53,,2.98,6,Gasoline,,,Coupe,2,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,242697
+3,WBA,2001,2001,325i,AV33,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,242391
+3,WBA,2001,2001,325i,AN37,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,242541
+5,WBA,2001,2001,525i,DS[34]3,,2.5,6,Gasoline,,,Wagon,4,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,243236
+5,WBA,2001,2001,540i,DR63,,4.40,8,Gasoline,,,Wagon,4,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,243309
+5,WBA,2001,2001,540i,DN63,,4.40,8,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,243296
+5,WBA,2001,2001,525i,DT33,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,243218
+5,WBS,2000,2000,M5,DE93,,4.9,8,Gasoline,,,Sedan/Saloon,4,PRETORIA | REGENSBURG | DINGOLFING | MUNICH | GREER,UNITED STATES (USA) | GERMANY | SOUTH AFRICA,,BMW Schema for WBS - 2000,5725,243323
+5,WBA,2001,2001,530i,DT53,,2.98,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,243256
+3,WBA,2001,2001,325Ci,BS33,,2.5,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,242589
+3,WBA,2003,2003,325Ci,BN334,,,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2003,5756,244342
+5,WBA,2003,2003,525iA,DS434,,,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA - 2003,5756,244929
+5,WBA,2001,2001,530i,DT63,,2.98,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,243270
+3,WBA,2003,2003,330Ci,BS534,,,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2003,5756,244090
+3,WBA,2003,2003,325i,ET374,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2003,5756,244399
+3,WBA,2003,2003,325i,EN334,,,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA - 2003,5756,244708
+3,WBA,2003,2003,325Ci,BN734,,,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2003,5756,244298
+3,WBA,2003,2003,330xi,EV534,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2003,5756,244649
+3,WBA,2003,2003,330Ci,BN534,,,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2003,5756,244351
+3,WBA,2003,2003,330i,EW534,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2003,5756,244699
+3,WBA,2003,2003,325xi,EP334,,,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA - 2003,5756,244741
+5,WBA,2003,2003,530iA,DT634,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2003,5756,244875
+3,WBX,2004,2004,325i,ET37,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246402
+3,WBA,2004,2004,325i,ET37,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246402
+3,WBX,2004,2004,325i,AZ33,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246589
+3,WBA,2004,2004,325i,AZ33,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246589
+3,WBX,2004,2004,325i,EV33,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246389
+3,WBA,2004,2004,325i,EV33,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246389
+3,WBX,2004,2004,325Ci,BV13,,2.5,6,Gasoline,,,Coupe,2,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246641
+3,WBA,2004,2004,325Ci,BV13,,2.5,6,Gasoline,,,Coupe,2,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246641
+3,WBX,2004,2004,325Ci,BD33,,2.5,6,Gasoline,,,Coupe,2,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246608
+3,WBA,2004,2004,325Ci,BD33,,2.5,6,Gasoline,,,Coupe,2,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246608
+3,WBX,2004,2004,325i,EN33,,2.5,6,Gasoline,,,Wagon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246710
+3,WBA,2004,2004,325i,EN33,,2.5,6,Gasoline,,,Wagon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246710
+3,WBA,2003,2003,325i,EV334,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2003,5756,244482
+5,WBA,2003,2003,525i,DT334,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2003,5756,244815
+5,WBA,2003,2003,540i,DN534,,,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2003,5756,244884
+5,WBA,2003,2003,540iA,DN634,,,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2003,5756,244904
+3,WBX,2004,2004,325xi,EU33,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246758
+3,WBA,2004,2004,325xi,EU33,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246758
+3,WBX,2004,2004,330xi,EW53,,3,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246926
+3,WBA,2004,2004,330xi,EW53,,3,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246926
+3,WBX,2004,2004,330i,BD53,,3,6,Gasoline,,,Coupe,2,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246878
+3,WBA,2004,2004,330i,BD53,,3,6,Gasoline,,,Coupe,2,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246878
+5,WBX,2004,2004,530i,NA73,,3,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,247007
+5,WBA,2004,2004,530i,NA73,,3,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,247007
+3,WBX,2004,2004,330i,EV53,,3,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246854
+3,WBA,2004,2004,330i,EV53,,3,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246854
+5,WBX,2004,2004,525i,NA53,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246994
+5,WBA,2004,2004,525i,NA53,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246994
+3,WBX,2004,2004,325Ci,BW33,,2.5,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246692
+3,WBA,2004,2004,325Ci,BW33,,2.5,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246692
+3,WBS,2004,2004,M3,BL93,,3.2,6,Gasoline,,,Coupe,2,GREER | DINGOLFING | PRETORIA | REGENSBURG | MUNICH,GERMANY | UNITED STATES (USA) | SOUTH AFRICA,,BMW Schema for WBS - 2004,5828,246949
+3,WBA,2003,2003,325Ci,BS334,,,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2003,5756,244078
+3,WBA,2003,2003,325xi,EU334,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2003,5756,244623
+3,WBA,2003,2003,325i,AX134,,,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA - 2003,5756,244720
+5,WBA,2003,2003,530i,DT534,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2003,5756,244846
+5,WBA,2003,2003,525i,DS334,,,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA - 2003,5756,244914
+3,WBX,2004,2004,325i,AX13,,2.5,6,Gasoline,,,Wagon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246728
+3,WBA,2004,2004,325i,AX13,,2.5,6,Gasoline,,,Wagon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246728
+3,WBX,2004,2004,325xi,EP33,,2.5,6,Gasoline,,,Wagon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246811
+3,WBA,2004,2004,325xi,EP33,,2.5,6,Gasoline,,,Wagon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246811
+3,WBX,2004,2004,330Ci,BW53,,3,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246913
+3,WBA,2004,2004,330Ci,BW53,,3,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,246913
+5,WBX,2004,2004,545i,NB33,,4.4,8,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,247020
+5,WBA,2004,2004,545i,NB33,,4.4,8,Gasoline,,,Sedan/Saloon,4,REGENSBURG | PRETORIA | DINGOLFING | MUNICH | GREER | GRAZ,SOUTH AFRICA | UNITED STATES (USA) | GERMANY | AUSTRIA,,BMW Schema for WBA/WBX - 2004,5815,247020
+3,WBA,2003,2003,325i,AZ334,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2003,5756,244491
+5,WBA,2003,2003,525iA,DT434,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2003,5756,244831
+5,WBA,2003,2003,540iA,DR634,,,8,Gasoline,,,Wagon,4,,,,BMW Schema for WBA - 2003,5756,244968
+3,WBS,2003,2003,M3,BL934,,3.2,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBS - 2003,5759,245140
+5,WBS,2003,2003,M5,DE934,,4.9,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2003,5759,245185
+3,WBA,2015,2015,328i,8Z5C5,,2.0,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,257833
+3,WBA,2015,2015,328d,3D3C5,,2.0,4,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,258528
+3,WBA,2015,2015,335i,3X9C5,,2.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,258363
+3,WBA,2015,2015,328d,3D5C5,,2.0,4,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,258582
+5,WBA,2015,2015,535i,5B1C5,,3.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,270493
+5,WBA,2015,2015,535i,5B3C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,270536
+5,WBA,2015,2015,535i,5M4C5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,270680
+5,WBA,2015,2015,ActiveHybrid 5,5E1C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,270564
+3,WBS,2015,2015,M3,3C9C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2015,2932,270837
+5,WBA,2015,2015,550i,KN9C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,270602
+5,WBA,2015,2015,550i,5M0C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,270778
+5,WBA,2015,2015,550i,5M6C5,,4.4,8,,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,270764
+5,WBA,2015,2015,535i,5M2C5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2015,3102,270654
+3,WBA,2014,2014,320i,3B1C5,,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,412777
+3,WBA,2014,2014,335i,3B9G5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,414283
+3,WBA,2014,2014,335,3X9C5,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,414223
+5,WBA,2002,2002,530i,DT[56]3,,3,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,448707
+3,WBA,2002,2002,330Ci,BS53,,3,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,447243
+5,WBA,2002,2002,525i,DT[34]3,,2.5,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,448681
+3,WBA,2002,2002,330xi,EW53,,3,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,448275
+5,WBS,2002,2002,M5,DE93,,4.9,8,Gasoline,,,Sedan/Saloon,4,GREER | REGENSBURG | PRETORIA | DINGOLFING | MUNICH,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBS - 2002,9948,448757
+5,WBA,2002,2002,540i,DN[56]3,,4.4,8,Gasoline,,,Sedan/Saloon,4,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,448720
+3,WBA,2002,2002,330Ci,BN53,,3,6,Gasoline,,,Coupe,2,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,447229
+5,WBA,2002,2002,540i,DR63,,4.4,8,Gasoline,,,Wagon,4,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,448733
+3,WBA,2002,2002,330i,EV53,,3,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,447195
+3,WBS,2002,2002,M3,BL93,,3.2,6,Gasoline,,,Coupe,2,GREER | REGENSBURG | PRETORIA | DINGOLFING | MUNICH,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBS - 2002,9948,448311
+5,WBA,2002,2002,525i,DS[34]3,,2.5,6,Gasoline,,,Wagon,4,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,448694
+5,WBA,2014,2014,535d,XA5C5,,3,6,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,455264
+3,WBA,2014,2014,328d,3K6C5,,2,4,Diesel,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2014,2564,453750
+5,WBA,2014,2014,550i,KP9C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2014,2564,455393
+3,WBA,2016,2016,320i,8A9C5,,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,464552
+3,WBA,2016,2016,320i,8A3C5,,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,464571
+3,WBA,2016,2016,320i,8E5G5,,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,464611
+3,WBA,2016,2016,320i,8E1G5,,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,464591
+3,WBA,2016,2016,328i,8E7C5,,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,465702
+3,WBA,2016,2016,328i,8E9G5,,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,465735
+3,WBA,2016,2016,328i,8E9C5,,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,465715
+3,WBA,2016,2016,328i,8E3[CG]5,,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,465756
+3,WBA,2016,2016,328d,8J1C5,,2,4,Diesel,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2016,9999,465796
+3,WBA,2016,2016,328d,8F1C5,,2,4,Diesel,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,467315
+3,WBA,2016,2016,335i,3X9C5,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,467197
+3,WBA,2016,2016,328i,8G5C5,,2,4,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2016,9999,465776
+3,WBA,2016,2016,328i,8Z5C5,,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,467177
+3,WBA,2016,2016,328d,8E5C5,,2,4,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,467217
+3,WBA,2016,2016,340i,8B3G5,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469343
+3,WBA,2016,2016,340i,8B7G5,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469383
+5,WBA,2016,2016,535i,5B3C5,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469759
+5,WBA,2016,2016,528i,5A7C5,,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469700
+3,WBA,2016,2016,340i,8B3C5,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469331
+3,WBA,2016,2016,340i,8B7C5,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469363
+3,WBA,2016,2016,330e,8E1C5,,2,4,Electric,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469403
+5,WBA,2016,2016,528i,5A5C5,,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469688
+5,WBA,2016,2016,535i,5B1C5,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469720
+5,WBA,2016,2016,535i,5M2C5,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469885
+5,WBA,2016,2016,550i,5M0C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469858
+5,WBA,2016,2016,535i,5M4C5,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469898
+5,WBA,2016,2016,550i,KN9C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469806
+5,WBA,2016,2016,535d,FV3C5,,3,6,Diesel,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469779
+5,WBA,2016,2016,535d,XA5C5,,3,6,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469740
+5,WBA,2016,2016,ActiveHybrid 5,5E1C5,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469825
+5,WBA,2016,2016,550i,KP9C5,,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2016,9999,469838
+3,WBS,2016,2016,M3,8M9C5,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2016,10010,470765
+5,WBS,2016,2016,M5,FV9C5,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2016,10010,470373
+3,WBA,2002,2002,325i,ET37,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,496465
+5,WBA,1997,1997,540i,DE63,,,,,,Automatic,Sedan/Saloon,4,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,516948
+3,WBA,1997,1997,318i,CC03,,,,,,Automatic,Sedan/Saloon,4,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,516965
+5,WBA,1997,1997,540i,DE53,,,,,,,Sedan/Saloon,4,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,516942
+5,WBA,1997,1997,528i,DD53,,,,,,,Sedan/Saloon,4,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,516929
+3,WBA,1997,1997,318i,CC93,,,,,,,Sedan/Saloon,4,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,516972
+5,WBA,1997,1997,528i,DD63,,,,,,Automatic,Sedan/Saloon,4,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,516919
+3,WBA,1997,1997,328iC,BK83,,,,,,Automatic,Convertible/Cabriolet,2,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,516979
+3,WBA,1999,1999,328Ci,BM53,,,6,,,,Coupe,2,DINGOLFING | REGENSBURG | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (1999),5652,516987
+3,WBA,1997,1997,328i,CD33,,,,,,,Sedan/Saloon,4,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,517048
+5,WBA,2001,2001,525i,DT43,,2.5,6,,,Automatic,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH | PRETORIA | GREER,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - 2001,5723,517033
+3,WBA,1997,1997,328iS,BG23,,,6,,,Automatic,Coupe,2,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,516877
+3,WBA,1997,1997,328i,CD43,,,,,,Automatic,Sedan/Saloon,4,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,517096
+3,WBA,1997,1997,328iS,BG13,,,6,,,Manual/Standard,Coupe,2,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,516887
+3,WBS,1998,1998,M3,BK03,,3.2,6,Gasoline,,Automatic,Convertible/Cabriolet,2,GREER | REGENSBURG,UNITED STATES (USA) | GERMANY,,BMW Schema for WBS - 1998,9953,516993
+3,WBA,2002,2002,325xi,EU33,,,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,517165
+5,WBY,2027,,i5,[346]3HG0,,,,Electric,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBY MY(2027-,28961,2285917
+3,WBA,2013,2013,320i,3B1C5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,675640
+3,WBA,2013,2013,328i,3C1G5,,2.00,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,675657
+5,WBS,2027,,M5,83GV0,,4.4,8,Electric,,,Wagon,4,,,,BMW Schema for WBS MY(2027-,28960,2285839
+5,WBS,2027,,M5,83FK0,,4.4,8,Electric,,,Sedan/Saloon,4,,,,BMW Schema for WBS MY(2027-,28960,2285837
+3,WBS,2027,,M3,[123]3HJ0,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBS MY(2027-,28960,2285836
+3,WBS,1994,1994,318i,CA53,4-Value,,4,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791148
+3,WBA,1994,1994,318i,CA53,4-Value,,4,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791148
+5,WBS,1994,1994,530i,HK23,4-Value,,8,Gasoline,,,Wagon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791167
+5,WBA,1994,1994,530i,HK23,4-Value,,8,Gasoline,,,Wagon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791167
+3,WBS,1994,1994,325i,CB43,4-Value,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791150
+3,WBA,1994,1994,325i,CB43,4-Value,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791150
+5,WBS,1994,1994,525i,HD63,4-Value,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791161
+5,WBA,1994,1994,525i,HD63,4-Value,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791161
+3,WBS,1994,1994,318iC,BK[56]3,4-Value,,4,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791147
+3,WBA,1994,1994,318iC,BK[56]3,4-Value,,4,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791147
+5,WBS,1994,1994,525i,HJ63,4-Value,,6,Gasoline,,,Wagon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791166
+5,WBA,1994,1994,525i,HJ63,4-Value,,6,Gasoline,,,Wagon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791166
+3,WBS,1994,1994,325i,CB33,4-Value,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791149
+3,WBA,1994,1994,325i,CB33,4-Value,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791149
+5,WBS,1994,1994,525i,HD53,4-Value,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791160
+5,WBA,1994,1994,525i,HD53,4-Value,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791160
+3,WBS,1994,1994,318iS,BF93,4-Value,,4,Gasoline,,,Coupe,2,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791463
+3,WBA,1994,1994,318iS,BF93,4-Value,,4,Gasoline,,,Coupe,2,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791463
+3,WBA,1993,1993,325iS,BF[34]3,4-Value,,6,Gasoline,,,Coupe,2,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791746
+3,WBA,1993,1993,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791757
+5,WBA,1993,1993,525i,HJ63,4-Value,,6,Gasoline,,,Wagon,4,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791771
+3,WBS,1994,1994,325iC,BJ53,4-Value,,6,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791145
+3,WBA,1994,1994,325iC,BJ53,4-Value,,6,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791145
+5,WBS,1994,1994,540i,HE53,4-Value,,8,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791164
+5,WBA,1994,1994,540i,HE53,4-Value,,8,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791164
+3,WBS,1994,1994,318iS,BE53,4-Value,,4,Gasoline,,,Coupe,2,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791143
+3,WBA,1994,1994,318iS,BE53,4-Value,,4,Gasoline,,,Coupe,2,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791143
+3,WBS,1994,1994,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791151
+3,WBA,1994,1994,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791151
+5,WBS,1994,1994,530i,HE13,4-Value,,8,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791162
+5,WBA,1994,1994,530i,HE13,4-Value,,8,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791162
+3,WBA,1993,1993,318i,CA53,4-Value,,4,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791752
+3,WBA,1993,1993,318i,CC73,4-Value,,4,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791755
+5,WBA,1993,1993,525i,HD63,4-Value,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791766
+3,WBA,1993,1993,318iS,BE93,,,4,Gasoline,,,Coupe,2,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,792018
+3,WBA,1992,1992,318iS,BE93,,,4,Gasoline,,,Coupe,2,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,792916
+3,WBA,1993,1993,325i,CB43,4-Value,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791754
+5,WBA,1993,1993,525i,HD53,4-Value,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791765
+3,WBS,1994,1994,325iS,BF[34]3,4-Value,,6,Gasoline,,,Coupe,2,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791144
+3,WBA,1994,1994,325iS,BF[34]3,4-Value,,6,Gasoline,,,Coupe,2,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791144
+3,WBS,1994,1994,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791152
+3,WBA,1994,1994,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791152
+5,WBS,1994,1994,530i,HE23,4-Value,,8,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791163
+5,WBA,1994,1994,530i,HE23,4-Value,,8,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791163
+3,WBS,1994,1994,318i,CC73,4-Value,,4,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791333
+3,WBA,1994,1994,318i,CC73,4-Value,,4,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791333
+3,WBA,1993,1993,318iS,BF93,4-Value,,4,Gasoline,,,Coupe,2,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791748
+3,WBA,1992,1992,325iC,BB[12]3,4-Value,,6,Gasoline,,,Convertible/Cabriolet,2,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,792891
+3,WBA,1992,1992,318iC,BA73,4-Value,,4,Gasoline,,,Convertible/Cabriolet,2,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,792994
+3,WBA,1993,1993,318iC,BK53,4-Value,,4,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791751
+3,WBA,1993,1993,318iS,BE53,4-Value,,4,Gasoline,,,Coupe,2,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791745
+3,WBA,1993,1993,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791756
+5,WBA,1993,1993,535i,HD13,4-Value,,8,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791767
+3,WBS,1994,1994,325iC,BJ63,4-Value,,6,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791146
+3,WBA,1994,1994,325iC,BJ63,4-Value,,6,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791146
+5,WBS,1994,1994,540i,HE63,4-Value,,8,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791165
+5,WBA,1994,1994,540i,HE63,4-Value,,8,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,791165
+3,WBA,1993,1993,325i,CB33,4-Value,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,791753
+3,WBA,1993,1993,325iC,BB[12]3,,,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,792031
+3,WBA,1992,1992,318iS,BF93,4-Value,,4,Gasoline,,,Coupe,2,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,792955
+3,WBA,1992,1992,318i,CC73,4-Value,,4,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,793046
+5,WBA,1992,1992,525i,HD63,4-Value,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,793255
+3,WBA,1992,1992,325iS,AA23,4-Value,,6,Gasoline,,,Coupe,2,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,793668
+3,WBA,1992,1992,325iS,BF[34]3,4-Value,,6,Gasoline,,,Coupe | Sedan/Saloon,2,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,792929
+3,WBA,1991,1991,325i,BB23,4-Value,,6,Gasoline,,Automatic,Convertible/Cabriolet,2,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,794629
+3,WBA,1991,1991,318iS,BE93,,,4,Gasoline,,,Coupe,2,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,794654
+3,WBA,1991,1991,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,794798
+3,WBA,1992,1992,325i,CB[34]3,4-Value,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,793033
+3,WBA,1992,1992,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,793073
+5,WBA,1992,1992,525i,HD53,4-Value,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,793242
+5,WBA,1992,1992,M5,HD93,,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,793266
+3,WBA,1991,1991,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,794785
+3,WBA,1991,1991,325ix,AE03,,,6,Gasoline,,Automatic,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795082
+3,WBA,1991,1991,325iS,AA23,4-Value,,6,Gasoline,,Automatic,Sedan/Saloon,2,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,794603
+3,WBA,1991,1991,318i,CC73,4-Value,,4,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,794771
+5,WBA,1991,1991,M5,HD93,4-VALVE,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795011
+3,WBA,1991,1991,325ix,AB93,,,6,Gasoline,,,Sedan/Saloon,2,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795217
+3,WBA,1991,1991,318iC,BA73,4-Value,,4,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,794616
+5,WBA,1991,1991,535i,HD23,4-Value,,6,Gasoline,,Automatic,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,794974
+3,WBA,1991,1991,325i,AD13,,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795262
+3,WBA,1990,1990,M3,AK03,,,4,Gasoline,,,Sedan/Saloon,2,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795681
+3,WBA,1992,1992,318iS,BE53,4-Value,,4,Gasoline,,,Coupe,2,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,792904
+3,WBA,1992,1992,318i,CA53,4-Value,,4,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,793007
+3,WBA,1992,1992,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,793060
+5,WBA,1992,1992,535i,HD23,4-Value,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,793229
+5,WBA,1992,1992,525i,HJ63,4-Value,,6,Gasoline,,,Wagon,4,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,793317
+3,WBA,1991,1991,325iS,AA13,,,6,Gasoline,,,Sedan/Saloon,2,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795174
+3,WBA,1991,1991,325ix,AB03,,,6,Gasoline,,Automatic,Sedan/Saloon,2,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795205
+5,WBA,1991,1991,525i,HC23,,,6,Gasoline,,Automatic,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795331
+3,WBA,1990,1990,325iS,AA13,,,6,Gasoline,,,Sedan/Saloon,2,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795522
+3,WBA,1990,1990,325ix,AE93,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795635
+3,WBA,1990,1990,325iC,BB13,,,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795704
+5,WBA,1990,1990,525i,HC13,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,796087
+3,WBA,1991,1991,318iS,AF93,4-Value,,4,Gasoline,,,Coupe,2,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,794642
+3,WBA,1991,1991,318i,AJ93,4-Value,,4,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795106
+3,WBA,1991,1991,325i,AD23,,,6,Gasoline,,Automatic,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795274
+3,WBA,1990,1990,325ix,AB93,,,6,Gasoline,,,Sedan/Saloon,2,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795585
+3,WBA,1990,1990,325i,AD23,,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795609
+3,WBA,1990,1990,325ix,AE03,,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795622
+3,WBA,1989,1989,325ix,AB03,,,6,Gasoline,4WD/4-Wheel Drive/4x4,Automatic,Sedan/Saloon,2,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796290
+3,WBA,1989,1989,325iC,BB13,,,6,Gasoline,,,Convertible/Cabriolet,2,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796447
+5,WBA,1989,1989,525i,HC23,,,6,Gasoline,,Automatic,Sedan/Saloon,4,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796842
+5,WBA,1990,1990,535i,HD23,4-Value,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,796125
+3,WBA,1989,1989,325i/325is,AA23,4-Value,,6,Gasoline,,Automatic,Sedan/Saloon,2,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796277
+3,WBA,1991,1991,325iC,BB13,,,6,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795303
+3,WBA,1990,1990,318i,CC73,4-Value,,4,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795836
+5,WBA,1990,1990,535i,HD13,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,796112
+3,WBA,1989,1989,325i/325is,AA13,,,6,Gasoline,,,Sedan/Saloon,2,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796264
+3,WBA,1989,1989,M3,AK03,,,4,Gasoline,,,Sedan/Saloon,2,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796424
+3,WBA,1991,1991,325ix,AE93,,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795288
+3,WBA,1991,1991,M3,AK03,4-VALVE,,,Gasoline,,,Sedan/Saloon,2,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795487
+3,WBA,1990,1990,325ix,AB03,,,6,Gasoline,,Automatic,Sedan/Saloon,2,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795548
+3,WBA,1990,1990,325i,AD13,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795597
+3,WBA,1990,1990,318i,AJ93,4-Value,,4,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795674
+3,WBA,1990,1990,318iS,BE93,,,4,Gasoline,,,Coupe,2,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795732
+3,WBA,1990,1990,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795863
+3,WBA,1989,1989,325ix,AE93,,,6,Gasoline,4WD/4-Wheel Drive/4x4,,Sedan/Saloon,4,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796378
+5,WBA,1991,1991,525i,HC13,,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795319
+3,WBA,1990,1990,318iC,BA73,4-Value,,4,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795692
+5,WBA,1990,1990,525i,HC23,,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,796099
+3,WBA,1989,1989,325i,AD13,,,6,Gasoline,,,Sedan/Saloon,4,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796340
+5,WBA,1991,1991,535i,HD13,,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG | MUNICH,GERMANY,,BMW Schema for WBA - 1991 ,12146,795370
+3,WBA,1990,1990,325iS,AA23,4-Value,,6,Gasoline,,Automatic,Sedan/Saloon,2,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795535
+3,WBA,1990,1990,318iS,AF93,4-Value,,4,Gasoline,,,Coupe,2,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795648
+3,WBA,1990,1990,325iC,BB23,4-Value,,6,Gasoline,,Automatic,Convertible/Cabriolet,2,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795718
+3,WBA,1990,1990,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1990,12149,795850
+3,WBA,1989,1989,325ix,AE03,,,6,Gasoline,4WD/4-Wheel Drive/4x4,Automatic,Sedan/Saloon,4,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796365
+5,WBA,1989,1989,535i,HD23,4-Value,,6,Gasoline,,Automatic,Sedan/Saloon,4,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796868
+3,WBA,1989,1989,325ix,AB93,,,6,Gasoline,4WD/4-Wheel Drive/4x4,,Sedan/Saloon,2,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796328
+3,WBA,1989,1989,325i,AD23,,,6,Gasoline,,Automatic,Sedan/Saloon,4,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796352
+3,WBA,1989,1989,325iC,BB23,4-Value,,6,Gasoline,,Automatic,Convertible/Cabriolet,2,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796461
+5,WBA,1989,1989,535i,HD13,,,6,Gasoline,,,Sedan/Saloon,4,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796855
+5,WBA,1989,1989,525i,HC13,,,6,Gasoline,,,Sedan/Saloon,4,MUNICH OR DINGOLFING | REGENSBURG | DINGOLFING | MUNICH,GERMANY,,BMW Schema for WBA - 1989,12151,796830
+3,WBA,1988,1988,325iS,AA13,,,6,Gasoline,,,Sedan/Saloon,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800508
+3,WBS,1988,1988,325iS,AA13,,,6,Gasoline,,,Sedan/Saloon,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800508
+3,WBA,1988,1988,325ix,AE03,,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800516
+3,WBS,1988,1988,325ix,AE03,,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800516
+3,WBA,1987,1987,325iS,AA23,4-Value,,6,Gasoline,,Automatic,Sedan/Saloon,2,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801334
+3,WBA,1988,1988,325iS,AA23,4-Value,,6,Gasoline,,Automatic,Sedan/Saloon,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800509
+3,WBS,1988,1988,325iS,AA23,4-Value,,6,Gasoline,,Automatic,Sedan/Saloon,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800509
+3,WBA,1988,1988,325ix,AE93,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800517
+3,WBS,1988,1988,325ix,AE93,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800517
+5,WBA,1988,1988,535i,HD13,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800555
+5,WBS,1988,1988,535i,HD13,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800555
+5,WBA,1988,1988,535i/535is,DC74,,,6,Gasoline,,Manual/Standard,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800973
+5,WBS,1988,1988,535i/535is,DC74,,,6,Gasoline,,Manual/Standard,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800973
+3,WBA,1988,1988,325/325eS,AB54,,,6,Gasoline,,,Sedan/Saloon,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800511
+3,WBS,1988,1988,325/325eS,AB54,,,6,Gasoline,,,Sedan/Saloon,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800511
+3,WBA,1988,1988,325iC,BB13,,,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800523
+3,WBS,1988,1988,325iC,BB13,,,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800523
+5,WBA,1988,1988,M5,HD93,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800559
+5,WBS,1988,1988,M5,HD93,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800559
+3,WBA,1987,1987,325i,AD13,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801339
+5,WBA,1987,1987,528e,DK83,,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801394
+3,WBA,1986,1986,325/325eS,AB64,,,6,Gasoline,,Automatic,Sedan/Saloon,2,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1986,12158,802154
+3,WBA,1986,1986,325/325e,AE54,,,6,Gasoline,,Manual/Standard,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1986,12158,802210
+3,WBA,1988,1988,325ix,AB93,,,6,Gasoline,,,Sedan/Saloon,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800513
+3,WBS,1988,1988,325ix,AB93,,,6,Gasoline,,,Sedan/Saloon,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800513
+3,WBA,1988,1988,325iS,BF43,4-Value,,6,Gasoline,,,Coupe,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800526
+3,WBS,1988,1988,325iS,BF43,4-Value,,6,Gasoline,,,Coupe,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800526
+3,WBA,1988,1988,325/325eS,AB64,,,6,Gasoline,,Automatic,Sedan/Saloon,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800512
+3,WBS,1988,1988,325/325eS,AB64,,,6,Gasoline,,Automatic,Sedan/Saloon,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800512
+3,WBA,1987,1987,325/325eS,AB54,,,6,Gasoline,,,Sedan/Saloon,2,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801336
+3,WBA,1988,1988,325iC,BB23,4-Value,,6,Gasoline,,Automatic,Convertible/Cabriolet,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800524
+3,WBS,1988,1988,325iC,BB23,4-Value,,6,Gasoline,,Automatic,Convertible/Cabriolet,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800524
+3,WBA,1988,1988,325/325e,AE54,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800948
+3,WBS,1988,1988,325/325e,AE54,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800948
+5,WBA,1986,1986,524td,DB240,,,6,Diesel,,Automatic,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1986,12158,802647
+3,WBA,1985,1985,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,803035
+5,WBA,1985,1985,535i,HD13,,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,803383
+3,WBA,1988,1988,325i,AD23,,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800515
+3,WBS,1988,1988,325i,AD23,,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800515
+3,WBA,1987,1987,325iS,AA13,,,6,Gasoline,,,Sedan/Saloon,2,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801333
+5,WBA,1987,1987,528e,DK73,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801362
+5,WBA,1987,1987,535i,HD23,4-Value,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801381
+5,WBA,1986,1986,528e,DK73,,,6,Gasoline,,Manual/Standard,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1986,12158,802179
+3,WBA,1985,1985,318i,CC73,4-Value,,4,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,803021
+3,WBA,1985,1985,318i,AK[78]4,,,4,Gasoline,,,Sedan/Saloon,2,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,803518
+5,WBA,1985,1985,528e,DK[78]3,,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,803544
+3,WBA,1987,1987,325/325e,AE64,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,803811
+3,WBA,1986,1986,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1986,12158,802177
+5,WBA,1986,1986,535i/535is,DC84,,,6,Gasoline,,Automatic,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1986,12158,802213
+3,WBA,1985,1985,325/325e,AB[56]4,,,6,Gasoline,,,Sedan/Saloon,2,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,803531
+5,WBA,1985,1985,535i,DC[78]4,,,,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,803556
+3,WBA,1988,1988,325ix,AB03,,,6,Gasoline,,Automatic,Sedan/Saloon,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800510
+3,WBS,1988,1988,325ix,AB03,,,6,Gasoline,,Automatic,Sedan/Saloon,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800510
+3,WBA,1988,1988,M3,AK03,,,,Gasoline,,,Coupe,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800521
+3,WBS,1988,1988,M3,AK03,,,,Gasoline,,,Coupe,2,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800521
+5,WBA,1988,1988,535i,HD23,4-Value,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800556
+5,WBS,1988,1988,535i,HD23,4-Value,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800556
+5,WBA,1988,1988,535i/535is,DC84,,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800983
+5,WBS,1988,1988,535i/535is,DC84,,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800983
+3,WBA,1987,1987,325/325eS,AB64,,,6,Gasoline,,Automatic,Sedan/Saloon,2,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801337
+3,WBA,1987,1987,325/325e,AE54,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801393
+3,WBA,1986,1986,325/325eS,AB54,,,6,Gasoline,,,Sedan/Saloon,2,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1986,12158,802153
+3,WBA,1987,1987,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801359
+5,WBA,1987,1987,535i/535is,DC84,,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801396
+3,WBA,1986,1986,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1986,12158,802176
+5,WBA,1986,1986,535i/535is,DC74,,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1986,12158,802212
+3,WBA,1985,1985,318iS,BE93,,,4,Gasoline,,,Coupe,2,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,802917
+3,WBA,1985,1985,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,803048
+5,WBA,1985,1985,524td,DB[12]4,,,6,Diesel,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,803056
+5,WBA,1985,1985,535i,HD23,4-Value,,6,Gasoline,,Automatic,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,803396
+3,WBA,1987,1987,325i,AD23,,,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801340
+5,WBA,1987,1987,535i/535is,DC74,,,6,Gasoline,,Manual/Standard,Sedan/Saloon,4,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801395
+3,WBA,1986,1986,325ix,AE93,,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1986,12158,802159
+5,WBA,1986,1986,528e,DK83,,,6,Gasoline,,Automatic,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1986,12158,802211
+3,WBA,1985,1985,318i,AJ93,4-Value,,4,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,802859
+3,WBA,1986,1986,325/325e,AE64,,,6,Gasoline,,Automatic,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1986,12158,802638
+3,WBA,1985,1985,318iS,AF93,4-Value,,4,Gasoline,,,Coupe,2,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,802833
+3,WBA,1988,1988,325i,AD13,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800514
+3,WBS,1988,1988,325i,AD13,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800514
+5,WBA,1988,1988,M5,DC93,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800536
+5,WBS,1988,1988,M5,DC93,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,800536
+3,WBA,1987,1987,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801360
+5,WBA,1987,1987,535i,HD13,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,801380
+3,WBA,1985,1985,318iC,BA73,4-Value,,4,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,802877
+3,WBA,1988,1988,325/325e,AE64,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,803881
+3,WBS,1988,1988,325/325e,AE64,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,803881
+5,WBA,2017,2017,535i,5B1C[35],,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,846593
+3,WBA,2017,2017,335i,3X9C[35],,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,846454
+3,WBA,2017,2017,320i,8A3C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,847006
+3,WBA,2017,2017,340i,8B7G[35],,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,847104
+3,WBA,2017,2017,320i,8E1G[35],,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,847144
+5,WBA,2017,2017,535i,5B3C[35],,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,846612
+5,WBA,2017,2017,535i,5M2C[35],,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,846672
+5,WBA,2017,2017,550i,5M0C[35],,4.4,8,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,846652
+5,WBA,2017,2017,535i,5M4C[35],,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,846692
+3,WBA,2017,2017,340i,8B3C[35],,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,847045
+3,WBA,2017,2017,320i,8A9C[35],,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,847026
+3,WBA,2017,2017,340i,8B7C[35],,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,847084
+3,WBA,2017,2017,330i,8B9C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,847768
+3,WBA,2017,2017,340i,8B3G[35],,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,847064
+3,WBA,2017,2017,330e,8E1C[35],,2,4,Electric,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,847124
+3,WBA,2017,2017,320i,8E5G[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,847203
+3,WBA,2017,2017,330i,8B9G[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,847972
+3,WBA,2017,2017,330i,8D9C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,848073
+3,WBA,2017,2017,330i,8D9G[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,848200
+3,WBA,2017,2017,330i,8K3C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2017,12477,848328
+3,WBA,2017,2017,340i,8Y3C[35],,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,848643
+3,WBA,2017,2017,330i,8Z9C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,848609
+3,WBS,2017,2017,M3,8M9C[35],,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2017 ,12485,849697
+5,WBS,2017,2017,M5,FV9C[35],,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2017 ,12485,849698
+3,WBA,2013,2013,320i,3C3C5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,850598
+3,WBA,2013,2013,320i,3C3G5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,850615
+3,WBA,2013,2013,328i,3B5G5,,2.00,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2013,2544,853727
+3,WBA,2007,2007,328i,VA37,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2007,12508,854694
+3,WBA,2007,2007,328xi,VT73,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA - 2007,12508,854702
+3,WBA,2007,2007,328xi,WV53,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2007,12508,854710
+5,WBA,2007,2007,550i,NB53,,4.8,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2007,12508,854686
+3,WBA,2007,2007,328i,VA53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2007,12508,854695
+3,WBA,2007,2007,328i,WB33,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2007,12508,854703
+5,WBA,2007,2007,525xi,NF33,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2007,12508,854689
+3,WBA,2007,2007,328xi,VC73,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2007,12508,854698
+3,WBA,2007,2007,328i,WL13,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2007,12508,854706
+3,WBA,2011,2011,328i,PK7G5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,854223
+5,WBA,2007,2007,530xi,NF73,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2007,12508,854690
+3,WBA,2007,2007,328xi,VC93,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2007,12508,854699
+3,WBA,2007,2007,335i,WL73,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2007,12508,854707
+5,WBA,2007,2007,525i,NE53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2007,12508,854687
+3,WBA,2007,2007,335i,VB73,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2007,12508,854696
+3,WBA,2007,2007,335i,WB73,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2007,12508,854704
+5,WBA,2007,2007,530xi,NN73,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA - 2007,12508,854691
+3,WBA,2007,2007,335xi,VD53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2007,12508,854700
+3,WBA,2007,2007,328i,WR33,,3.0,6,Gasoline,,,Convertible/Cabriolet,2,,,,BMW Schema for WBA - 2007,12508,854708
+5,WBA,2007,2007,530i,NE73,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2007,12508,854688
+3,WBA,2007,2007,328i,VC53,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2007,12508,854697
+3,WBA,2007,2007,328xi,WC33,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2007,12508,854705
+3,WBA,2007,2007,328i,VA33,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2007,12508,854693
+3,WBA,2007,2007,328i,VS13,,3.0,6,Gasoline,,,Wagon,4,,,,BMW Schema for WBA - 2007,12508,854701
+3,WBA,2007,2007,328i,WV13,,3.0,6,Gasoline,,,Coupe,2,,,,BMW Schema for WBA - 2007,12508,854709
+3,WBS,1998,1998,M3,CD03,,3.2,6,Gasoline,,Automatic,Sedan/Saloon,4,GREER | REGENSBURG,UNITED STATES (USA) | GERMANY,,BMW Schema for WBS - 1998,9953,859669
+3,WBS,1998,1998,M3,BG93,,3.2,6,Gasoline,,,Coupe,2,GREER | REGENSBURG,UNITED STATES (USA) | GERMANY,,BMW Schema for WBS - 1998,9953,859693
+3,WBS,1998,1998,M3,BK93,,3.2,6,Gasoline,,,Convertible/Cabriolet,2,GREER | REGENSBURG,UNITED STATES (USA) | GERMANY,,BMW Schema for WBS - 1998,9953,859662
+3,WBS,1998,1998,M3,CD93,,3.2,6,Gasoline,,,Sedan/Saloon,4,GREER | REGENSBURG,UNITED STATES (USA) | GERMANY,,BMW Schema for WBS - 1998,9953,859682
+3,WBA,2002,2002,325i,EV33,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,867064
+3,WBA,2008,2008,328i,VC57,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,883888
+3,WBX,2008,2008,328i,VC57,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,883888
+5,WBA,2017,2017,530i,JA5C[35],,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,934692
+5,WBA,2017,2017,530i,JA7C[35],,2.0,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,934728
+5,WBA,2017,2017,540i,JE7C[35],,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,934769
+5,WBA,2017,2017,540i,JE5C[35],,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,934751
+3,WBA,1983,1983,318i,AK[78]40,,,4,Gasoline,,,Sedan/Saloon,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1983,13563,950078
+3,WBA,1984,1984,318iS,BE93,,,4,Gasoline,,,Coupe,2,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1984,13558,948899
+3,WBA,1984,1984,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1984,13558,949030
+5,WBA,1984,1984,528e,DK[78]30,,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1984,13558,949097
+3,WBA,1983,1983,318iS,AF93,4-Value,,4,Gasoline,,,Coupe,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1983,13563,950053
+3,WBA,1983,1983,318i,CC73,4-Value,,4,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1983,13563,950241
+3,WBA,1984,1984,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1984,13558,949017
+5,WBA,1984,1984,533i,DB[78]40,,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1984,13558,949571
+3,WBA,1983,1983,318iS,BE93,,,4,Gasoline,,,Coupe,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1983,13563,950137
+3,WBA,1983,1983,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1983,13563,950268
+5,WBA,1983,1983,524td,DB24,,,6,Diesel,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1983,13563,950292
+3,WBA,1984,1984,318i,AK[78]40,,,4,Gasoline,,,Sedan/Saloon,2,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1984,13558,948840
+3,WBA,1984,1984,318iS,AF93,4-Value,,4,Gasoline,,,Coupe,2,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1984,13558,948815
+3,WBA,1984,1984,318i,CC73,4-Value,,4,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1984,13558,949003
+3,WBA,1983,1983,318i,AJ93,4-Value,,4,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1983,13563,950066
+3,WBA,1983,1983,318iC,BA73,4-Value,,4,Gasoline,,,Convertible/Cabriolet,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1983,13563,950097
+5,WBA,1983,1983,533i,DB[78]40,,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1983,13563,950280
+5,WBA,1983,1983,528e,DK[78]30,,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1983,13563,950347
+3,WBA,1984,1984,318i,AJ93,4-Value,,4,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1984,13558,948828
+3,WBA,1984,1984,318iC,BA73,4-Value,,4,Gasoline,,,Convertible/Cabriolet,2,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1984,13558,948859
+5,WBA,1984,1984,524td,DB24,,,6,Diesel,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1984,13558,949042
+3,WBA,1983,1983,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1983,13563,950255
+3,WBA,1982,1982,318i,AK[78]40,,,4,Gasoline,,,Sedan/Saloon,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1982,13565,951127
+3,WBA,1982,1982,318iC,BA73,4-Value,,4,Gasoline,,,Convertible/Cabriolet,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1982,13565,951146
+5,WBA,1982,1982,533i,DB[78]40,,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1982,13565,951329
+5,WBA,1982,1982,528e,DK[78]30,,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1982,13565,951396
+3,WBA,1982,1982,318iS,AF93,4-Value,,4,Gasoline,,,Coupe,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1982,13565,951102
+3,WBA,1982,1982,318i,CC73,4-Value,,4,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1982,13565,951290
+3,WBA,1982,1982,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1982,13565,951304
+3,WBA,1982,1982,318iS,BE93,,,4,Gasoline,,,Coupe,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1982,13565,951186
+3,WBA,1982,1982,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1982,13565,951317
+5,WBA,1982,1982,524td,DB24,,,6,Diesel,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1982,13565,951341
+3,WBA,1981,1981,318iS,BE93,,,4,Gasoline,,,Coupe,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1981,13569,952317
+3,WBA,1981,1981,318ti,CG63,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1981,13569,952448
+5,WBA,1981,1981,524td,DB24,,,6,Diesel,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1981,13569,952472
+3,WBA,1982,1982,320i,AG[34]30,,,4,Gasoline,,,Sedan/Saloon,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1982,13565,951951
+3,WBA,1982,1982,318i,AJ93,4-Value,,4,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1982,13565,951115
+3,WBA,1981,1981,318iC,BA73,4-Value,,4,Gasoline,,,Convertible/Cabriolet,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1981,13569,952277
+5,WBA,1981,1981,533i,DB[78]40,,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1981,13569,952460
+5,WBA,1981,1981,528e,DK[78]30,,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1981,13569,952527
+5,WBA,1981,1981,528i,CJ[579][57]0,,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1981,13569,953222
+3,WBA,1981,1981,318iS,AF93,4-Value,,4,Gasoline,,,Coupe,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1981,13569,952221
+3,WBA,1981,1981,318i,AJ93,4-Value,,4,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1981,13569,952246
+3,WBA,1981,1981,318ti,CG53,4-Value,,4,Gasoline,,,Hatchback/Liftback/Notchback,3,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1981,13569,952435
+3,WBA,1981,1981,318i,CC73,4-Value,,4,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1981,13569,952421
+3,WBA,1983,1983,320i,AG[34]30,,,4,Gasoline,,,Sedan/Saloon,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1983,13563,954444
+3,WBA,1987,1987,320i,AJ93,4-Valve,,4,,,,Sedan/Saloon,4,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,954906
+3,WBA,1981,1981,320i,AG[34]30,,,4,Gasoline,,,Sedan/Saloon,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1981,13569,952233
+3,WBA,1981,1981,318i,AK[78]40,,,4,Gasoline,,,Sedan/Saloon,2,MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1981,13569,952258
+3,WBA,2008,2008,335i,VB77,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,1016499
+3,WBX,2008,2008,335i,VB77,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2008,2863,1016499
+3,WBA,2002,2002,325i,EN33,,,6,Gasoline,,,Wagon,4,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,1056577
+3,WBA,2002,2002,325xi,EP33,,,6,Gasoline,,,Wagon,4,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,1056596
+3,WBA,2002,2002,325Ci,BS33,,2.5,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,1056562
+3,WBA,2002,2002,325Ci,BN33,,2.5,6,Gasoline,,,Coupe,2,REGENSBURG | GREER | MUNICH | DINGOLFING | PRETORIA,SOUTH AFRICA | UNITED STATES (USA) | GERMANY,,BMW Schema for WBA - 2002,9945,1056549
+5,WBA,1992,1992,535i,HD13,,,6,Gasoline,,,Sedan/Saloon,4,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,1218287
+3,WBA,1992,1992,318i,BF33,4-Value,,6,Gasoline,,,Coupe | Sedan/Saloon,2,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,1219333
+3,WBA,1992,1992,318iC,BB13,4-Value,,6,Gasoline,,,Convertible/Cabriolet,2,MUNICH | DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1992 ,12142,1218274
+3,WBA,2018,2018,320i,8A9C[35],,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252239
+3,WBA,2018,2018,330i,8B9C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252268
+5,WBA,2018,2018,ActiveHybrid 5,5E1C[35],,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252219
+3,WBA,2018,2018,340i,8B7C[35],,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252242
+3,WBA,2018,2018,330i,8D9G[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252271
+5,WBA,2018,2018,530i,JA7C[35],,2.0,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252291
+3,WBA,2018,2018,340i,8B7G[35],,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252243
+3,WBA,2018,2018,330i,8K3C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2018,17556,1252272
+5,WBA,2018,2018,540i,JE5C[35],,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252292
+3,WBA,2018,2018,320i,8A3C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252238
+3,WBA,2018,2018,320i,8E5G[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252248
+3,WBA,2018,2018,340i,8B3G[35],,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252241
+3,WBA,2018,2018,330i,8D9C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252270
+5,WBA,2018,2018,530i,JA5C[35],,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252290
+3,WBA,2018,2018,330e,8E1C[35],,2,4,Electric,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252244
+3,WBA,2018,2018,330i,8Z9C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252273
+5,WBA,2018,2018,540i,JE7C[35],,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252293
+3,WBA,2018,2018,340i,8B3C[35],,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252240
+3,WBA,2018,2018,330i,8B9G[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252269
+5,WBA,2018,2018,M5,JF0C[35],,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1254353
+3,WBA,2018,2018,320i,8E1G[35],,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252245
+3,WBA,2018,2018,340i,8Y3C[35],,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1252274
+5,WBA,2018,2018,530e,JA9C[35],,2.0,4,Electric,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1254313
+5,WBA,2018,2018,540d,JD1C[35],,3.0,6,Diesel,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1254294
+3,WBS,2018,2018,M3,8M9C[35],,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2018,17563,1254540
+5,WBA,2018,2018,530e,JB1C[35],,2.0,4,Electric,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,1254333
+5,WBS,2018,2018,M5,JF0C[35],,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2018,17563,1254724
+5,WBA,2019,2019,530i,JA5C[35],,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2019,20395,1405037
+5,WBS,2019,2019,M5,JF0C[35],,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2019,20396,1406773
+5,WBA,2019,2019,M5,JF0C[35],,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2019,20395,1404999
+3,WBA,2019,2019,340i,8Y3C[35],,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2019,20395,1405033
+5,WBA,2019,2019,530e,JA9C[35],,2.0,4,Electric,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2019,20395,1404997
+3,WBA,2019,2019,330i,8K3C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2019,20395,1405031
+5,WBA,2019,2019,540i,JE5C[35],,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2019,20395,1405039
+5,WBA,2019,2019,540d,JD1C[35],,3.0,6,Diesel,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2019,20395,1404996
+5,WBA,2019,2019,530i,JA7C[35],,2.0,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2019,20395,1405038
+5,WBA,2019,2019,530e,JB1C[35],,2.0,4,Electric,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2019,20395,1404998
+3,WBA,2019,2019,330i,8Z9C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2019,20395,1405032
+5,WBA,2019,2019,540i,JE7C[35],,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2019,20395,1405040
+3,3MW,2019,2019,330i,5R7R[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW - 2019,20914,1448784
+3,WBA,2019,2019,330i,5R7C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2019,20395,1448619
+3,3MW,2019,2019,330i,5R1C[35],,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW - 2019,20914,1448765
+3,WBA,2019,2019,330i,5R1C[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2019,20395,1448595
+5,WBA,2020,2020,530e,JA9C[01],,2.0,4,Electric,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2020,21244,1492463
+5,WBA,2010,2010,535i,SN2C,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,1490270
+5,WBX,2010,2010,535i,SN2C,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA/WBX - 2010,2448,1490270
+3,WBA,2020,2020,330i,5R1C[01],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2020,21244,1492523
+5,WBA,2020,2020,530i,JR3C[01],,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2020,21244,1494331
+5,WBA,2020,2020,540i,JS3C[01],,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2020,21244,1494409
+3,WBA,2020,2020,330i,5R7C[01],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2020,21244,1492517
+5,WBA,2020,2020,530i,JR7C[01],,2.0,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2020,21244,1494350
+5,WBA,2020,2020,540i,JS1C[01],,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2020,21244,1494389
+5,WBS,2020,2020,M5,JF0C[01],,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBS - 2020,21245,1494792
+3,WBS,1996,1997,M3,BK93,,3.2,6,Gasoline,,,Convertible/Cabriolet,2,REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBS (NICB) - (1996-1997),21326,1506222
+3,WBS,1996,1997,M3,BF93,,3.2,6,Gasoline,,,Coupe,2,REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBS (NICB) - (1996-1997),21326,1506281
+3,WBS,1996,1997,M3,CD03,,3.2,6,Gasoline,,Automatic,Sedan/Saloon,4,REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBS (NICB) - (1996-1997),21326,1506226
+3,WBS,1996,1997,M3,BK03,,3.2,6,Gasoline,,Automatic,Convertible/Cabriolet,2,REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBS (NICB) - (1996-1997),21326,1506223
+3,WBS,1996,1997,M3,BG93,,3.2,6,Gasoline,,,Coupe,2,REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBS (NICB) - (1996-1997),21326,1506224
+3,WBS,1996,1997,M3,CD93,,3.2,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBS (NICB) - (1996-1997),21326,1506225
+3,WBA,2021,2021,330i,5R1C,,,4,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2021),22345,1616444
+3,3MW,2021,2021,330e,5P7J,,,4,Electric,RWD/Rear-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW (MY2021),22347,1616579
+3,WBS,2021,2021,M3,53AY0,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS (MY2021),22346,1616629
+3,WBA,2021,2021,330e,5P7C,,,4,Electric,RWD/Rear-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2021),22345,1616463
+3,3MW,2021,2021,330e,5P9J,,,4,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW (MY2021),22347,1616590
+5,WBA,2021,2021,530e,33AG,,,4,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2021),22345,1616823
+5,WBS,2021,2021,M5,83CH0,,,8,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS (MY2021),22346,1616864
+3,WBA,2021,2021,330i,5R7C,,,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2021),22345,1616453
+5,WBA,2021,2021,530e,13AG,,,4,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2021),22345,1616812
+3,WBA,2021,2021,330e,5P9C,,,4,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2021),22345,1616474
+5,WBA,2021,2021,530i,13BJ,,,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2021),22345,1616802
+3,3MW,2021,2021,330i,5R1J,,,4,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW (MY2021),22347,1616560
+3,WBS,2021,2021,M3,33AY0,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS (MY2021),22346,1616635
+5,WBA,2021,2021,540i,53BJ0,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2021),22345,1616833
+3,3MW,2021,2021,330i,5R7J,,,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW (MY2021),22347,1616569
+5,WBA,2021,2021,530i,53BH,,,4,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2021),22345,1616792
+5,WBA,2021,2021,540i,73BJ,,,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2021),22345,1616842
+3,WBA,1995,1995,325iS,BF43,,,6,Gasoline,,,Coupe,2,MUNICH | REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1995,5544,1673539
+3,WBA,2011,2011,335i,PL5G5,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,1676311
+5,WBA,1993,1993,M5,HD93,,,6,Gasoline,,,Sedan/Saloon,4,REGENSBURG | MUNICH | DINGOLFING,GERMANY,,BMW Schema for WBA - 1993,12137,1683236
+5,WBA,2022,2022,530e,33AG,,,4,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2022),23347,1711492
+3,WBA,2022,2022,330i,5R7C,,,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2022),23347,1711484
+3,WBS,2022,2022,M3,53AY0,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS (MY2022),23348,1712095
+3,WBA,2022,2022,330e,5P7C,,,4,Electric,RWD/Rear-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2022),23347,1711487
+5,WBA,2022,2022,530e,13AG,,,4,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2022),23347,1711506
+5,WBA,2022,2022,530i,53BH,,,4,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2022),23347,1711489
+3,WBA,2022,2022,330e,5P9C,,,4,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2022),23347,1711486
+5,WBA,2022,2022,530i,13BJ,,,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2022),23347,1711503
+3,WBS,2022,2022,M3,33AY0,,,6,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS (MY2022),23348,1712093
+3,WBS,2022,2022,M3,43AY0,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBS (MY2022),23348,1712205
+5,WBS,2022,2022,M5,83CH0,,,8,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS (MY2022),23348,1712092
+5,WBA,2022,2022,540i,73BJ,,,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2022),23347,1711477
+3,WBA,2022,2022,330i,5R1C,,,4,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2022),23347,1711485
+5,WBS,2022,2022,M5,73CH0,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS (MY2022),23348,1712356
+3,WBA,2011,2011,328i,PK5G5,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2011,2249,1720958
+3,3MW,2022,2022,330i,5R1J0,,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW (MY2022),23481,1723914
+3,3MW,2022,2022,330e,5P7J0,,2.0,4,Electric,RWD/Rear-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW (MY2022),23481,1723950
+3,3MW,2022,2022,330e,5P9J0,,2.0,4,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW (MY2022),23481,1723970
+5,WBA,2022,2022,540i,53BJ0,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2022),23347,1724119
+3,WBA,1997,1997,328iS,BF83,,,6,Gasoline,,,Coupe,2,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,1744561
+3,3MW,2022,2022,330i,5R7J0,,2.0,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW (MY2022),23481,1795809
+3,WBA,2000,2000,328i,AM53,,2.79,6,Gasoline,,,Sedan/Saloon,4,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800521
+3,WBA,2000,2000,328iC,BK73,,2.79,6,Gasoline,,,Convertible/Cabriolet,2,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800625
+3,WBA,2000,2000,323is,BF83,,2.49,6,Gasoline,,,Coupe,2,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800560
+3,WBA,2000,2000,328iS,BG23,,2.79,6,Gasoline,,,Coupe,2,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800586
+3,WBA,2000,2000,318ti,CG73,,1.90,4,Gasoline,,,Hatchback/Liftback/Notchback,2,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800682
+3,WBA,2000,2000,328i,AM63,,2.79,6,Gasoline,,,Sedan/Saloon,4,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800534
+3,WBA,2000,2000,328iC,BK83,,2.79,6,Gasoline,,,Convertible/Cabriolet,2,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800638
+3,WBA,2000,2000,325Ci,BR33,,2.5,6,Gasoline,,,Convertible/Cabriolet,2,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800670
+5,WBA,2000,2000,528i,DP53,,2.79,6,Gasoline,,,Wagon,4,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800782
+3,WBA,2000,2000,323is,BF73,,2.49,6,Gasoline,,,Coupe,2,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800547
+3,WBA,2000,2000,325Ci,BM33,,2.5,6,Gasoline,,,Coupe,2,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800651
+5,WBA,2000,2000,540i,DN83,,4.40,8,Gasoline,,,Sedan/Saloon,4,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800769
+3,WBA,2000,2000,323i,AM33,,2.49,6,Gasoline,,,Sedan/Saloon,4,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800495
+3,WBA,2000,2000,323iC,BJ73,,2.49,4,Gasoline,,,Convertible/Cabriolet,2,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800599
+3,WBA,2000,2000,318ti,CG83,,1.90,4,Gasoline,,,Hatchback/Liftback/Notchback,2,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800695
+5,WBA,2000,2000,540i,DN53,,4.40,8,Gasoline,,,Sedan/Saloon,4,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800743
+3,WBA,2000,2000,328iS,BG13,,2.79,6,Gasoline,,,Coupe,2,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800573
+5,WBA,2000,2000,528i,DM53,,2.79,6,Gasoline,,,Sedan/Saloon,4,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800717
+5,WBA,2000,2000,528i,DM63,,2.79,6,Gasoline,,,Sedan/Saloon,4,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800730
+5,WBA,2000,2000,540i,DR63,,4.39,8,Gasoline,,,Wagon,4,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800810
+3,WBA,2000,2000,323i,AM43,,2.49,6,Gasoline,,,Sedan/Saloon,4,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800508
+3,WBA,2000,2000,323iC,BJ83,,2.49,4,Gasoline,,,Convertible/Cabriolet,2,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800612
+3,WBA,2000,2000,328Ci,BM53,,,6,,,,Coupe,2,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800660
+5,WBA,2000,2000,540i,DN63,,4.40,8,Gasoline,,,Sedan/Saloon,4,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800756
+5,WBA,2000,2000,528i,DP63,,2.79,6,Gasoline,,,Wagon,4,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1800796
+3,WBA,1997,1997,328iC,BK73,,2.8,6,Gasoline,,Automatic,Convertible/Cabriolet,2,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,1816781
+3,WBS,2023,2023,M3,33AY0,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS (MY2023),24161,1827430
+3,WBS,2023,2023,M3,53AY0,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS (MY2023),24161,1827419
+3,3MW,2023,2023,330i,69FF0,,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW (MY2023),24517,1827257
+3,WBS,2023,2023,M3,43AY0,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBS (MY2023),24161,1827441
+5,WBS,2023,2023,M5,83CH0,,4.4,8,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS (MY2023),24161,1827577
+3,3MW,2023,2023,330i,89FF0,,2.0,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW (MY2023),24517,1827268
+3,3MW,2023,2023,330e,39FS0,,2.0,4,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW (MY2023),24517,1827292
+3,3MW,2023,2023,340i,49FF0,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW (MY2023),24517,1827317
+5,WBA,2023,2023,530e,13AG0,,2.0,4,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2023),24162,1828183
+5,WBA,2023,2023,540i,73BJ0,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2023),24162,1828215
+5,WBA,2023,2023,530e,33AG0,,2.0,4,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2023),24162,1828194
+3,3MW,2023,2023,330e,39FF0,,2.0,4,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW (MY2023),24517,1827279
+5,WBA,2023,2023,530i,13BJ0,,2.0,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2023),24162,1828174
+5,WBA,2023,2023,540i,53BJ0,,3.0,6,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2023),24162,1828206
+5,WBA,2023,2023,530i,53BH0,,2.0,4,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2023),24162,1828165
+3,3MW,2019,2019,330i,5R7J[35],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW - 2019,20914,1894502
+3,WBS,2024,2024,M3,[3-6]3AY0,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS (MY2024),25145,1895166
+3,WBA,2000,2000,323i,AN33,,2.49,6,Gasoline,,,Sedan/Saloon,4,PRETORIA | MUNICH | DINGOLFING | GREER | REGENSBURG,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBA - (2000),24345,1929390
+3,3MW,2020,2020,330i,5R1J[01],,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW - 2020,21246,1942323
+3,3MW,2020,2020,330i,5R7J[01],,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW - 2020,21246,1942327
+5,WBA,2020,2020,530e,JB1C[01],,2,4,Electric,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2020,21244,1942368
+5,WBA,2024,2024,530i,[45]3FJ0,,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2024),25154,1948988
+3,3MW,2024,2024,330e,39FF0,,2.0,4,Electric,,,Sedan/Saloon,4,SAN LUIS POTOSI,MEXICO,,BMW PC Schema for 3MW MY(2024),25671,1950346
+3,3MW,2024,2024,330e,39FS0,,2.0,4,Electric,AWD/All-Wheel Drive,,Sedan/Saloon,4,SAN LUIS POTOSI,MEXICO,,BMW PC Schema for 3MW MY(2024),25671,1950345
+3,3MW,2024,2024,330i,69FF0,,2.0,4,Gasoline,,,Sedan/Saloon,4,SAN LUIS POTOSI,MEXICO,,BMW PC Schema for 3MW MY(2024),25671,1950340
+3,3MW,2024,2024,330i,89FF0,,2.0,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,SAN LUIS POTOSI,MEXICO,,BMW PC Schema for 3MW MY(2024),25671,1950339
+3,3MW,2024,2024,340i,49FF0,,3.0,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,SAN LUIS POTOSI,MEXICO,,BMW PC Schema for 3MW MY(2024),25671,1950343
+5,WBY,2024,2024,i5,[34]3FK0,,,,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for WBY MY(2024),25677,1950757
+3,3MW,2019,2019,330i,5R1R[35],,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW - 2019,20914,1953145
+5,WBA,2024,2024,540i,63FJ0,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA (MY2024),25154,1994654
+5,WBA,1998,1998,528i,DD63,,,,,,Automatic,Sedan/Saloon,4,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028191
+3,WBA,1998,1998,328i,CD43,,,,,,Automatic,Sedan/Saloon,4,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028199
+5,WBA,1998,1998,528i,DD53,,,,,,,Sedan/Saloon,4,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028192
+3,WBA,1998,1998,318i,CC03,,,,,,Automatic,Sedan/Saloon,4,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028200
+3,WBA,2017,2017,328d,8E5C[35],,2,4,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,2028018
+3,WBA,2017,2017,328d,8J1C[35],,2,4,Diesel,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2017,12477,2028057
+5,WBA,1998,1998,540i,DE63,,,,,,Automatic,Sedan/Saloon,4,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028194
+3,WBA,1998,1998,328iC,BK83,,,,,,Automatic,Convertible/Cabriolet,2,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028202
+3,WBA,1998,1998,328iC,BK73,,2.8,6,Gasoline,,Automatic,Convertible/Cabriolet,2,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028196
+3,WBA,2018,2018,328d,8F1C[35],,2,4,Diesel,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,2028096
+5,WBA,1998,1998,540i,DE53,,,,,,,Sedan/Saloon,4,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028193
+3,WBA,1998,1998,318i,CC93,,,,,,,Sedan/Saloon,4,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028201
+3,WBA,2017,2017,328d,8F1C[35],,2,4,Diesel,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2017,12477,2028037
+3,WBA,2018,2018,328d,8E5C[35],,2,4,Diesel,,,Sedan/Saloon,4,,,,BMW Schema for WBA - 2018,17556,2028077
+3,WBA,1998,1998,328iS,BG23,,,6,,,Automatic,Coupe,2,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028190
+3,WBA,1998,1998,323iC,BJ83,,2.5,6,Gasoline,,,Convertible/Cabriolet,2,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028198
+3,WBA,2018,2018,328d,8J1C[35],,2,4,Diesel,AWD/All-Wheel Drive,,Wagon,4,,,,BMW Schema for WBA - 2018,17556,2028116
+3,WBA,1998,1998,328iS,BF83,,,6,Gasoline,,,Coupe,2,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028197
+3,WBA,1998,1998,328iS,BG13,,,6,,,Manual/Standard,Coupe,2,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028195
+3,WBA,1998,1998,328i,CD33,,,,,,,Sedan/Saloon,4,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028203
+3,WBA,1998,1998,323is,BF73,,2.5,6,Gasoline,,,Coupe,2,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2028307
+3,WBA,1987,1987,325iC,BB[12]3,,,6,Gasoline,,Automatic,Convertible/Cabriolet,2,REGENSBURG | DINGOLFING,GERMANY,,BMW Schema for WBA - 1987,12157,2029035
+5,WBS,2001,2001,M5,DE93,,4.9,8,Gasoline,,,Sedan/Saloon,4,MUNICH | PRETORIA | REGENSBURG | GREER | DINGOLFING,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBS - 2001,26550,2029962
+3,WBA,1985,1985,325/325e,AE[56]4,,,6,Gasoline,,,Sedan/Saloon,4,DINGOLFING | REGENSBURG,GERMANY,,BMW Schema for WBA - 1985,12159,2029011
+5,WBA,1988,1988,528e,DK[78]3,,,6,Gasoline,,Manual/Standard | Automatic,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,2029330
+5,WBS,1988,1988,528e,DK[78]3,,,6,Gasoline,,Manual/Standard | Automatic,Sedan/Saloon,4,REGENSBURG | MUNICH OR DINGOLFING,GERMANY,,BMW Schema for WBA - 1988,12156,2029330
+3,WBS,2001,2001,M3,BL93,,3.2,6,Gasoline,,,Coupe,2,MUNICH | PRETORIA | REGENSBURG | GREER | DINGOLFING,GERMANY | SOUTH AFRICA | UNITED STATES (USA),,BMW Schema for WBS - 2001,26550,2029963
+5,WBY,2025,2025,i5,13HG0,,,,Electric,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBY MY(2025),26588,2035237
+3,WBA,1997,1997,318i,CG[78]3,,1.9,4,Gasoline,RWD/Rear-Wheel Drive,,Hatchback/Liftback/Notchback,3,DINGOLFING | GREER | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1997,9943,2042349
+3,WBS,1994,1994,318i,CA63,4-Value,,4,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,2046687
+3,WBA,1994,1994,318i,CA63,4-Value,,4,Gasoline,,,Sedan/Saloon,4,DINGOLFING | MUNICH | REGENSBURG | GREER,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1994 ,12134,2046687
+3,WBA,1998,1998,323iC,BJ73,,,,,,,Convertible/Cabriolet,2,GREER | DINGOLFING | MUNICH | REGENSBURG,GERMANY | UNITED STATES (USA),,BMW Schema for WBA - 1998,26530,2079051
+5,WBA,2025,2025,540i,63FJ0,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA - 2025,26593,2096517
+3,WBS,2025,2025,M3,33HJ0,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBS MY(2025),26594,2096380
+3,3MW,2025,2025,330i,69CW0,,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW MY(2025),27095,2095805
+3,WBS,2025,2025,M3,23HJ0,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS MY(2025),26594,2096361
+5,WBY,2025,2025,i5,33FK0,,,,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for WBY MY(2025),26588,2096684
+5,WBS,2025,2025,M5,83FK0,,4.4,8,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS MY(2025),26594,2096321
+5,WBA,2025,2025,530i,43FJ0,,2,4,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBA - 2025,26593,2096479
+5,WBA,2025,2025,530i,53FJ0,,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA - 2025,26593,2096498
+3,WBS,2025,2025,M3,13HJ0,,3,6,Gasoline,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS MY(2025),26594,2096342
+3,3MW,2025,2025,330i,89CW0,,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for 3MW MY(2025),27095,2095824
+5,WBY,2025,2025,i5,43FK0,,,,Electric,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBY MY(2025),26588,2096702
+5,WBA,2025,2025,550e,13FK0,,3,6,Electric,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA - 2025,26593,2099299
+5,WBS,2025,2025,M5,83GV0,,4.4,8,Electric,,,Sedan/Saloon,4,,,,BMW PC Schema for WBS MY(2025),26594,2141266
+5,WBS,2026,2026,M5,83FK0,,4.4,8,Electric,,,Sedan/Saloon,4,,,,BMW Schema for WBS (MY2026),27904,2169287
+5,WBA,2026,2026,530i,[45]3FJ0,,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA (MY2026),27909,2169623
+5,WBA,2026,2026,550e,13FK0,,3,6,Electric,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA (MY2026),27909,2169665
+5,WBY,2026,2026,i5,[36]3HG0,,,,Electric,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBY (MY2026),27908,2169493
+5,WBA,2026,2026,540i,63FJ0,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA (MY2026),27909,2169643
+3,WBS,2026,2026,M3,[123]3HJ0,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBS (MY2026),27904,2200388
+3,WBA,2026,2026,330i,[12]3LA0,,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA (MY2026),27909,2200307
+5,WBS,2026,2026,M5,83GV0,,4.4,8,Electric,,,Wagon,4,,,,BMW Schema for WBS (MY2026),27904,2200454
+3,3MW,2026,2026,330i,[68]9CW0,,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for 3MW (MY2026),28270,2200325
+3,WBA,2025,2025,330i,[12]3LA0,,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW PC Schema for WBA - 2025,26593,2260777
+5,WBA,2027,,540i,63FJ0,,3,6,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA MY(2027-,28962,2286040
+5,WBA,2027,,530i,[45]3FJ0,,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA MY(2027-,28962,2286021
+5,WBA,2027,,550e,13FK0,,3,6,Electric,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA MY(2027-,28962,2286060
+3,WBA,2027,,330i,[12]3KB0,,2,4,Gasoline,AWD/All-Wheel Drive,,Sedan/Saloon,4,,,,BMW Schema for WBA MY(2027-,28962,2357404

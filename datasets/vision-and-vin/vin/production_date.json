@@ -1,0 +1,22 @@
+{
+  "retrieved": "2026-11-25",
+  "question": "Does the 17-character VIN encode the calendar production date of a BMW 3 Series or 5 Series?",
+  "answer": "Position 10 is the model year, position 11 is the plant, and positions 12-17 are the manufacturer's sequential production number. The regulation does not define a production month or day in those positions.",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title49-vol6/xml/CFR-2024-title49-vol6-sec565-15.xml",
+      "citation": "49 CFR 565.15(d), 2024 edition",
+      "paraphrase": "The fourth section is positions 10-17. Its first character is the model year from Table VII. Its second character is the plant of manufacture. For a high-volume manufacturer, positions 12-17 are the number assigned sequentially during production. For a passenger car, if position 7 is numeric the model year in position 10 falls in 1980-2009; if position 7 is alphabetic it falls in 2010-2039."
+    },
+    {
+      "url": "https://vpic.nhtsa.dot.gov/About",
+      "paraphrase": "NHTSA says vPIC is intended for model years 1981 and forward."
+    },
+    {
+      "url": "https://vpic.nhtsa.dot.gov/api/",
+      "paraphrase": "vPIC is populated from manufacturer 565 submissions. Decoding uses those submissions. It does not return a paint code, an SA option code, or a calendar build date."
+    }
+  ],
+  "what_this_catalog_stores_instead": "vin/model_year_codes.jsonl is the position-10 map transcribed from vpic.fvinmodelyear2 and checked against Table VII. Plant city and country, when BMW submitted them, are on the decoding rows.",
+  "not_found": "No public BMW table was found that maps the sequential characters in positions 12-17 to a calendar production date. The build date is on the manufacturer's certification label and in BMW's vehicle-order records, which are not in vPIC."
+}
