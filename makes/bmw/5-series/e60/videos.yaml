@@ -1,0 +1,374 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: e60
+videos:
+- id: bmw.5.e60.video.e60-550-vcg
+  title: BMW E60 550i Valve Cover Gasket DIY (Part 1)
+  url: https://www.youtube.com/watch?v=iZV-pParUNA
+  channel: ShopLifeTV
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ShopLifeTV multi-part valve-cover job titled for the E60 550i. Part 1 is not the whole
+    repair.
+  procedure_tags:
+  - valve_cover_gasket
+  summary: ShopLifeTV multi-part valve-cover job titled for the E60 550i. Part 1 is not the whole repair.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 631
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - N62
+    notes: 'Models named on the page: 550i.'
+- id: bmw.5.e60.video.e60-n54-ofhg
+  title: BMW N54 Oil Filter Housing Gasket E90/E60/335i/E92
+  url: https://www.youtube.com/watch?v=KYW3uId-IIM
+  channel: ShopLifeTV
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ShopLifeTV housing-gasket DIY that names the E60 among N54 chassis. The E60 535i is
+    the N54 car in Bentley’s list.
+  procedure_tags:
+  - oil_filter_housing_gasket
+  summary: ShopLifeTV housing-gasket DIY that names the E60 among N54 chassis. The E60 535i is the N54
+    car in Bentley’s list.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 1205
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - N54
+    notes: 'Models named on the page: 535i.'
+- id: bmw.5.e60.video.e60-6hp19
+  title: BMW 6HP19 Transmission Service - Prolong Your Transmission's Life (325, 328, 335, 525, 530, 740)
+  url: https://www.youtube.com/watch?v=5yRPO79meqQ
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro ZF 6HP19 service. The title lists 525 and 530, which matches the E60 cars that
+    use GA6HP19Z. It also lists 3 Series and 7 Series, so the pan shape has to match the car.
+  procedure_tags:
+  - zf_fluid_service
+  summary: FCP Euro ZF 6HP19 service. The title lists 525 and 530, which matches the E60 cars that use
+    GA6HP19Z. It also lists 3 Series and 7 Series, so the pan shape has to match the car.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 918
+  applies_to:
+    chassis_codes:
+    - E60
+    notes: 'Models named on the page: 525, 530.'
+- id: bmw.5.e60.video.e60-zf-sleeves
+  title: How To Change ZF BMW Transmission Mechatronic Sleeves + Fluid/Filter
+  url: https://www.youtube.com/watch?v=2g-5uY_P7uA
+  channel: ShopLifeTV
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ShopLifeTV ZF sleeve, fluid, and filter service. The title does not name a chassis.
+    Use it only after the transmission code is confirmed as a ZF 6HP.
+  procedure_tags:
+  - zf_fluid_service
+  - mechatronic_sleeve
+  summary: ShopLifeTV ZF sleeve, fluid, and filter service. The title does not name a chassis. Use it
+    only after the transmission code is confirmed as a ZF 6HP.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 1233
+  applies_to:
+    chassis_codes:
+    - E60
+- id: bmw.5.e60.video.e60-m54-vanos-shared
+  title: BMW E46 M54 Vanos Seals & Rattle Kit Replacement DIY
+  url: https://www.youtube.com/watch?v=gHuAtmxQRCE
+  channel: ShopLifeTV
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Filmed on an E46, not an E60. Catalogued because the early E60 525i and 530i use the
+    same M54 and no E60-titled VANOS seal video was found from these channels.
+  procedure_tags:
+  - vanos
+  summary: Filmed on an E46, not an E60. Catalogued because the early E60 525i and 530i use the same M54
+    and no E60-titled VANOS seal video was found from these channels.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 1887
+  applies_to:
+    engines:
+    - M54
+- id: bmw.5.e60.video.vcg-550-p2
+  title: BMW E60 550i Valve Cover Gasket DIY (Part 2)
+  url: https://www.youtube.com/watch?v=5dlBy5A2Bgg
+  channel: ShopLifeTV
+  duration_seconds: 821
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ShopLifeTV is an independent BMW shop channel. The title names the E60 550i and this
+    is part 2 of that gasket series.
+  procedure_tags:
+  - valve-cover
+  summary: Second part of ShopLifeTV's E60 550i valve-cover gasket job. Use it with part 1 and part 3
+    rather than as a standalone specification.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - N62
+- id: bmw.5.e60.video.vcg-550-p3
+  title: BMW E60 550i Valve Cover Gasket DIY (Part 3)
+  url: https://www.youtube.com/watch?v=kPahWzEXlbc
+  channel: ShopLifeTV
+  duration_seconds: 1112
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ShopLifeTV shop video. The title is the E60 550i and the part number shows it continues
+    the same gasket job.
+  procedure_tags:
+  - valve-cover
+  summary: Third part of the E60 550i valve-cover series from ShopLifeTV. The N62 has a cover on each
+    bank, so the series is the whole job.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - N62
+- id: bmw.5.e60.video.transmission-remove
+  title: How To Remove BMW E60 5 Series Transmission
+  url: https://www.youtube.com/watch?v=pAu-NfjVBl0
+  channel: ShopLifeTV
+  duration_seconds: 1802
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ShopLifeTV titles the film as E60 5 Series transmission removal, so it is indexed for
+    that chassis.
+  procedure_tags:
+  - transmission
+  summary: ShopLifeTV removes an E60 5 Series transmission. This is a major job, not a fluid service.
+    Confirm the gearbox code before ordering parts.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - E60
+- id: bmw.5.e60.video.m54-leaks
+  title: BMW M54 Common Oil Leaks (E46/E39/E60/E83/E85)
+  url: https://www.youtube.com/watch?v=TyTL8wosXKo
+  channel: ShopLifeTV
+  duration_seconds: 281
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ShopLifeTV names the E60 in the title. The M54 in a 5 Series is the early E60 525i and
+    530i, not the later N52.
+  procedure_tags:
+  - oil-leaks
+  summary: Short ShopLifeTV survey of common M54 oil leaks, and the title includes the E60 along with
+    the E46 and E39.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - E60
+    - E39
+    - E46
+    engines:
+    - M54
+- id: bmw.5.e60.video.s85-bearings-1
+  title: BMW S85 Rod Bearing Replacement DIY Part 1 (2005-2010 BMW M5 & M6 Rod Bearing Replacement)
+  url: https://www.youtube.com/watch?v=Yt9DalfW5EM
+  channel: FCP Euro
+  duration_seconds: 2001
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro technician series. The title names the 2005-2010 M5, which is the E60 M5, and
+    the S85.
+  procedure_tags:
+  - rod-bearings
+  summary: FCP Euro part 1 of an S85 rod-bearing replacement, titled for the 2005-2010 M5 and M6. This
+    is an engine-out specialist job.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - S85
+- id: bmw.5.e60.video.s85-bearings-2
+  title: BMW S85 Rod Bearing Replacement DIY Part 2 (2005-2010 BMW M5 & M6 Rod Bearing Replacement)
+  url: https://www.youtube.com/watch?v=eD6QkDPGULY
+  channel: FCP Euro
+  duration_seconds: 2659
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Same FCP Euro series as part 1. The title again names the 2005-2010 M5.
+  procedure_tags:
+  - rod-bearings
+  summary: FCP Euro part 2 of the S85 rod-bearing replacement for the 2005-2010 M5 and M6.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - S85
+- id: bmw.5.e60.video.s85-bearings-3
+  title: BMW S85 Rod Bearing Replacement DIY Part 3 (2005-2010 BMW M5 & M6 Rod Bearing Replacement)
+  url: https://www.youtube.com/watch?v=64AwJMEzyws
+  channel: FCP Euro
+  duration_seconds: 1964
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro part 3, titled for the same 2005-2010 M5 and M6 S85 job.
+  procedure_tags:
+  - rod-bearings
+  summary: FCP Euro part 3 of the S85 rod-bearing replacement. Watch the whole series. No rod-bolt torque
+    is copied from the film into the procedures file.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - S85
+- id: bmw.5.e60.video.belts
+  title: BMW Serpentine and Accessory Drive Belts/Tensioners Replacement (3-Series, 5-Series) EASY DIY
+  url: https://www.youtube.com/watch?v=a3SaIcHFcRI
+  channel: FCP Euro
+  duration_seconds: 957
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro DIY. The title includes 5 Series. It does not print a chassis code, so it is
+    not limited to one E60 engine.
+  procedure_tags:
+  - accessory-belt
+  summary: FCP Euro belt and tensioner replacement that names the 5 Series in the title along with the
+    3 Series. Confirm the belt routing for the engine in the car.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+- id: bmw.5.e60.video.n54-pump
+  title: BMW N54 Water Pump and Thermostat - DIY, Symptoms, Tips, and Self Bleeding Procedure
+  url: https://www.youtube.com/watch?v=g8qozaA0PJU
+  channel: FCP Euro
+  duration_seconds: 2055
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro film about the N54 pump. The title does not say E60. It is indexed because
+    the E60 535i uses the N54.
+  procedure_tags:
+  - cooling
+  - water-pump
+  summary: FCP Euro electric water-pump and thermostat job for the N54, including the bleed. The E60 535i
+    is the 5 Series that uses this engine.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - N54
+- id: bmw.5.e60.video.n52-guide
+  title: BMW N52 Engine Diagnostics/Problems - Everything You Need To Know (128i, 325i, 328i, 330i, 528i)
+  url: https://www.youtube.com/watch?v=WR_aXg3zpWY
+  channel: FCP Euro
+  duration_seconds: 1087
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro guide. The 528i in the title is the relevant 5 Series application of the N52
+    family.
+  procedure_tags:
+  - diagnostics
+  summary: FCP Euro N52 problem guide. The title includes the 528i, which on this generation is the N52K
+    car. It is a guide, not one procedure.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - N52
+- id: bmw.5.e60.video.6hp-kit
+  title: BMW 6HP19 Mechatronic Service Kit - Features, Fitment and Product Review
+  url: https://www.youtube.com/watch?v=lUsPBWjeKtw
+  channel: FCP Euro
+  duration_seconds: 118
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro product review of the ZF 6HP19 kit used on several BMWs including the E60 525
+    and 530.
+  procedure_tags:
+  - transmission
+  summary: Short FCP Euro review of a 6HP19 mechatronic service kit. Pair it with the longer 6HP19 service
+    film. It is a product review, not the fill procedure.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - E60
+- id: bmw.5.e60.video.n52-valve-cover
+  title: How to Replace the Valve Cover on a BMW N51/N52N Engine
+  url: https://www.youtube.com/watch?v=6DlFKo2809I
+  channel: FCP Euro
+  duration_seconds: 2923
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro procedure for the N51/N52N cover. The title does not say E60. The engine match
+    is the late E60 528i.
+  procedure_tags:
+  - valve-cover
+  summary: FCP Euro valve-cover replacement for the updated N51 and N52N plastic cover. The E60 528i of
+    2008-2010 is in that family. Confirm the chassis before ordering.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - N52
+    - N52K
+- id: bmw.5.e60.video.m5-cam-sensor
+  title: 'BMW E60 M5, M6:  Camshaft Position Sensor DIY'
+  url: https://www.youtube.com/watch?v=f6YcHt8ZhBY
+  channel: E39Source
+  duration_seconds: 877
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Independent BMW DIY channel. The title names the E60 M5, so it is indexed as a specialist-community
+    film rather than an FCP Euro production.
+  procedure_tags:
+  - camshaft-sensor
+  summary: E39Source replaces the camshaft position sensor on an E60 M5 and M6. The double space in the
+    title is how YouTube stores it.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - E60
+    engines:
+    - S85
+notes: Titles and channels were read from YouTube oEmbed on 2026-11-25. duration_seconds comes from YouTube
+  metadata because oEmbed does not return length.

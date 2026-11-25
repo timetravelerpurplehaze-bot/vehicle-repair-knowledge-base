@@ -1,15 +1,29 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: e28
 videos:
-  - id: e28-m30-oil
-    title: How to Change the Oil and Filter in an E28 BMW M30 533i 535i 535is
-    url: https://www.youtube.com/watch?v=8aLSbbrgWxs
-    channel: BIMMER ZEIT
-    duration: "9:23"
-    applies_to:
-      generation: [E28]
-      years: ""
-      models: ["533i", "535i", "535is"]
-      engines: [M30]
-    procedure_tags: [oil_service]
-    tier: community
-    trust_rationale: The title names the E28 and the M30 533i, 535i, and 535is. The channel is a small specialist rather than FCP Euro or Pelican. No text torque was captured from the video.
-    verified_at: "2026-11-25"
+- id: bmw.5.e28.video.e28-m30-oil
+  title: How to Change the Oil and Filter in an E28 BMW M30 533i 535i 535is
+  url: https://www.youtube.com/watch?v=8aLSbbrgWxs
+  channel: BIMMER ZEIT
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: The title names the E28 and the M30 533i, 535i, and 535is. The channel is a small specialist
+    rather than FCP Euro or Pelican. No text torque was captured from the video.
+  procedure_tags:
+  - oil_service
+  summary: The title names the E28 and the M30 533i, 535i, and 535is. The channel is a small specialist
+    rather than FCP Euro or Pelican. No text torque was captured from the video.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 563
+  applies_to:
+    chassis_codes:
+    - E28
+    engines:
+    - M30
+    notes: 'Models named on the page: 533i, 535i, 535is.'
+notes: Titles and channels were checked with YouTube oEmbed. duration_seconds is the watch-page length
+  captured with the title, which oEmbed does not return.

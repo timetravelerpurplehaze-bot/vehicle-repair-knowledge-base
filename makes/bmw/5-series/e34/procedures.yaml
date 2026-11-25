@@ -1,22 +1,29 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: e34
 procedures:
-  - id: e34-service-manual
-    name: Use the Bentley E34 manual for torque-critical work
-    system: general
-    difficulty: advanced
-    est_time: not stated
-    tools: []
-    torque_specs: []
-    steps_summary: >-
-      The Bentley E34 service manual product page says the book contains
-      timing-chain setup and factory tightening torques for the 525i (M20, M50,
-      M50TU), 530i and 540i (M60), and 535i (M30), including Touring. Those
-      numbers are not printed on the sales page, so this catalog does not repeat
-      them. Haynes covers only the early SOHC petrol cars through 1991 and
-      excludes the V8. Identify the engine before opening either book.
-    source_ids: [e34-bentley, e34-haynes-81-91]
-    video_ids: []
-    applies_to:
-      generation: [E34]
-      years: "1989-1995"
-      models: ["525i", "530i", "535i", "540i"]
-      engines: [M20, M50, M50TU, M30, M60]
+- id: bmw.5.e34.procedure.e34-service-manual
+  name: Use the Bentley E34 manual for torque-critical work
+  summary: The Bentley E34 service manual product page says the book contains timing-chain setup and factory
+    tightening torques for the 525i (M20, M50, M50TU), 530i and 540i (M60), and 535i (M30), including
+    Touring. Those numbers are not printed on the sales page, so this catalog does not repeat them. Haynes
+    covers only the early SOHC petrol cars through 1991 and excludes the V8. Identify the engine before
+    opening either book.
+  difficulty: difficult
+  tools: []
+  source_ids:
+  - bmw.5.e34.source.e34-bentley
+  - bmw.5.e34.source.e34-haynes-81-91
+  applies_to:
+    chassis_codes:
+    - E34
+    engines:
+    - M20
+    - M50
+    - M50TU
+    - M30
+    - M60
+    year_from: 1989
+    year_to: 1995
+    notes: 'Models named on the page: 525i, 530i, 535i, 540i.'

@@ -1,0 +1,345 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: g30
+warning_lights:
+- id: bmw.5.g30.light.g30-parking-brake-set
+  name: Parking brake set
+  symbol_description: The control is called the (P) switch. The lamp shape is not described.
+  colors:
+  - red
+  category: warning
+  meaning: With the car stationary, a red cluster indicator means the parking brake is set.
+  severity: informational
+  can_drive: true
+  recommended_action: Release it in drive-ready state with the brake pedal pressed, or drive off so it
+    releases. This is normal engagement, not a fault.
+  source_ids:
+  - bmw.5.g30.source.g30-faq-parking-brake
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.g30-parking-brake-fault
+  name: Parking brake malfunction
+  symbol_description: not described
+  colors:
+  - unspecified
+  category: warning
+  meaning: A Check Control message means the parking brake has failed or malfunctioned.
+  severity: stop_safely
+  can_drive: false
+  recommended_action: The FAQ says to secure the vehicle before getting out, for example with a wheel
+    chock, and have the system checked.
+  source_ids:
+  - bmw.5.g30.source.g30-faq-parking-brake
+  can_drive_notes: The cited source treats this as a stop or secure-the-car condition.
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.g30-xdrive-ccm
+  name: All-wheel drive system
+  symbol_description: not described
+  colors:
+  - unspecified
+  category: warning
+  meaning: The quoted message says driving can continue. xDrive actuator messages have failed and steering
+    may feel heavy. The bulletin also says the DSC light and the service-engine light may be on, without
+    describing those icons.
+  severity: service_soon
+  can_drive: true
+  recommended_action: Have the transfer-case control unit diagnosed. This bulletin’s correction is to
+    replace that module. It covers xDrive cars through 27 July 2018, including the G30. It does not cover
+    the F10.
+  source_ids:
+  - bmw.5.g30.source.g30-nhtsa-xdrive
+  applies_to:
+    chassis_codes:
+    - G30
+    year_from: 2018
+- id: bmw.5.g30.light.g30-high-beam-assistant
+  name: High-beam Assistant
+  symbol_description: not described
+  colors:
+  - unspecified
+  category: warning
+  meaning: Check Control 311 is created when ride height is more than 6 percent away from the value coded
+    in the camera.
+  severity: service_soon
+  can_drive: true
+  recommended_action: Have the camera calibration checked. The bulletin says the camera may need about
+    65 miles to adapt after programming. The G30 sedan is in the KAFAS04 list.
+  source_ids:
+  - bmw.5.g30.source.g30-nhtsa-hba
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.g30-530e-powertrain
+  name: Powertrain malfunction
+  symbol_description: not described
+  colors:
+  - unspecified
+  category: warning
+  meaning: On the early 530e iPerformance the bulletin ties that message to high-voltage insulation resistance
+    below the warning threshold.
+  severity: service_soon
+  can_drive: true
+  recommended_action: Have the high-voltage insulation fault located. The stated cause is moisture at
+    the electric-heater plug or high-voltage cable. The bulletin does not say to abandon the car at the
+    roadside.
+  source_ids:
+  - bmw.5.g30.source.g30-nhtsa-530e
+  applies_to:
+    chassis_codes:
+    - G30
+    year_from: 2017
+    notes: 'Models named on the page: 530e.'
+- id: bmw.5.g30.light.g30-530e-hv-recall
+  name: HV battery or drivetrain malfunction
+  symbol_description: not described
+  colors:
+  - unspecified
+  category: warning
+  meaning: During the battery defect in recall 20V-601, that message may appear and the car may enter
+    failsafe mode.
+  severity: stop_safely
+  can_drive: false
+  recommended_action: The owner letter says to pull over, shut the power off, get everyone out, and not
+    keep driving. For this recall, do not charge the battery. It covers certain 2020–2021 530e cars, not
+    every 530e.
+  source_ids:
+  - bmw.5.g30.source.g30-recall-530e
+  can_drive_notes: The cited source treats this as a stop or secure-the-car condition.
+  applies_to:
+    chassis_codes:
+    - G30
+    year_from: 2020
+    year_to: 2021
+    notes: 'Models named on the page: 530e.'
+- id: bmw.5.g30.light.check-control
+  source_ids:
+  - bmw.5.g30.source.owners-2022
+  name: Check Control
+  symbol_description: Indicator or warning light plus text in the instrument cluster and, if fitted, the
+    Head-up Display.
+  colors:
+  - unspecified
+  category: check_control
+  meaning: The VI/21 sedan manual says Check Control monitors functions and reports faults. A chime may
+    sound and text may appear on the Control Display. Stored messages are opened from CAR, Vehicle status,
+    Check Control messages.
+  severity: informational
+  can_drive: true
+  recommended_action: Open the stored message if the lamp has already cleared. Some messages return after
+    about 8 seconds if they are permanent, and others hide after about 20 seconds.
+  applies_to:
+    chassis_codes:
+    - G30
+    year_from: 2021
+- id: bmw.5.g30.light.parking-brake
+  source_ids:
+  - bmw.5.g30.source.owners-2022
+  name: Parking brake
+  symbol_description: Parking-brake lamp in the red group.
+  colors:
+  - red
+  category: indicator
+  meaning: The parking brake is set.
+  severity: status
+  can_drive: false
+  recommended_action: Release the parking brake as described in the driver's guide before driving.
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.brake-system
+  source_ids:
+  - bmw.5.g30.source.owners-2022
+  name: Brake system
+  symbol_description: Brake-system lamp in the red group.
+  colors:
+  - red
+  category: warning
+  meaning: The brake system is impaired. The manual says to continue driving moderately and have the car
+    checked immediately.
+  severity: drive_with_caution
+  can_drive: true
+  can_drive_notes: Continued moderate driving is what the manual allows. Stopping ability may be reduced.
+  recommended_action: Drive moderately to a qualified shop the same day.
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.drive-power
+  source_ids:
+  - bmw.5.g30.source.owners-2022
+  name: Drive power, hot drivetrain
+  symbol_description: Drive-power lamp in the red group.
+  colors:
+  - red
+  category: warning
+  meaning: Drive power is reduced because the drivetrain is overheated. The manual points to the power
+    gauge for more detail.
+  severity: drive_with_caution
+  can_drive: true
+  can_drive_notes: Power is already reduced. Keep driving gently enough for the drivetrain to cool rather
+    than demanding full acceleration.
+  recommended_action: Reduce load until the message clears. If it returns at once, have the drivetrain
+    checked.
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.abs
+  source_ids:
+  - bmw.5.g30.source.owners-2022
+  name: Antilock braking system
+  symbol_description: ABS lamp in the yellow group.
+  colors:
+  - yellow
+  category: warning
+  meaning: The brake assistant may not activate. Avoid abrupt braking and allow a longer stopping distance.
+  severity: service_immediately
+  can_drive: true
+  recommended_action: Have ABS checked immediately by a qualified shop.
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.dsc
+  source_ids:
+  - bmw.5.g30.source.owners-2022
+  name: DSC Dynamic Stability Control
+  symbol_description: DSC lamp in the yellow group, flashing or steady.
+  colors:
+  - yellow
+  category: warning
+  meaning: Flashing means DSC is controlling drive and braking forces and the car is being stabilized.
+    A steady light means DSC has malfunctioned.
+  severity: service_immediately
+  can_drive: true
+  recommended_action: Reduce speed while it flashes. Have a steady light checked immediately.
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.ftm
+  source_ids:
+  - bmw.5.g30.source.owners-2022
+  name: Flat Tire Monitor
+  symbol_description: Flat Tire Monitor lamp in the yellow group.
+  colors:
+  - yellow
+  category: warning
+  meaning: The monitor signals a tire-pressure loss.
+  severity: drive_with_caution
+  can_drive: true
+  can_drive_notes: Reduce speed and stop cautiously. Avoid sudden braking and steering.
+  recommended_action: Stop and inspect the tires before continuing.
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.tpm
+  source_ids:
+  - bmw.5.g30.source.owners-2022
+  name: Tire pressure monitor
+  symbol_description: Tire-pressure lamp in the yellow group. Steady and flashing-then-steady are both
+    described.
+  colors:
+  - yellow
+  category: warning
+  meaning: A steady light means low pressure or a flat tire; follow the Check Control text. A light that
+    flashes and then stays on means a loss cannot be detected, from radio interference, a failed reset,
+    a wheel without electronics, or a malfunction.
+  severity: drive_with_caution
+  can_drive: true
+  recommended_action: Correct the pressures or have a wheel without a sensor checked. Reset the monitor
+    only after the pressures are right.
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.steering
+  source_ids:
+  - bmw.5.g30.source.owners-2022
+  name: Steering system
+  symbol_description: Steering lamp in the yellow group.
+  colors:
+  - yellow
+  category: warning
+  meaning: The steering system may not be working.
+  severity: service_immediately
+  can_drive: true
+  recommended_action: Have the steering system checked.
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.emissions
+  source_ids:
+  - bmw.5.g30.source.owners-2022
+  name: Emissions
+  symbol_description: Emissions lamp in the yellow group. Steady and flashing are different states.
+  colors:
+  - yellow
+  category: warning
+  meaning: A steady light means emissions are deteriorating and the car should be checked as soon as possible.
+    Flashing under some conditions means excessive misfiring. The manual says that can damage the catalytic
+    converter.
+  severity: service_immediately
+  can_drive: true
+  can_drive_notes: A flashing misfire light is a reason to reduce speed and have the car checked immediately,
+    not to keep driving hard.
+  recommended_action: Reduce speed if the lamp is flashing and have the engine checked before the catalyst
+    is damaged.
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.lane-departure
+  source_ids:
+  - bmw.5.g30.source.owners-2022
+  name: Lane departure warning
+  symbol_description: Lane-departure lamp in the green group.
+  colors:
+  - green
+  category: driver_assistance
+  meaning: The system is activated and warnings can be issued.
+  severity: status
+  can_drive: true
+  recommended_action: No repair is indicated by the system-on light.
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.high-beam-assistant
+  source_ids:
+  - bmw.5.g30.source.owners-2022
+  name: Automatic High Beam Assistant
+  symbol_description: Automatic High Beam Assistant lamp in the green group.
+  colors:
+  - green
+  category: driver_assistance
+  meaning: The assistant is switched on. High beams turn on and off automatically with traffic.
+  severity: status
+  can_drive: true
+  recommended_action: No repair is indicated. Switch the assistant off if automatic high beams are not
+    wanted.
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.light.steering-assistant
+  source_ids:
+  - bmw.5.g30.source.owners-2022
+  name: Steering and Lane Control Assistant
+  symbol_description: Steering Assistant lamp. The manual uses a steady light for support being active
+    and a flashing light with a chime when the system is about to switch off.
+  colors:
+  - green
+  - yellow
+  category: driver_assistance
+  meaning: A steady indicator means the system is helping keep the car in the lane. A flashing light,
+    which the manual places with the yellow lights and which may include a chime, means an interruption
+    is imminent or a lane marking was driven over.
+  severity: informational
+  can_drive: true
+  can_drive_notes: Take the steering back when the lamp flashes. That is the system handing control back,
+    not by itself a parts failure.
+  recommended_action: Put your hands on the wheel and steer. Have the camera or system checked only if
+    the assistant will not turn on when the road markings are clear.
+  applies_to:
+    chassis_codes:
+    - G30
+notes: Lamp entries added from the generation's US owner's manual are paraphrases of that book's displays
+  chapter. Earlier bulletin and FAQ entries remain. Generic BMW lamps that the manual also prints are
+  included here when the book is this generation's own manual.

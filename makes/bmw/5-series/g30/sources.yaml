@@ -1,0 +1,386 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: g30
+sources:
+- id: bmw.5.g30.source.g30-welt-2017
+  title: The new BMW 5 Series at BMW Welt
+  url: https://www.press.bmwgroup.com/global/article/attachment/T0267886EN/378428
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: 14 February 2017 media note. Seventh-generation sedan, worldwide launch February 2017. Does
+    not print G30.
+  license:
+    status: official_public
+    note: 14 February 2017 media note. Seventh-generation sedan, worldwide launch February 2017. Does
+      not print G30.
+  applies_to:
+    chassis_codes:
+    - G30
+    year_from: 2017
+- id: bmw.5.g30.source.g30-specs-2017
+  title: Technical Specifications of the new BMW 5 Series Sedan, valid from 07/2017
+  url: https://www.press.bmwgroup.com/global/article/detail/T0270585EN/technical-specifications-of-the-new-bmw-5-series-sedan-bmw-520i-bmw-525d-bmw-540d-xdrive-valid-from-07/2017
+  source_type: specification
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: English specification PDFs for 520i, 525d, and 540d xDrive. The path contains a slash before
+    2017. Confirm it still resolves.
+  license:
+    status: official_public
+    note: English specification PDFs for 520i, 525d, and 540d xDrive. The path contains a slash before
+      2017. Confirm it still resolves.
+  applies_to:
+    chassis_codes:
+    - G30
+    year_from: 2017
+    notes: 'Models named on the page: 520i, 525d, 540d.'
+- id: bmw.5.g30.source.g30-m550i
+  title: The new BMW M550i xDrive
+  url: https://www.press.bmwgroup.com/global/article/detail/T0266627EN/the-new-bmw-m550i-xdrive-new-bmw-m-performance-automobile-sets-the-pace-in-its-segment
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Launch figures for the M550i xDrive. Does not print G30 or the N63 code.
+  license:
+    status: official_public
+    note: Launch figures for the M550i xDrive. Does not print G30 or the N63 code.
+  applies_to:
+    chassis_codes:
+    - G30
+    engines:
+    - N63
+    year_from: 2017
+    notes: 'Models named on the page: M550i.'
+- id: bmw.5.g30.source.g30-m5-2017
+  title: The new BMW M5 MotoGP Safety Car
+  url: https://www.press.bmwgroup.com/global/article/attachment/T0275408EN/397479
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW M
+  accessed: '2026-11-25'
+  language: en
+  summary: October 2017. 600 hp, M xDrive, eight-speed M Steptronic. Does not print F90.
+  license:
+    status: official_public
+    note: October 2017. 600 hp, M xDrive, eight-speed M Steptronic. Does not print F90.
+  applies_to:
+    chassis_codes:
+    - F90
+    engines:
+    - S63
+    year_from: 2017
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.g30.source.g30-m5-cs
+  title: 'BMW M Award in MotoGP: The new BMW M5 CS'
+  url: https://www.press.bmwgroup.com/global/article/detail/T0329994EN/bmw-m-award-in-motogp%E2%84%A2:-the-new-bmw-m5-cs-is-the-spectacular-winner%E2%80%99s-car-for-2021?language=en
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: 635 hp M5 CS. Chassis code not printed.
+  license:
+    status: official_public
+    note: 635 hp M5 CS. Chassis code not printed.
+  applies_to:
+    chassis_codes:
+    - F90
+    engines:
+    - S63
+    year_from: 2021
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.g30.source.g30-n63-guide
+  title: BMW N63 Engine Guide
+  url: https://ia-euro.com/pages/bmw-n63
+  source_type: specification
+  tier: specialist
+  publisher: IA Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Splits M550i xDrive N63TU2 and N63TU3 by build date. Shop comments are labeled as shop experience.
+  license:
+    status: public_webpage
+    note: Splits M550i xDrive N63TU2 and N63TU3 by build date. Shop comments are labeled as shop experience.
+  applies_to:
+    chassis_codes:
+    - G30
+    engines:
+    - N63TU2
+    - N63TU3
+    year_from: 2017
+    year_to: 2019
+    notes: 'Models named on the page: M550i.'
+- id: bmw.5.g30.source.g30-fcp-b58-gasket
+  title: BMW Engine Oil Filter Housing Gasket Set 11428583896
+  url: https://www.fcpeuro.com/products/bmw-gasket-set-genuine-bmw-11428583896
+  source_type: parts_catalog
+  tier: specialist
+  publisher: FCP Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Fitment table is the source for B58B30M0 on the 540i and 540i xDrive, including the mild-hybrid
+    note from 2021.
+  license:
+    status: public_webpage
+    note: Fitment table is the source for B58B30M0 on the 540i and 540i xDrive, including the mild-hybrid
+      note from 2021.
+  applies_to:
+    chassis_codes:
+    - G30
+    engines:
+    - B58B30M0
+    year_from: 2017
+    year_to: 2023
+    notes: 'Models named on the page: 540i.'
+- id: bmw.5.g30.source.g30-fcp-b58-housing
+  title: BMW B58 Engine Oil Filter Housing Replacement Kit
+  url: https://www.fcpeuro.com/products/bmw-b58-engine-oil-filter-housing-replacement-kit-11428583895kt3
+  source_type: parts_catalog
+  tier: specialist
+  publisher: FCP Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Describes the plastic housing failure modes and the parts that come off for the job. Automatic-transmission
+    kit.
+  license:
+    status: copyrighted_metadata_only
+    note: Describes the plastic housing failure modes and the parts that come off for the job. Automatic-transmission
+      kit.
+  applies_to:
+    chassis_codes:
+    - G30
+    engines:
+    - B58
+    notes: 'Models named on the page: 540i.'
+- id: bmw.5.g30.source.g30-fcp-b58-engine
+  title: BMW B58 Engine
+  url: https://www.fcpeuro.com/BMW-parts/b58-engine/
+  source_type: web_article
+  tier: specialist
+  publisher: FCP Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Engine-family page. Oil-filter housing symptoms apply to B48 and B58. It does not by itself
+    prove a G30 uses a B48.
+  license:
+    status: public_webpage
+    note: Engine-family page. Oil-filter housing symptoms apply to B48 and B58. It does not by itself
+      prove a G30 uses a B48.
+  applies_to:
+    chassis_codes:
+    - G30
+    engines:
+    - B58
+    - B48
+- id: bmw.5.g30.source.g30-realoem-530i
+  title: BMW 5 Series G30 530i parts catalog
+  url: https://www.realoem.com/bmw/enUS/partgrp?id=JA53-USA---G30-BMW-530i
+  source_type: parts_catalog
+  tier: specialist
+  publisher: RealOEM
+  accessed: '2026-11-25'
+  language: en
+  summary: US sedan sample. Engine field is B46.
+  license:
+    status: public_webpage
+    note: US sedan sample. Engine field is B46.
+  applies_to:
+    chassis_codes:
+    - G30
+    engines:
+    - B46
+    notes: 'Models named on the page: 530i.'
+- id: bmw.5.g30.source.g30-nhtsa-lt-coolant
+  title: SIB 17 06 17, Coolant leak from low temperature cooling circuit (N63R)
+  url: https://static.nhtsa.gov/odi/tsbs/2020/MC-10174007-9999.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: G30 is in the model table. Dealer repair of the low-temperature radiators and charge-air coolers.
+  license:
+    status: official_public
+    note: G30 is in the model table. Dealer repair of the low-temperature radiators and charge-air coolers.
+  applies_to:
+    chassis_codes:
+    - G30
+    engines:
+    - N63
+- id: bmw.5.g30.source.g30-nhtsa-ht-coolant
+  title: SIB 11 19 18, N63R and N63M high-temperature coolant contamination
+  url: https://static.nhtsa.gov/odi/tsbs/2020/MC-10172488-9999.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: Delivery stop for oil in the high-temperature cooling system. G30 with N63R is listed.
+  license:
+    status: official_public
+    note: Delivery stop for oil in the high-temperature cooling system. G30 with N63R is listed.
+  applies_to:
+    chassis_codes:
+    - G30
+    engines:
+    - N63
+- id: bmw.5.g30.source.g30-nhtsa-xdrive
+  title: SIB B27 01 18, transfer-case control unit
+  url: https://static.nhtsa.gov/odi/tsbs/2018/MC-10149967-9999.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: Quotes the all-wheel-drive Check Control message. G30 is in the model list. F10 is not.
+  license:
+    status: official_public
+    note: Quotes the all-wheel-drive Check Control message. G30 is in the model list. F10 is not.
+  applies_to:
+    chassis_codes:
+    - G30
+    year_from: 2018
+- id: bmw.5.g30.source.g30-nhtsa-530e
+  title: SIB B61 01 18, high-voltage insulation on plug-in hybrids
+  url: https://static.nhtsa.gov/odi/tsbs/2018/MC-10136347-9999.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: Quotes the Powertrain malfunction Check Control message for the 530e iPerformance.
+  license:
+    status: official_public
+    note: Quotes the Powertrain malfunction Check Control message for the 530e iPerformance.
+  applies_to:
+    chassis_codes:
+    - G30
+    year_from: 2017
+    notes: 'Models named on the page: 530e.'
+- id: bmw.5.g30.source.g30-recall-530e
+  title: BMW owner letter, recall 20V-601
+  url: https://static.nhtsa.gov/odi/rcl/2020/RCONL-20V601-0998.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: Certain 2020–2021 530e cars only. High-voltage battery message and the instruction to stop
+    driving.
+  license:
+    status: official_public
+    note: Certain 2020–2021 530e cars only. High-voltage battery message and the instruction to stop driving.
+  applies_to:
+    chassis_codes:
+    - G30
+    year_from: 2020
+    year_to: 2021
+    notes: 'Models named on the page: 530e.'
+- id: bmw.5.g30.source.g30-nhtsa-hba
+  title: SIB 66 08 23, High-beam Assistant Check Control 311
+  url: https://static.nhtsa.gov/odi/tsbs/2023/MC-10236236-9999.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: Camera ride-height calibration. G30 is in the KAFAS04 model list.
+  license:
+    status: official_public
+    note: Camera ride-height calibration. G30 is in the KAFAS04 model list.
+  applies_to:
+    chassis_codes:
+    - G30
+- id: bmw.5.g30.source.g30-faq-parking-brake
+  title: How do I use the parking brake in my BMW with BMW Operating System 7 and newer?
+  url: https://faq.bmwusa.com/s/article/FAQ-How-do-I-use-the-parking-brake-in-my-BMW-with-BMW-Operating-System-7-and-newer-VTBEq?language=en_US
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW of North America
+  accessed: '2026-11-25'
+  language: en
+  summary: Operating System 7 and newer. Applies to equipped G30 cars. Not the E60 mechanical lever.
+  license:
+    status: official_public
+    note: Operating System 7 and newer. Applies to equipped G30 cars. Not the E60 mechanical lever.
+  applies_to:
+    chassis_codes:
+    - G30
+    - G60
+- id: bmw.5.g30.source.g30-owners-manual-portal
+  title: BMW Owner's Manuals
+  url: https://www.bmwusa.com/owners-manuals.html
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW of North America
+  accessed: '2026-11-25'
+  language: en
+  summary: VIN lookup. Select model years only.
+  license:
+    status: subscription
+    note: VIN lookup. Select model years only.
+  applies_to:
+    chassis_codes:
+    - G30
+    - G31
+    year_from: 2017
+    year_to: 2023
+- id: bmw.5.g30.source.g30-drivers-guide
+  title: What is the BMW Driver's Guide app?
+  url: https://faq.bmwusa.com/s/article/Apps-smartphone-BMW-Drivers-Guide-app-Description-T7yvX?language=en_US
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW of North America
+  accessed: '2026-11-25'
+  language: en
+  summary: Official app. Indicator and warning lights are in the app after a VIN download. The FAQ does
+    not list the icons.
+  license:
+    status: official_public
+    note: Official app. Indicator and warning lights are in the app after a VIN download. The FAQ does
+      not list the icons.
+  applies_to:
+    chassis_codes:
+    - G30
+    - G60
+- id: bmw.5.g30.source.g30-bimmerforums
+  title: 'Forum: 5 Series (E28, E34, E39, E60, E61, F10, G30)'
+  url: https://www.bimmerforums.com/forum/forumdisplay.php?31-5-Series-(E28-E34-E39-E60-E61-F10-G30)
+  source_type: forum_thread
+  tier: community
+  publisher: Bimmerforums
+  accessed: '2026-11-25'
+  language: en
+  summary: Forum index labels G30 as 2017+. g30.bimmerpost.com returned 403 during research.
+  license:
+    status: public_webpage
+    note: Forum index labels G30 as 2017+. g30.bimmerpost.com returned 403 during research.
+  applies_to:
+    chassis_codes:
+    - G30
+    year_from: 2017
+- id: bmw.5.g30.source.owners-2022
+  title: BMW 5 Series sedan owner's manual, online edition 01405A37F46
+  url: https://www.carmanualdb.com/files/BMW%205%20Series%202022%20%28G30%29%20Owners%20Manual.pdf
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW AG, copy hosted by CarManualDB
+  accessed: '2026-11-25'
+  language: en
+  summary: US English 5 Series sedan owner's manual, online edition VI/21, part number 01405A37F46. The
+    displays chapter lists indicator and warning lights under red, yellow, green, blue, and gray headings.
+  license:
+    status: third_party_host
+    note: BMW AG owner's manual hosted by a third party. This catalog paraphrases lamp meanings and does
+      not copy the manual.
+  applies_to:
+    chassis_codes:
+    - G30

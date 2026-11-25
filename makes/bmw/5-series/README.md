@@ -1,52 +1,21 @@
 # BMW 5 Series data catalog
 
-Curated links and metadata for a vision and voice repair guide. This tree does not copy workshop-manual text, wiring diagrams, or video files. Each generation folder is self-contained so it can be read without the shared BMW files.
+Curated links and metadata for a vision and voice repair guide. This tree does not copy workshop-manual text, wiring diagrams, or video files.
 
-The parallel 3 Series catalog owns `README` at the repo root, `schema/`, `scripts/`, `makes/bmw/common/`, and CI. This directory stays inside `makes/bmw/5-series/` so the two branches can merge.
+Records follow catalog schema `1.0.0` from the 3 Series branch (`schema/` and `scripts/validate_catalog.py`). Those shared files are not modified here. Folder names are a single chassis code because `generation_code` must match the folder and may not contain a hyphen. The other chassis codes for that generation stay in `chassis_codes`.
 
-## Layout
+| Folder | Chassis covered |
+| --- | --- |
+| `e12/` | E12 |
+| `e28/` | E28, including the first M5 |
+| `e34/` | E34 sedan and Touring, including both M5 engines |
+| `e39/` | E39 sedan and Touring, including the S62 M5 |
+| `e60/` | E60 sedan and E61 Touring, including the S85 M5 |
+| `f10/` | F10 sedan, F11 Touring, F07 Gran Turismo. F18 was not printed on a page used here |
+| `g30/` | G30 sedan and the F90 M5. G31 and G38 were not printed on the pages used for facts |
+| `g60/` | Eighth-generation sedan and Touring, i5, and the G90/G99 plug-in-hybrid M5 |
 
-| Folder | Chassis | What the opened pages support |
-| --- | --- | --- |
-| `e12/` | E12 | First 5 Series sedan, 06/1972–07/1981 |
-| `e28/` | E28 | Sedan only, 04/1981–12/1987, including the first M5 |
-| `e34/` | E34 | Sedan and the first Touring, 11/1987–06/1996, including both M5 engines |
-| `e39/` | E39 | Sedan and Touring, 04/1995–05/2004, including the S62 M5 |
-| `e60-e61/` | E60 sedan, E61 Touring | Fifth generation, 2003–2010, including the S85 M5 |
-| `f10-f11-f07-f18/` | F10 sedan, F11 Touring, F07 Gran Turismo, F18 | Sixth generation. F18 was not printed on any page opened here |
-| `g30-g31-g38/` | G30 sedan, G31 Touring, G38, F90 M5 | Seventh generation, market launch February 2017. G31 and G38 were not printed on the pages used for facts. F90 is printed by ECS Tuning and by a Kies Motorsports title |
-| `g60-g61-g90/` | G60, G61, G90 M5, G99 M5 Touring | Eighth generation, launch October 2023, plus the plug-in-hybrid M5. G60 and G61 were not printed on the English pages. G90 and G99 are printed on the Italy price list |
-
-M5 variants sit inside the generation that spawned them. They are not separate folders.
-
-## Field conventions
-
-`generation.yaml` is one mapping: `chassis_codes`, `name`, `years`, `body_styles`, `model_variants`, `engine_codes`, `transmissions`, `xdrive`, `market_notes`.
-
-The other files are mappings whose main key is a list:
-
-- `sources.yaml` → `sources`
-- `videos.yaml` → `videos`
-- `warning_lights.yaml` → `warning_lights`
-- `procedures.yaml` → `procedures`
-
-Source fields are `id`, `title`, `url`, `publisher`, `type`, `applies_to`, `tier`, `access`, `license_note`, `verified_at`.
-
-`type` is one of `owner_manual`, `press_kit`, `technical_training`, `wiring`, `parts_catalog`, `repair_manual`, `diy_writeup`, `forum`, `spec_sheet`.
-
-`tier` is one of `oem`, `professional_publisher`, `specialist`, `community`.
-
-`access` is one of `free`, `paid`, `registration`.
-
-`applies_to` always has `generation`, `years`, `models`, and `engines`. Empty lists mean the page did not name that dimension.
-
-Video fields add `channel`, `duration`, `procedure_tags`, and `trust_rationale`. Duration is the clock time captured from the watch page. YouTube oEmbed confirms the title and channel and does not return duration.
-
-Warning-light `severity` is `stop_now`, `service_soon`, or `info`. Only 5 Series messages, or messages whose bulletin names a 5 Series chassis, are stored here. Generic oil, battery, ABS, and airbag lamps belong in `makes/bmw/common/`.
-
-Procedure `torque_specs` entries are public figures with a `source_id` in the same folder. If a page did not print a torque, the list is empty.
-
-`verified_at` is 2026-11-25.
+`scripts/validate_catalog.py` reported: validated 40 files, 272 records, after the field rewrite.
 
 ## Counts
 
@@ -56,33 +25,27 @@ Procedure `torque_specs` entries are public figures with a `source_id` in the sa
 | e28 | 7 | 1 | 0 | 1 |
 | e34 | 8 | 1 | 0 | 1 |
 | e39 | 17 | 13 | 0 | 7 |
-| e60-e61 | 18 | 5 | 2 | 8 |
-| f10-f11-f07-f18 | 20 | 11 | 0 | 9 |
-| g30-g31-g38 | 20 | 7 | 6 | 5 |
-| g60-g61-g90 | 19 | 0 | 7 | 4 |
-| **Total** | **113** | **38** | **15** | **35** |
+| e60 | 19 | 18 | 8 | 8 |
+| f10 | 21 | 18 | 11 | 9 |
+| g30 | 21 | 17 | 19 | 5 |
+| g60 | 19 | 0 | 7 | 4 |
+| **Total** | **116** | **68** | **45** | **35** |
 
-## How the links were checked
+E60 has 18 videos, all from FCP Euro, ShopLifeTV, or E39Source. F10 has 18 videos, 17 from FCP Euro, ECS Tuning, or Kies Motorsports, plus one community F11 air-suspension film. G30 has 17 videos, 15 from FCP Euro, ECS Tuning, or Kies Motorsports, plus two community cabin-filter and oil films. Titles and channels were checked with YouTube oEmbed on 2026-11-25. No G60 or i5 repair video from those channels was found.
 
-Every URL was requested on 2026-11-25. PressClub, BMW Group Classic, Bentley, Haynes, FCP Euro, NHTSA, BMW USA FAQ, BMW TIS, and YouTube oEmbed returned HTTP 200 from this environment. All 38 video titles and channel names match YouTube oEmbed.
+Warning lights for E60, F10, and G30 now include paraphrases from the US owner's manuals hosted at CarManualDB:
 
-Pelican Parts, RealOEM, Bimmerforums, and one ECS Tuning product page return HTTP 403 to this datacenter address. Those same URLs returned the article or catalog body through a normal browser fetch the same day, so they stay in the catalog. Treat a later 403 from a script as a block, and confirm in a browser before deleting the row.
+- E60: online edition part `01 41 2 600 721` (08/08), 528i, 535i, 550i, and xDrive.
+- F10: 2016 sedan online edition part `01 40 2 972 586` (VI/16).
+- G30: sedan online edition part `01405A37F46` (VI/21).
 
-## Depth and gaps
+E60 also keeps the earlier Pelican CBS and parking-brake notes. G30 also keeps the NHTSA Check Control bulletins.
 
-E39, E60/E61, F10/F07, and G30 are the deep folders: official dates where a page states them, Bentley or Haynes product pages, RealOEM samples, NHTSA bulletins, and specialist DIYs with the torques those DIYs actually print.
+## Gaps
 
-Thin on purpose, because the opened public record is thin:
-
-- E12 has no engine codes, no gearbox list, no repair procedure, and no trustworthy repair video from the channels searched.
-- E28 and E34 have Bentley and Haynes product pages. The sales pages do not print torques, so the procedure entries point at the books instead of inventing numbers.
-- E39 has no generation-specific Check Control sentence on a legitimate page that was opened. Cooling-system, window-regulator, and oil procedures are covered. Rear subframe and trailing-arm bushings were not found as a cited article.
-- E60 Active Steering, Dynamic Drive, and SMG are described in BMW history as systems. No public page that was opened describes their fault icons. The parking-brake entry is the mechanical lever.
-- F11 and F07 air suspension has one community video and no factory procedure page. F18 long-wheelbase content was not found.
-- G31 Touring specifications and G38 long-wheelbase content were not established from a page used here.
-- G60, i5, and G90/G99 have press specifications, charging and parking-brake owner FAQs, and NHTSA bulletins. No FCP Euro, Pelican, or specialist repair video for those cars was found. The engine code S68 is not printed on the M5 pages, so it is not listed.
-- Free wiring diagrams were not catalogued. Bentley’s E39 and E60 books advertise a wiring section. The official system is BMW TIS / ISTA / AIR (`bmwtechinfo.bmwgroup.com` and `aos.bmwgroup.com`).
-- `f10.5post.com`, `e60.5post.com`, and `g30.bimmerpost.com` did not return a readable page. Bimmerforums is the forum index that did.
-- Internet Archive copies of BMW training books were not linked. They are third-party uploads of copyrighted training material. Use TIS.
-
-Facts in `generation.yaml` are limited to what a cited page states. Where a chassis code is missing from the press release, the note says so.
+- E12 still has no engine codes, torques, or repair video on the pages opened.
+- E39 still has no generation-specific Check Control list. A 5 Series manual of that era was not opened for lamps.
+- F18, G31, and G38 are not documented from a page that prints those codes.
+- G60 and i5 have press specifications, charging and parking-brake FAQs, and NHTSA bulletins, and no specialist repair video.
+- S68 is still not printed on the M5 pages that were opened.
+- No free wiring diagrams. Official wiring remains BMW TIS/ISTA/AIR.

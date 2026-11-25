@@ -1,0 +1,379 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: f10
+videos:
+- id: bmw.5.f10.video.f10-n63-oil
+  title: BMW 5-Series Engine Oil & Filter Replacement DIY (2011-2018 BMW F10 550i, F06, F12, F13 650i,
+    N63TU)
+  url: https://www.youtube.com/watch?v=6gMe5Hsqmn4
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro oil-and-filter DIY titled for the F10 550i N63TU. The 2018 end date in the
+    title runs past the F10 sedan’s usual end, so check the chassis.
+  procedure_tags:
+  - oil_service
+  summary: FCP Euro oil-and-filter DIY titled for the F10 550i N63TU. The 2018 end date in the title runs
+    past the F10 sedan’s usual end, so check the chassis.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 720
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N63TU
+    year_from: 2011
+    year_to: 2018
+    notes: 'Models named on the page: 550i.'
+- id: bmw.5.f10.video.f10-n55-oil
+  title: BMW Oil Change DIY | N55 Engine (135i, 335i, 535i)
+  url: https://www.youtube.com/watch?v=P0a1IF4jHFg
+  channel: ECS Tuning
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ECS Tuning N55 oil change. The title includes the 535i and does not print F10. FCP’s
+    N55 guide is the written source that names F10/F11/F07.
+  procedure_tags:
+  - oil_service
+  summary: ECS Tuning N55 oil change. The title includes the 535i and does not print F10. FCP’s N55 guide
+    is the written source that names F10/F11/F07.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 357
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N55
+    notes: 'Models named on the page: 535i.'
+- id: bmw.5.f10.video.f10-front-brakes
+  title: BMW 550i Front Brake Pad & Rotor Replacement DIY (2011-2016 BMW F10 550i, F12 650i, Gran Coupe)
+  url: https://www.youtube.com/watch?v=F44eUe_8jTE
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro front pad and rotor DIY titled for the F10 550i.
+  procedure_tags:
+  - brakes
+  summary: FCP Euro front pad and rotor DIY titled for the F10 550i.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 1400
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N63
+    year_from: 2011
+    year_to: 2016
+    notes: 'Models named on the page: 550i.'
+- id: bmw.5.f10.video.f10-rear-brakes
+  title: BMW 5-Series Rear Brake Pad & Rotor Replacement DIY (2011-2018 BMW F10 550i, F06, F12, F13 650i)
+  url: https://www.youtube.com/watch?v=M5e_po2mx7g
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro rear brake DIY on the same F10 550i family as the front-brake film.
+  procedure_tags:
+  - brakes
+  summary: FCP Euro rear brake DIY on the same F10 550i family as the front-brake film.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 1001
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N63
+    year_from: 2011
+    year_to: 2018
+    notes: 'Models named on the page: 550i.'
+- id: bmw.5.f10.video.f10-coils
+  title: F10 BMW 550i Ignition Coil & Spark Plug Replacement DIY (2011-2016 BMW F10 550i, M5)
+  url: https://www.youtube.com/watch?v=PyBfiOztX1c
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro coil and plug film that names the F10 550i and the M5. The two engines are
+    not identical, so the title’s M5 claim needs a parts check.
+  procedure_tags:
+  - spark_plugs
+  - ignition_coils
+  summary: FCP Euro coil and plug film that names the F10 550i and the M5. The two engines are not identical,
+    so the title’s M5 claim needs a parts check.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 779
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N63
+    - S63
+    year_from: 2011
+    year_to: 2016
+    notes: 'Models named on the page: 550i, M5.'
+- id: bmw.5.f10.video.f10-cabin
+  title: BMW 535i Cabin Air Filter Replacement DIY (2010-2016 BMW F10 5-Series 535i, 550i, M5)
+  url: https://www.youtube.com/watch?v=xZ6Nx3g_aY0
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro cabin-filter DIY that names the F10 535i, 550i, and M5.
+  procedure_tags:
+  - cabin_filter
+  summary: FCP Euro cabin-filter DIY that names the F10 535i, 550i, and M5.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 521
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2010
+    year_to: 2016
+    notes: 'Models named on the page: 535i, 550i, M5.'
+- id: bmw.5.f10.video.f10-n55-vcg
+  title: Replace a BMW Valve Cover Gasket | N55 Engine  - 335i/435i/535i/x1/x3/x5/x6 + more | DIY ECS
+    Tuning
+  url: https://www.youtube.com/watch?v=vaSh88bV5CA
+  channel: ECS Tuning
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: ECS Tuning N55 valve-cover gasket DIY. The title lists the 535i and does not print F10.
+  procedure_tags:
+  - valve_cover_gasket
+  summary: ECS Tuning N55 valve-cover gasket DIY. The title lists the 535i and does not print F10.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 2138
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N55
+    notes: 'Models named on the page: 535i.'
+- id: bmw.5.f10.video.f10-n20-valvetronic
+  title: BMW N20 Valvetronic Actuator Replacement DIY (2012-2018 BMW F30 328i, F10 528i)
+  url: https://www.youtube.com/watch?v=CeiAcquJNiA
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro Valvetronic actuator replacement that names the F10 528i. The tag vanos is
+    the related cam-timing system, not a claim that the actuator is a VANOS solenoid.
+  procedure_tags:
+  - valvetronic
+  - vanos
+  summary: FCP Euro Valvetronic actuator replacement that names the F10 528i. The tag vanos is the related
+    cam-timing system, not a claim that the actuator is a VANOS solenoid.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 3629
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N20
+    year_from: 2012
+    year_to: 2018
+    notes: 'Models named on the page: 528i, 328i.'
+- id: bmw.5.f10.video.f11-air-suspension
+  title: How To Change Air Suspension Under 1 Hour On BMW F11 [DIY]
+  url: https://www.youtube.com/watch?v=ng05xcdweAo
+  channel: MiroGT
+  accessed: '2026-11-25'
+  tier: community
+  tier_rationale: The title is an F11 air-suspension replacement and claims under one hour. The channel
+    is not FCP Euro, Pelican, or ECS. No factory procedure was found to check it against. The F07 is not
+    in the title.
+  procedure_tags:
+  - air_suspension
+  summary: The title is an F11 air-suspension replacement and claims under one hour. The channel is not
+    FCP Euro, Pelican, or ECS. No factory procedure was found to check it against. The F07 is not in the
+    title.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 699
+  applies_to:
+    chassis_codes:
+    - F11
+- id: bmw.5.f10.video.f10-battery-registration
+  title: How to Change, Install, and REGISTER a BMW Battery with My Carly (BMW F30, F15, F25, and more!)
+  url: https://www.youtube.com/watch?v=6xncAmV_vEE
+  channel: Kies Motorsports
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Kies Motorsports shows BMW battery registration with My Carly. The cars in the title
+    are not 5 Series. The F10 uses the same registration idea, and the NHTSA bulletin names the ISTA test
+    plan. Do not copy the scan-tool clicks onto an F10 without confirming the menu.
+  procedure_tags:
+  - battery_registration
+  summary: Kies Motorsports shows BMW battery registration with My Carly. The cars in the title are not
+    5 Series. The F10 uses the same registration idea, and the NHTSA bulletin names the ISTA test plan.
+    Do not copy the scan-tool clicks onto an F10 without confirming the menu.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 666
+- id: bmw.5.f10.video.f10-service-reset
+  title: How To Reset A BMW Service Light Without An OBDII Scanner
+  url: https://www.youtube.com/watch?v=pTpXFt-yCII
+  channel: FCP Euro
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro service-light reset with no chassis in the title. Included only as a generic
+    CBS-reset reference. It may not match every F10 iDrive.
+  procedure_tags:
+  - cbs_reset
+  summary: FCP Euro service-light reset with no chassis in the title. Included only as a generic CBS-reset
+    reference. It may not match every F10 iDrive.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  duration_seconds: 281
+- id: bmw.5.f10.video.control-arms
+  title: BMW 550i Front Upper & Lower Control Arm Replacement DIY (2011-2019 BMW F10 535i, 535d, F12 650i)
+  url: https://www.youtube.com/watch?v=sfpMO2P8FJE
+  channel: FCP Euro
+  duration_seconds: 3219
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro DIY that names the F10 in the title.
+  procedure_tags:
+  - suspension
+  summary: FCP Euro front upper and lower control-arm replacement. The title includes the F10 535i and
+    535d as well as the 550i.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - F10
+- id: bmw.5.f10.video.n63-oil-early
+  title: BMW 550i Oil Change DIY (2011-2016 BMW F10, N63 V8 engine)
+  url: https://www.youtube.com/watch?v=CgKHhoP-R28
+  channel: FCP Euro
+  duration_seconds: 570
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro titles this film as the F10 N63 oil change for 2011-2016.
+  procedure_tags:
+  - oil-service
+  summary: FCP Euro oil change titled for the 2011-2016 F10 550i on the N63. A separate film covers the
+    later N63TU. Do not mix the two fills.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N63
+- id: bmw.5.f10.video.struts
+  title: BMW 535i Front Strut Replacement DIY (2011-2017 BMW F10 535i, 550i, 535d, xDrive)
+  url: https://www.youtube.com/watch?v=0JYjXvLY4bs
+  channel: FCP Euro
+  duration_seconds: 1339
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro DIY. The title lists the F10 models the strut job is shown for.
+  procedure_tags:
+  - suspension
+  summary: FCP Euro front strut replacement for F10 535i, 550i, and 535d, including xDrive in the title.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - F10
+- id: bmw.5.f10.video.wheel-hub
+  title: BMW 535i Front Wheel Hub Replacement DIY (2010-2016 BMW F10 535i, 550i, 528i, 535d)
+  url: https://www.youtube.com/watch?v=XpRbz5tG9tw
+  channel: FCP Euro
+  duration_seconds: 1254
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro DIY that names those F10 models in the title.
+  procedure_tags:
+  - wheel-bearing
+  summary: FCP Euro front wheel-hub replacement. The title includes the F10 535i, 550i, 528i, and 535d.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - F10
+- id: bmw.5.f10.video.n55-belt
+  title: BMW N55 Serpentine Belt System Replacement DIY (2010-2016 BMW F10 535i)
+  url: https://www.youtube.com/watch?v=JJslVepKk0E
+  channel: FCP Euro
+  duration_seconds: 1612
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro film. The title is specifically the F10 535i belt system.
+  procedure_tags:
+  - accessory-belt
+  summary: FCP Euro serpentine-belt system replacement titled for the 2010-2016 F10 535i, which is the
+    N55 car.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N55
+- id: bmw.5.f10.video.n55-carbon
+  title: BMW N55 Intake Valve Carbon Cleaning DIY (2009-2019 BMW E82 135i, F30 335i, F10 535i)
+  url: https://www.youtube.com/watch?v=W5fypS8Qzkc
+  channel: FCP Euro
+  duration_seconds: 1820
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: FCP Euro DIY. The F10 535i is named in the title, so the same N55 cleaning applies to
+    that 5 Series.
+  procedure_tags:
+  - intake-carbon
+  summary: FCP Euro intake-valve carbon cleaning for the N55. The title includes the F10 535i along with
+    the 135i and 335i.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N55
+- id: bmw.5.f10.video.s63-guide
+  title: 'BMW S63: Everything You Need To Know - The BMW F10 M5, F12/F13 M6, F06 M6 Gran Coupe Engine
+    Guide'
+  url: https://www.youtube.com/watch?v=7oiNr6maXKE
+  channel: FCP Euro Media
+  duration_seconds: 2695
+  accessed: '2026-11-25'
+  tier: specialist
+  tier_rationale: Official FCP Euro media channel. The title names the F10 M5 and the S63.
+  procedure_tags:
+  - engine-guide
+  summary: FCP Euro Media engine guide for the S63, and the title names the F10 M5. It is an overview,
+    not a single repair.
+  license:
+    status: public_webpage
+    note: YouTube watch page only. The video file is not downloaded.
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - S63
+notes: Titles and channels were read from YouTube oEmbed on 2026-11-25. duration_seconds comes from YouTube
+  metadata because oEmbed does not return length.

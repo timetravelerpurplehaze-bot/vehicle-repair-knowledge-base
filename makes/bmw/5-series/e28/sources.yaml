@@ -1,99 +1,142 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: e28
 sources:
-  - id: e28-classic
-    title: BMW 5 Series Sedan (E28)
-    url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1354-1.bmw-5-series-sedan-e28.html
-    publisher: BMW Group Classic
-    type: spec_sheet
-    applies_to:
-      generation: [E28]
-      years: "1981-1987"
-      models: ["524d", "524td", "525e", M535i, M5]
-      engines: []
-    tier: oem
-    access: free
-    license_note: BMW Group Classic model page. Power figures on the page are blank.
-    verified_at: "2026-11-25"
-  - id: e28-m5-classic
-    title: BMW M5 (E28)
-    url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-241-1.bmw-m5-e28.html
-    publisher: BMW Group Classic
-    type: spec_sheet
-    applies_to:
-      generation: [E28]
-      years: "1984-1988"
-      models: [M5]
-      engines: [M88/3]
-    tier: oem
-    access: free
-    license_note: BMW Group Classic. Source for the M88/3 output, gearbox, and production dates.
-    verified_at: "2026-11-25"
-  - id: e28-history-2010
-    title: Five Times Around. History of the BMW 5 Series.
-    url: https://newsroom.bmwgroup.com/global/five-times-around-history-of-the-bmw-5-series/
-    publisher: BMW Group
-    type: press_kit
-    applies_to:
-      generation: [E28]
-      years: "1981-1988"
-      models: ["524td", "525e", M535i, M5]
-      engines: []
-    tier: oem
-    access: free
-    license_note: Does not print the E28 code. Use alongside the Classic pages.
-    verified_at: "2026-11-25"
-  - id: e28-bentley
-    title: "BMW 5 Series (E28) Service Manual: 1982–1988"
-    url: https://bentleypubs.com/product/b588/
-    publisher: Bentley Publishers
-    type: repair_manual
-    applies_to:
-      generation: [E28]
-      years: "1982-1988"
-      models: ["528e", "533i", "535i", "535is"]
-      engines: [B27, B32, B34]
-    tier: professional_publisher
-    access: paid
-    license_note: Paid workshop manual. Catalog the product page only. Do not copy procedures from the book.
-    verified_at: "2026-11-25"
-  - id: e28-haynes-81-91
-    title: BMW 3- & 5-Series Petrol (81 - 91) Haynes Repair Manual
-    url: https://us.haynes.com/products/bmw-3-5-series-petrol-81-91-haynes-repair-manual
-    publisher: Haynes
-    type: repair_manual
-    applies_to:
-      generation: [E28, E34]
-      years: "1981-1991"
-      models: ["518", "518i", "525i", "528i", "535i", M535i]
-      engines: []
-    tier: professional_publisher
-    access: paid
-    license_note: Paid manual. SOHC petrol only. Excludes DOHC, V8, diesel, and all-wheel drive.
-    verified_at: "2026-11-25"
-  - id: e28-bimmerforums
-    title: "Forum: 5 Series (E28, E34, E39, E60, E61, F10, G30)"
-    url: https://www.bimmerforums.com/forum/forumdisplay.php?31-5-Series-(E28-E34-E39-E60-E61-F10-G30)
-    publisher: Bimmerforums
-    type: forum
-    applies_to:
-      generation: [E28, E34, E39, E60, E61, F10, G30]
-      years: "1982-2017"
-      models: []
-      engines: []
-    tier: community
-    access: free
-    license_note: Owner forum. Posts are not procedures. Confirm any torque claim against a publisher or a BMW bulletin.
-    verified_at: "2026-11-25"
-  - id: e28-realoem
-    title: RealOEM BMW parts catalog, model select
-    url: https://www.realoem.com/bmw/enUS/select
-    publisher: RealOEM
-    type: parts_catalog
-    applies_to:
-      generation: [E28]
-      years: ""
-      models: []
-      engines: []
-    tier: specialist
-    access: free
-    license_note: Use the Classic section for this chassis. Diagrams identify parts; they are not a repair procedure.
-    verified_at: "2026-11-25"
+- id: bmw.5.e28.source.e28-classic
+  title: BMW 5 Series Sedan (E28)
+  url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1354-1.bmw-5-series-sedan-e28.html
+  source_type: specification
+  tier: official_oem
+  publisher: BMW Group Classic
+  accessed: '2026-11-25'
+  language: en
+  summary: BMW Group Classic model page. Power figures on the page are blank.
+  license:
+    status: official_public
+    note: BMW Group Classic model page. Power figures on the page are blank.
+  applies_to:
+    chassis_codes:
+    - E28
+    year_from: 1981
+    year_to: 1987
+    notes: 'Models named on the page: 524d, 524td, 525e, M535i, M5.'
+- id: bmw.5.e28.source.e28-m5-classic
+  title: BMW M5 (E28)
+  url: https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-241-1.bmw-m5-e28.html
+  source_type: specification
+  tier: official_oem
+  publisher: BMW Group Classic
+  accessed: '2026-11-25'
+  language: en
+  summary: BMW Group Classic. Source for the M88/3 output, gearbox, and production dates.
+  license:
+    status: official_public
+    note: BMW Group Classic. Source for the M88/3 output, gearbox, and production dates.
+  applies_to:
+    chassis_codes:
+    - E28
+    engines:
+    - M88/3
+    year_from: 1984
+    year_to: 1988
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.e28.source.e28-history-2010
+  title: Five Times Around. History of the BMW 5 Series.
+  url: https://newsroom.bmwgroup.com/global/five-times-around-history-of-the-bmw-5-series/
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Does not print the E28 code. Use alongside the Classic pages.
+  license:
+    status: official_public
+    note: Does not print the E28 code. Use alongside the Classic pages.
+  applies_to:
+    chassis_codes:
+    - E28
+    year_from: 1981
+    year_to: 1988
+    notes: 'Models named on the page: 524td, 525e, M535i, M5.'
+- id: bmw.5.e28.source.e28-bentley
+  title: 'BMW 5 Series (E28) Service Manual: 1982–1988'
+  url: https://bentleypubs.com/product/b588/
+  source_type: repair_manual
+  tier: professional_publisher
+  publisher: Bentley Publishers
+  accessed: '2026-11-25'
+  language: en
+  summary: Paid workshop manual. Catalog the product page only. Do not copy procedures from the book.
+  license:
+    status: copyrighted_metadata_only
+    note: Paid workshop manual. Catalog the product page only. Do not copy procedures from the book.
+  applies_to:
+    chassis_codes:
+    - E28
+    engines:
+    - B27
+    - B32
+    - B34
+    year_from: 1982
+    year_to: 1988
+    notes: 'Models named on the page: 528e, 533i, 535i, 535is.'
+- id: bmw.5.e28.source.e28-haynes-81-91
+  title: BMW 3- & 5-Series Petrol (81 - 91) Haynes Repair Manual
+  url: https://us.haynes.com/products/bmw-3-5-series-petrol-81-91-haynes-repair-manual
+  source_type: repair_manual
+  tier: professional_publisher
+  publisher: Haynes
+  accessed: '2026-11-25'
+  language: en
+  summary: Paid manual. SOHC petrol only. Excludes DOHC, V8, diesel, and all-wheel drive.
+  license:
+    status: copyrighted_metadata_only
+    note: Paid manual. SOHC petrol only. Excludes DOHC, V8, diesel, and all-wheel drive.
+  applies_to:
+    chassis_codes:
+    - E28
+    - E34
+    year_from: 1981
+    year_to: 1991
+    notes: 'Models named on the page: 518, 518i, 525i, 528i, 535i, M535i.'
+- id: bmw.5.e28.source.e28-bimmerforums
+  title: 'Forum: 5 Series (E28, E34, E39, E60, E61, F10, G30)'
+  url: https://www.bimmerforums.com/forum/forumdisplay.php?31-5-Series-(E28-E34-E39-E60-E61-F10-G30)
+  source_type: forum_thread
+  tier: community
+  publisher: Bimmerforums
+  accessed: '2026-11-25'
+  language: en
+  summary: Owner forum. Posts are not procedures. Confirm any torque claim against a publisher or a BMW
+    bulletin.
+  license:
+    status: public_webpage
+    note: Owner forum. Posts are not procedures. Confirm any torque claim against a publisher or a BMW
+      bulletin.
+  applies_to:
+    chassis_codes:
+    - E28
+    - E34
+    - E39
+    - E60
+    - E61
+    - F10
+    - G30
+    year_from: 1982
+    year_to: 2017
+- id: bmw.5.e28.source.e28-realoem
+  title: RealOEM BMW parts catalog, model select
+  url: https://www.realoem.com/bmw/enUS/select
+  source_type: parts_catalog
+  tier: specialist
+  publisher: RealOEM
+  accessed: '2026-11-25'
+  language: en
+  summary: Use the Classic section for this chassis. Diagrams identify parts; they are not a repair procedure.
+  license:
+    status: public_webpage
+    note: Use the Classic section for this chassis. Diagrams identify parts; they are not a repair procedure.
+  applies_to:
+    chassis_codes:
+    - E28

@@ -1,0 +1,428 @@
+schema_version: 1.0.0
+make: BMW
+model: 5 Series
+scope: f10
+sources:
+- id: bmw.5.f10.source.f10-specs-2011
+  title: Specifications BMW 5 Series Sedan, 09/2011
+  url: https://www.press.bmwgroup.com/global/article/detail/T0119134EN/specifications-bmw-5-series-sedan-09-2011
+  source_type: specification
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Landing page plus English specification PDFs. Model names are the attachment titles. The PDFs
+    themselves were not copied.
+  license:
+    status: official_public
+    note: Landing page plus English specification PDFs. Model names are the attachment titles. The PDFs
+      themselves were not copied.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2011
+    notes: 'Models named on the page: 520i, 528i, 530i, 535i, 550i, 520d, 525d, 530d, 535d.'
+- id: bmw.5.f10.source.f10-gt-specs-2012
+  title: Specifications BMW 5 Series Gran Turismo, 07/2012
+  url: https://www.press.bmwgroup.com/global/article/detail/T0126736EN/specifications-bmw-5-series-gran-turismo-07-2012
+  source_type: specification
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Gran Turismo specification set, including xDrive sheets.
+  license:
+    status: official_public
+    note: Gran Turismo specification set, including xDrive sheets.
+  applies_to:
+    chassis_codes:
+    - F07
+    year_from: 2012
+    notes: 'Models named on the page: 535i, 550i, 520d, 530d, 535d.'
+- id: bmw.5.f10.source.f10-agm-2010
+  title: Report by Dr. Norbert Reithofer, 90th Annual General Meeting
+  url: https://www.press.bmwgroup.com/global/article/detail/T0080621EN/report-by-dr-norbert-reithofer-chairman-of-the-board-of-management-of-bmw-ag-90th-annual-general-meeting-of-bmw-ag-in-munich-on-18-may-2010?language=en
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Speech. Source for the 184 hp 520d and the statement that a full hybrid 5 Series would follow.
+  license:
+    status: official_public
+    note: Speech. Source for the 184 hp 520d and the statement that a full hybrid 5 Series would follow.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2010
+    notes: 'Models named on the page: 520d.'
+- id: bmw.5.f10.source.f10-m5-2011
+  title: The new BMW M5.
+  url: https://www.press.bmwgroup.com/global/article/detail/T0113556EN/the-new-bmw-m5
+  source_type: press_kit
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: June 2011 launch. Does not print F10 or S63. Output, gearbox, and rear-wheel drive are on the
+    page.
+  license:
+    status: official_public
+    note: June 2011 launch. Does not print F10 or S63. Output, gearbox, and rear-wheel drive are on the
+      page.
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - S63
+    year_from: 2011
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.f10.source.f10-n55-guide
+  title: The Definitive Guide To The BMW N55 Engine
+  url: https://www.fcpeuro.com/blog/the-definitive-guide-to-the-bmw-n55-engine-common-faults-tech-specs-upgrades
+  source_type: specification
+  tier: specialist
+  publisher: FCP Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Specialist guide. N55B30M0 output and the 6.5 L oil capacity are this publisher's spec sheet,
+    cited as such.
+  license:
+    status: public_webpage
+    note: Specialist guide. N55B30M0 output and the 6.5 L oil capacity are this publisher's spec sheet,
+      cited as such.
+  applies_to:
+    chassis_codes:
+    - F10
+    - F11
+    - F07
+    engines:
+    - N55
+    year_from: 2009
+    year_to: 2017
+    notes: 'Models named on the page: 535i.'
+- id: bmw.5.f10.source.f10-n20-ofhg
+  title: How To Replace A BMW N20 & N26 Oil Filter Housing Gasket
+  url: https://www.fcpeuro.com/blog/how-to-replace-a-bmw-n20-n26-oil-filter-housing-gasket-f30
+  source_type: web_article
+  tier: specialist
+  publisher: FCP Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Public DIY. Applies to the F10 528i and to other N20 cars. Torques cited from the article's
+    own spec list.
+  license:
+    status: public_webpage
+    note: Public DIY. Applies to the F10 528i and to other N20 cars. Torques cited from the article's
+      own spec list.
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N20
+    - N26
+    year_from: 2012
+    year_to: 2016
+    notes: 'Models named on the page: 528i.'
+- id: bmw.5.f10.source.f10-n20-vcg
+  title: How To Replace A BMW N20 Or N26 Valve Cover Gasket
+  url: https://www.fcpeuro.com/blog/how-to-replace-a-bmw-n20-n26-valve-cover-gasket-f30
+  source_type: web_article
+  tier: specialist
+  publisher: FCP Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Public DIY, including the 2012–2016 528i. Valve-cover torque is printed.
+  license:
+    status: public_webpage
+    note: Public DIY, including the 2012–2016 528i. Valve-cover torque is printed.
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N20
+    - N26
+    year_from: 2012
+    year_to: 2016
+    notes: 'Models named on the page: 528i.'
+- id: bmw.5.f10.source.f10-n20-chain-1
+  title: How To Replace The BMW N20 Timing Chain (Part 1 - Removal)
+  url: https://www.fcpeuro.com/blog/how-to-replace-the-bmw-n20-timing-chain-part-1-removal
+  source_type: web_article
+  tier: specialist
+  publisher: FCP Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Advanced engine job. Includes the F10 528i in the application list.
+  license:
+    status: public_webpage
+    note: Advanced engine job. Includes the F10 528i in the application list.
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N20
+    year_from: 2012
+    year_to: 2016
+    notes: 'Models named on the page: 528i.'
+- id: bmw.5.f10.source.f10-n20-chain-2
+  title: How To Replace The BMW N20 Timing Chain (Part 2 - Reassembly)
+  url: https://www.fcpeuro.com/blog/how-to-replace-the-bmw-n20-timing-chain-part-2-reassembly
+  source_type: web_article
+  tier: specialist
+  publisher: FCP Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Prints the reassembly torque table. Cite the page rather than treating this catalog as the
+    procedure.
+  license:
+    status: public_webpage
+    note: Prints the reassembly torque table. Cite the page rather than treating this catalog as the procedure.
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N20
+    year_from: 2012
+    year_to: 2016
+    notes: 'Models named on the page: 528i.'
+- id: bmw.5.f10.source.f10-n20-pump
+  title: How To Replace A BMW F30 Water Pump & Thermostat (N20/N26)
+  url: https://www.fcpeuro.com/blog/how-to-replace-a-bmw-f30-water-pump-thermostat-n20-n26-engine
+  source_type: web_article
+  tier: specialist
+  publisher: FCP Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Electric water pump on the N20, including the F10 528i. Not an N52 or N54 procedure.
+  license:
+    status: public_webpage
+    note: Electric water pump on the N20, including the F10 528i. Not an N52 or N54 procedure.
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N20
+    - N26
+    year_from: 2012
+    year_to: 2016
+    notes: 'Models named on the page: 528i.'
+- id: bmw.5.f10.source.f10-n63-guide
+  title: BMW N63 Engine Guide
+  url: https://ia-euro.com/pages/bmw-n63
+  source_type: specification
+  tier: specialist
+  publisher: IA Euro
+  accessed: '2026-11-25'
+  language: en
+  summary: Specialist guide that cites BMW training and bulletins. Shop anecdotes on the page are not
+    BMW specifications.
+  license:
+    status: public_webpage
+    note: Specialist guide that cites BMW training and bulletins. Shop anecdotes on the page are not BMW
+      specifications.
+  applies_to:
+    chassis_codes:
+    - F10
+    - F07
+    - G30
+    engines:
+    - N63
+    - N63TU
+    - N63TU2
+    - N63TU3
+    year_from: 2009
+    year_to: 2019
+    notes: 'Models named on the page: 550i, M550i.'
+- id: bmw.5.f10.source.f10-nhtsa-n63-ccp
+  title: 'SIB 11 06 14, N63 Engine: Customer Care Package'
+  url: https://static.nhtsa.gov/odi/tsbs/2025/MC-11016414-0001.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: Public bulletin. Not a recall. Original N63 only, F10 through 7/2013 and F07 through 6/2012.
+  license:
+    status: official_public
+    note: Public bulletin. Not a recall. Original N63 only, F10 through 7/2013 and F07 through 6/2012.
+  applies_to:
+    chassis_codes:
+    - F10
+    - F07
+    engines:
+    - N63
+    year_from: 2009
+    year_to: 2013
+    notes: 'Models named on the page: 550i.'
+- id: bmw.5.f10.source.f10-nhtsa-n63-chain
+  title: 'SIB 11 16 14, N63 Engine: Check the Timing Chain'
+  url: https://static.nhtsa.gov/odi/tsbs/2022/MC-10211851-9999.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: Public bulletin. Pair with the customer-care package. Not a recall.
+  license:
+    status: official_public
+    note: Public bulletin. Pair with the customer-care package. Not a recall.
+  applies_to:
+    chassis_codes:
+    - F10
+    - F07
+    engines:
+    - N63
+    year_from: 2009
+    year_to: 2013
+    notes: 'Models named on the page: 550i.'
+- id: bmw.5.f10.source.f10-nhtsa-n20-chain
+  title: SIB 11 03 17, N20 and N26 timing chain and oil pump drive chain warranty extension
+  url: https://static.nhtsa.gov/odi/tsbs/2021/MC-10204619-9999.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: US warranty extension, 7 years/70,000 miles. A later refetch of this PDF returned HTTP 500
+    after the text had been read. Re-check before relying on it.
+  license:
+    status: official_public
+    note: US warranty extension, 7 years/70,000 miles. A later refetch of this PDF returned HTTP 500 after
+      the text had been read. Re-check before relying on it.
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - N20
+    year_from: 2012
+    year_to: 2015
+    notes: 'Models named on the page: 528i.'
+- id: bmw.5.f10.source.f10-nhtsa-battery
+  title: SI B61 02 11, Advanced Onboard Battery Diagnostics
+  url: https://static.nhtsa.gov/odi/tsbs/2013/MC-10150114-9999.pdf
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW of North America, via NHTSA
+  accessed: '2026-11-25'
+  language: en
+  summary: Names the ISTA service function used to register a battery replacement. Not a DIY without ISTA.
+  license:
+    status: official_public
+    note: Names the ISTA service function used to register a battery replacement. Not a DIY without ISTA.
+  applies_to:
+    chassis_codes:
+    - F10
+    - F07
+    year_from: 2010
+- id: bmw.5.f10.source.f10-ecs-vss-tool
+  title: AGA Tools N63 valve stem seal tool kit
+  url: https://www.ecstuning.com/b-aga-tools-parts/n63-valve-stem-seal-tool-kit/aga-n63-vsk-k~ag/
+  source_type: parts_catalog
+  tier: specialist
+  publisher: ECS Tuning
+  accessed: '2026-11-25'
+  language: en
+  summary: Tool fitment table. States the N62 seal kit does not fit the N63 or S63.
+  license:
+    status: copyrighted_metadata_only
+    note: Tool fitment table. States the N62 seal kit does not fit the N63 or S63.
+  applies_to:
+    chassis_codes:
+    - F10
+    - F07
+    - F90
+    - G30
+    engines:
+    - N63
+    - S63
+    notes: 'Models named on the page: 550i, M5, M550i.'
+- id: bmw.5.f10.source.f10-realoem-m5
+  title: BMW 5 Series F10 M5 parts catalog
+  url: https://www.realoem.com/bmw/enUS/partgrp?id=FV92-EUR---F10-BMW-M5
+  source_type: parts_catalog
+  tier: specialist
+  publisher: RealOEM
+  accessed: '2026-11-25'
+  language: en
+  summary: One European right-hand-drive M5 catalog. Engine field on the page is S63N.
+  license:
+    status: public_webpage
+    note: One European right-hand-drive M5 catalog. Engine field on the page is S63N.
+  applies_to:
+    chassis_codes:
+    - F10
+    engines:
+    - S63N
+    notes: 'Models named on the page: M5.'
+- id: bmw.5.f10.source.f10-bimmerforums
+  title: 'Forum: 5 Series (E28, E34, E39, E60, E61, F10, G30)'
+  url: https://www.bimmerforums.com/forum/forumdisplay.php?31-5-Series-(E28-E34-E39-E60-E61-F10-G30)
+  source_type: forum_thread
+  tier: community
+  publisher: Bimmerforums
+  accessed: '2026-11-25'
+  language: en
+  summary: Forum index labels F10 as 2011–2016. f10.5post.com did not return a readable page.
+  license:
+    status: public_webpage
+    note: Forum index labels F10 as 2011–2016. f10.5post.com did not return a readable page.
+  applies_to:
+    chassis_codes:
+    - F10
+    year_from: 2011
+    year_to: 2016
+- id: bmw.5.f10.source.f10-techinfo
+  title: BMW Group TIS
+  url: https://bmwtechinfo.bmwgroup.com/tisUI/
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Official ISTA, AIR, and operating-fluid access for the US and Canada. Outside those markets
+    the page points to aos.bmwgroup.com.
+  license:
+    status: copyrighted_metadata_only
+    note: Official ISTA, AIR, and operating-fluid access for the US and Canada. Outside those markets
+      the page points to aos.bmwgroup.com.
+  applies_to:
+    chassis_codes:
+    - F10
+    - F11
+    - F07
+- id: bmw.5.f10.source.f10-aos
+  title: BMW Aftersales Online System
+  url: https://aos.bmwgroup.com/services/overview
+  source_type: technical_training
+  tier: official_oem
+  publisher: BMW Group
+  accessed: '2026-11-25'
+  language: en
+  summary: Official aftersales portal. The overview page does not publish procedures.
+  license:
+    status: subscription
+    note: Official aftersales portal. The overview page does not publish procedures.
+  applies_to:
+    chassis_codes:
+    - F10
+    - F11
+    - F07
+    - F18
+- id: bmw.5.f10.source.owners-2016
+  title: 2016 BMW 5 Series sedan owner's manual, online edition 01 40 2 972 586
+  url: https://www.carmanualdb.com/files/BMW%205%20Series%202016%20%28F10%29%20Owners%20Manual.pdf
+  source_type: owners_manual
+  tier: official_oem
+  publisher: BMW AG, copy hosted by CarManualDB
+  accessed: '2026-11-25'
+  language: en
+  summary: US English 5 Series sedan owner's manual, online edition VI/16, part number 01 40 2 972 586.
+    The displays chapter groups indicator lamps by color and explains Check Control.
+  license:
+    status: third_party_host
+    note: BMW AG owner's manual hosted by a third party. This catalog paraphrases lamp meanings and does
+      not copy the manual.
+  applies_to:
+    chassis_codes:
+    - F10

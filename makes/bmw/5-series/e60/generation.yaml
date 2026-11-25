@@ -1,0 +1,237 @@
+schema_version: 1.0.0
+id: bmw.5.e60
+make: BMW
+model: 5 Series
+generation_code: e60
+chassis_codes:
+- E60
+- E61
+name: BMW 5 Series (E60 sedan, E61 Touring)
+production:
+  start_year: 2003
+  end_year: 2010
+  ongoing: false
+  notes: 'April 2010 BMW history: fifth generation introduced in 2003, Touring in 2004, more than a million
+    of this generation sold by the end of 2007. The history page does not print E60 or E61. Bentley’s
+    service manual covers 2004–2010 US petrol models and does print the E60 and E61 codes in the title.
+    Haynes diesel coverage is September 2003–2010 and stops before the F10.'
+body_styles:
+- name: Sedan
+  production_notes: E60. iDrive is described as standard on the fifth generation in the April 2010 history.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: Touring
+  production_notes: E61. Launched 2004. US books often say Sports Wagon.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+variants:
+- name: 520i
+  engine_codes: []
+  notes: '2003 generation April 2010 history: 125 kW/170 hp at the bottom of the petrol range. Engine
+    code is not printed there. Not in the US Bentley model list.'
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: 520d
+  engine_codes:
+  - N47
+  - M47
+  notes: 'from 2007 April 2010 history: 130 kW/177 hp, 5.1 l/100 km, 136 g/km CO2. Haynes covers 520d
+    on N47 and M47 and excludes xDrive.'
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: 525i / 525xi
+  engine_codes:
+  - M54
+  - N52
+  notes: '2004-2007 Bentley Bentley: M54 for 2004–2005 525i and 530i; N52 for 2006–2007 525i and 530i.
+    xi is the all-wheel-drive car.'
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: 528i / 528xi
+  engine_codes:
+  - N52K
+  notes: '2008-2010 Bentley: N52K. FCP Euro valve-cover article includes 2008–2011 528i and xDrive, which
+    overlaps the end of E60 and the start of F10. Confirm chassis before using that article.'
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: 530i / 530xi
+  engine_codes:
+  - M54
+  - N52
+  notes: 2004-2007 Same Bentley split as the 525i. Pelican DISA article is the 2004–05 M54 525i and 530i
+    sedan.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: 530d
+  engine_codes:
+  - M57
+  notes: '2003-2010 Haynes Haynes: 3.0 litre (2993 cc), M57. RealOEM sample NC71 is a EUR E60 530d sedan
+    on M57N.'
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: 525d
+  engine_codes:
+  - M57
+  notes: '2003-2010 Haynes Haynes: 2.5 litre (2497 cc). Engine family named M47 and M57 on that page;
+    the 2.5-litre diesel is the M57 in BMW parts usage, but the Haynes page lists M47 and M57 together
+    for the book.'
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: 535i / 535xi
+  engine_codes:
+  - N54
+  notes: '2008-2010 Bentley: N54 twin-turbo. Haynes diesel manual explicitly excludes the 535d.'
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: 535d
+  engine_codes:
+  - M57N
+  notes: RealOEM EUR sample RealOEM sample NC91 is a EUR E60 535d on M57N. Excluded from the Haynes diesel
+    book.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: 545i
+  engine_codes:
+  - N62
+  notes: '2004-2005 Bentley: N62 V8.'
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: 550i
+  engine_codes:
+  - N62TU
+  notes: '2006-2010 Bentley: N62 TU V8. RealOEM sample NB53 is a US E60 550i on N62N. April 2010 history:
+    270 kW/367 hp at the top of the non-M range.'
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: M5
+  engine_codes:
+  - S85
+  notes: 'sedan and Touring April 2010 history: 5.0-litre V10, 373 kW/507 hp, sedan and Touring. January
+    2007 M5 Touring press attachment: 4,999 cc, management name MS S85, 373 kW/507 hp, 520 Nm, seven-speed
+    SMG, rear-wheel drive, 0–100 km/h in 4.8 s. BimmerWorld S85 rod-bearing kit lists E60 M5 fitment as
+    2006–10.'
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+engines:
+- engine_code: M54
+  name: M54
+  notes: Bentley, 525i and 530i, 2004–2005. DISA valve applies to this engine.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- engine_code: N52
+  name: N52
+  notes: Bentley, 525i and 530i, 2006–2007.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- engine_code: N52K
+  name: N52K
+  notes: Bentley spelling for the 528i, 2008–2010.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- engine_code: N54
+  name: N54
+  notes: Bentley, 535i twin-turbo, 2008–2010.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- engine_code: N62
+  name: N62
+  notes: Bentley, 545i, 2004–2005.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- engine_code: N62TU
+  name: N62TU
+  notes: Bentley spelling N62 TU, 550i, 2006–2010. RealOEM sample uses N62N.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- engine_code: M47
+  name: M47
+  notes: Haynes diesel book, with N47 and M57.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- engine_code: M57
+  name: M57
+  notes: Haynes 525d and 530d. RealOEM 530d and 535d samples use M57N.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- engine_code: N47
+  name: N47
+  notes: Haynes 520d.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- engine_code: S85
+  name: S85
+  notes: M5 V10. Press attachment prints the management designation MS S85, 4,999 cc, 507 hp, redline
+    context 8,250 rpm on that Italian attachment.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+transmissions:
+- name: Getrag GS6-17BG
+  type: manual
+  notes: Bentley E60/E61 manual product page.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: ZF GS6-37BZ
+  type: manual
+  notes: Bentley E60/E61 manual product page.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: ZF GS6-53DZ
+  type: manual
+  notes: Bentley E60/E61 manual product page.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: ZF GS6S37BZ
+  type: sequential
+  notes: Bentley lists this SMG gearbox.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: ZF GS6S53BZ
+  type: sequential
+  notes: Bentley lists this SMG gearbox. The 2007 M5 Touring attachment describes a seven-speed SMG with
+    Drivelogic.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: ZF GA6HP19Z
+  type: automatic
+  notes: Bentley, including GA6HP19Z TU. FCP Euro’s 6HP19 service video names 525 and 530 among the applications.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+- name: ZF GA6HP26Z
+  type: automatic
+  notes: Bentley, including GA6HP26Z TU.
+  source_ids:
+  - bmw.5.e60.source.e60-history-2010
+drivetrains:
+- rear-wheel drive
+- xDrive
+notes: Bentley covers 525xi, 528xi, 530xi, and 535xi and names xDrive among the technical features. The
+  2007 M5 Touring attachment says the M5 drives the rear wheels. Haynes diesel book excludes xDrive.
+gaps:
+- 'Fifth-generation equipment named in the April 2010 history: Active Steering, Adaptive Drive, Head-Up
+  Display, Night Vision, Active Cruise Control with Stop and Go, and Lane Departure Warning. These are
+  system introductions, not proof every car has them.'
+- Aluminium front structure and an aluminium integral rear axle are described in that history. iDrive
+  is described as standard.
+- From 2007 the history says Efficient Dynamics measures, including brake-energy regeneration, were rolled
+  across the fifth generation. Details vary by model.
+- US petrol Bentley coverage omits diesels and the M5. Haynes diesel coverage omits petrol, 535d, and
+  xDrive. Use both, and do not treat either as the whole car.
+source_ids:
+- bmw.5.e60.source.e60-history-2010
+- bmw.5.e60.source.e60-m5-touring-2007
+- bmw.5.e60.source.e60-bentley
+- bmw.5.e60.source.e60-haynes-diesel
+- bmw.5.e60.source.e60-pelican-disa
+- bmw.5.e60.source.e60-ecs-disa
+- bmw.5.e60.source.e60-pelican-cbs
+- bmw.5.e60.source.e60-pelican-parking-brake
+- bmw.5.e60.source.e60-fcp-n52-vcg
+- bmw.5.e60.source.e60-fcp-brakes
+- bmw.5.e60.source.e60-realoem-550i
+- bmw.5.e60.source.e60-realoem-530d
+- bmw.5.e60.source.e60-realoem-535d
+- bmw.5.e60.source.e60-s85-bearings
+- bmw.5.e60.source.e60-nhtsa-vanos
+- bmw.5.e60.source.e60-bimmerforums
+- bmw.5.e60.source.e60-techinfo
+- bmw.5.e60.source.e60-owners-manual-portal
