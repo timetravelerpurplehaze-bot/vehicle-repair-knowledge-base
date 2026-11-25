@@ -1,0 +1,197 @@
+{
+  "retrieved_date": "2026-11-25",
+  "generations": 15,
+  "recalls": {
+    "lines": 330400,
+    "bmw_rows": 5271,
+    "kept": 2030,
+    "short_rows": 5
+  },
+  "complaints": {
+    "lines": 2270295,
+    "bmw_rows": 41608,
+    "kept": 21237,
+    "unique_odi": 15268
+  },
+  "investigations": {
+    "lines": 154505,
+    "kept": 8954
+  },
+  "manufacturer_communications": {
+    "lines": 6339877,
+    "bmw_35_rows": 80848,
+    "groups": 52892
+  },
+  "canada": {
+    "rows": 147328,
+    "bmw_other": 3135,
+    "kept": 728
+  },
+  "uk": {
+    "rows": 17886,
+    "bmw_other": 724,
+    "kept": 262
+  },
+  "kba": {
+    "rows": 7978,
+    "bmw_other": 113,
+    "kept": 97
+  },
+  "api_model_years": 751,
+  "api": {
+    "recall_rows": 1296,
+    "complaint_rows": 23221,
+    "calls": 1502
+  },
+  "safety_ratings": {
+    "kept": 308
+  },
+  "api_vs_flat": {
+    "retrieved_date": "2026-11-25",
+    "flat_complaint_odi": 15268,
+    "api_complaint_odi": 14968,
+    "api_odi_missing_from_flat": 25,
+    "flat_odi_missing_from_api": 325,
+    "flat_recall_campaigns": 197,
+    "api_recall_campaigns": 174,
+    "api_campaigns_missing_from_flat": [],
+    "flat_campaigns_missing_from_api": [
+      "06E040000",
+      "06E060000",
+      "09E012000",
+      "09E025000",
+      "10V047000",
+      "10V331000",
+      "11V521000",
+      "12V161000",
+      "12V176000",
+      "23V821000",
+      "24V714000",
+      "25V644000",
+      "26V441000",
+      "26V695000",
+      "26V731000",
+      "77V066000",
+      "77V092000",
+      "82V010000",
+      "82V108000",
+      "82V122000",
+      "84V006000",
+      "92V055000",
+      "92V140000"
+    ]
+  },
+  "failure_modes": {
+    "failure_mode_rows": 4964,
+    "notable_rows": 1143,
+    "csv": "/agent/repos/vehicle-repair-knowledge-base/datasets/nhtsa-recalls-tsb-complaints/data/derived/known_failure_modes.csv",
+    "notable_csv": "/agent/repos/vehicle-repair-knowledge-base/datasets/nhtsa-recalls-tsb-complaints/data/derived/known_failure_modes_notable.csv",
+    "generation_totals": {
+      "rows": 36,
+      "csv": "/agent/repos/vehicle-repair-knowledge-base/datasets/nhtsa-recalls-tsb-complaints/data/derived/generation_totals.csv"
+    }
+  },
+  "output_bytes": {
+    "data/normalized/canada-recalls.jsonl.gz": 98030,
+    "data/normalized/complaints-3-series.jsonl.gz": 2955662,
+    "data/normalized/complaints-5-series.jsonl.gz": 1348100,
+    "data/normalized/complaints-api.jsonl.gz": 5430798,
+    "data/normalized/investigations.jsonl.gz": 282203,
+    "data/normalized/kba-recalls.jsonl.gz": 16593,
+    "data/normalized/manufacturer-communications.jsonl.gz": 2055595,
+    "data/normalized/recalls-api.jsonl.gz": 143183,
+    "data/normalized/recalls.jsonl.gz": 144531,
+    "data/normalized/safety-ratings.jsonl.gz": 17096,
+    "data/normalized/uk-recalls.jsonl.gz": 44089,
+    "data/derived/generation_totals.csv": 1522,
+    "data/derived/known_failure_modes.csv": 658356,
+    "data/derived/known_failure_modes.jsonl.gz": 96720,
+    "data/derived/known_failure_modes_notable.csv": 171023
+  },
+  "files_over_50mb": {},
+  "source_files": [
+    {
+      "file": "FLAT_CMPL.zip",
+      "bytes": 377509855,
+      "sha256": "bd0a9b6a2c158e37138cf7eab02c6dafe88e477a6ceb57aff560ba8bd875ae7a"
+    },
+    {
+      "file": "FLAT_INV.zip",
+      "bytes": 4305907,
+      "sha256": "d82648017282afd7f5721835037536832a59fbbd40949ea8f4137addca004919"
+    },
+    {
+      "file": "FLAT_RCL_POST_2010.zip",
+      "bytes": 15064058,
+      "sha256": "b4114610ef169b58306aa3c21d828f53318c9c349f5f4170a930bdac4c1f7e7e"
+    },
+    {
+      "file": "FLAT_RCL_PRE_2010.zip",
+      "bytes": 7452607,
+      "sha256": "5c473de5c57daccf4e368240e7693a062bd1ccbd364d003dcb6458a3ac2c2115"
+    },
+    {
+      "file": "RecallsFile.csv",
+      "bytes": 7772250,
+      "sha256": "0a5eb186605804648552a9e78f51cc8df4dbb7937261b03713bbc74462708829"
+    },
+    {
+      "file": "TSBS_RECEIVED_1995-1999.zip",
+      "bytes": 1103209,
+      "sha256": "d244558aae9f5079b8528d9291701cef54b54ada6661522a555abc1fe6751970"
+    },
+    {
+      "file": "TSBS_RECEIVED_2000-2004.zip",
+      "bytes": 2730125,
+      "sha256": "de068d77574a4294eb2f7b99111a967ef3e24c723c7c7a0f07b96859a9f34974"
+    },
+    {
+      "file": "TSBS_RECEIVED_2005-2009.zip",
+      "bytes": 1631930,
+      "sha256": "9fe9e3f37d0717828ac2560ac67343e8688f80adcbf94b92826cff64da770cbf"
+    },
+    {
+      "file": "TSBS_RECEIVED_2010-2014.zip",
+      "bytes": 4460505,
+      "sha256": "492c33ee8e5cffce1c5fadaa757d5ff4cc4bf50d1a8bcfe4d416764c5e6325cb"
+    },
+    {
+      "file": "TSBS_RECEIVED_2015-2019.zip",
+      "bytes": 32919143,
+      "sha256": "d1d6029ef7818fc36834faaeec1e475a7ed71eeabe1ce077203174c5b385aa1e"
+    },
+    {
+      "file": "TSBS_RECEIVED_2020-2024.zip",
+      "bytes": 31758299,
+      "sha256": "44838b8dc509dbc9a075740ec53e3730534e59f5ca8fad87669918203c14f0d8"
+    },
+    {
+      "file": "TSBS_RECEIVED_2025-2025.zip",
+      "bytes": 6160917,
+      "sha256": "9d7585bc92aeb9ece93641d0a78c98266cf6893f7af4d53b7347fd16104181f3"
+    },
+    {
+      "file": "TSBS_RECEIVED_2025-2026.zip",
+      "bytes": 13060723,
+      "sha256": "555c058158f7bee4d89461dd4fcda1070cf992109df196877fe3e7519cbaad0a"
+    },
+    {
+      "file": "kba-cars.csv",
+      "bytes": 3530830,
+      "sha256": "eff41f1242af49da464661a9211b3957dede58b7a6c766f11eb6a99ee330a229"
+    },
+    {
+      "file": "vrdb_full_monthly.csv",
+      "bytes": 204132096,
+      "sha256": "9d5fe13c4ca9425671739b966db16e52139ffd3d80f3c27a2f66e94d58e8fa47"
+    }
+  ],
+  "tsb_documents": {
+    "without_pdf": 4827,
+    "with_pdf": 48065,
+    "ids": 3384,
+    "records": 52892,
+    "ids_with_pdf": 2556,
+    "ids_without_pdf": 828
+  }
+}

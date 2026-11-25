@@ -1,0 +1,2426 @@
+[
+  {
+    "dataset": "tsb",
+    "model": "328I",
+    "rows": 5319,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "335I",
+    "rows": 5013,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "550I",
+    "rows": 4013,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "535I",
+    "rows": 3815,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "328I",
+    "rows": 3814,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "M5",
+    "rows": 3725,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "320I",
+    "rows": 3630,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "530I",
+    "rows": 3544,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "528I",
+    "rows": 3399,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "330I",
+    "rows": 2944,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "M3",
+    "rows": 2709,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "328D",
+    "rows": 2634,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "ACTIVE HYBRID 3",
+    "rows": 2328,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "540I",
+    "rows": 2317,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "3 SERIES",
+    "rows": 2098,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "M550I",
+    "rows": 2003,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "325I",
+    "rows": 1812,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "530E",
+    "rows": 1752,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "5 SERIES",
+    "rows": 1714,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "330E",
+    "rows": 1662,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "550I GRAN TURISMO",
+    "rows": 1384,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "535D",
+    "rows": 1305,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "340I",
+    "rows": 1294,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "540D",
+    "rows": 1289,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "325I",
+    "rows": 1276,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "330I",
+    "rows": 1275,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "M3",
+    "rows": 1272,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "528I",
+    "rows": 1249,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "330CI",
+    "rows": 1227,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "325CI",
+    "rows": 1222,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "535I GRAN TURISMO",
+    "rows": 1219,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "3 SERIES",
+    "rows": 1157,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "335I",
+    "rows": 1141,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "330I",
+    "rows": 1100,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "328XI",
+    "rows": 1049,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "ACTIVE HYBRID 5",
+    "rows": 966,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "M340I",
+    "rows": 857,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "325XI",
+    "rows": 852,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "330XI",
+    "rows": 851,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "530I",
+    "rows": 814,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "335XI",
+    "rows": 762,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "535I",
+    "rows": 728,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "323I",
+    "rows": 676,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "328XI",
+    "rows": 672,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "525I",
+    "rows": 664,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "525I",
+    "rows": 661,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "335",
+    "rows": 643,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "325I",
+    "rows": 612,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "328",
+    "rows": 585,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "5 SERIES",
+    "rows": 557,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "M3",
+    "rows": 556,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "335D",
+    "rows": 537,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "535I US",
+    "rows": 535,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "525D XDRIVE",
+    "rows": 534,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "330XI",
+    "rows": 533,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "3 SERIES",
+    "rows": 463,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "335IS",
+    "rows": 411,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "E39",
+    "rows": 403,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "325XI",
+    "rows": 398,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "5-SERIES GRAN TURISMO",
+    "rows": 388,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "550I",
+    "rows": 387,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "E46 SERIES",
+    "rows": 360,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "540I",
+    "rows": 355,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "323I",
+    "rows": 343,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "325XI",
+    "rows": 341,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "330CI",
+    "rows": 329,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "325",
+    "rows": 329,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "E36",
+    "rows": 325,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "325",
+    "rows": 294,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "E39 SERIES",
+    "rows": 294,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "325CI",
+    "rows": 289,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "540IA",
+    "rows": 289,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "328D",
+    "rows": 279,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "525",
+    "rows": 259,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "320I",
+    "rows": 256,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "318I",
+    "rows": 256,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "530",
+    "rows": 255,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "330XI",
+    "rows": 252,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "528",
+    "rows": 250,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "530IA",
+    "rows": 249,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "535",
+    "rows": 245,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "530XI",
+    "rows": 243,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "318",
+    "rows": 243,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "528XI",
+    "rows": 242,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "540",
+    "rows": 231,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "528IA",
+    "rows": 224,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "535XI",
+    "rows": 223,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "325XIT",
+    "rows": 223,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "320",
+    "rows": 218,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "318TI",
+    "rows": 215,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "E34",
+    "rows": 207,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "335XI",
+    "rows": 206,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "335I US",
+    "rows": 204,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "524",
+    "rows": 200,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "545I",
+    "rows": 199,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "530ITA",
+    "rows": 199,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "530XI",
+    "rows": 195,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "325IS",
+    "rows": 194,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "E 36 SERIES",
+    "rows": 190,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "318A",
+    "rows": 189,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "E30",
+    "rows": 188,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "525XI",
+    "rows": 188,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "E28",
+    "rows": 187,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "E12",
+    "rows": 187,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "E21",
+    "rows": 186,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "533",
+    "rows": 185,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "315",
+    "rows": 184,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "M3 US",
+    "rows": 180,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "325CI",
+    "rows": 177,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "330CI",
+    "rows": 175,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "318",
+    "rows": 170,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "E46",
+    "rows": 169,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "545I",
+    "rows": 164,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "M5",
+    "rows": 156,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "328",
+    "rows": 125,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "330I",
+    "rows": 122,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "325IT",
+    "rows": 121,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "328I",
+    "rows": 118,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "318I",
+    "rows": 113,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "I5",
+    "rows": 108,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "525",
+    "rows": 101,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "535D",
+    "rows": 98,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "M340I",
+    "rows": 98,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "335",
+    "rows": 96,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "M3",
+    "rows": 95,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "535XI",
+    "rows": 85,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "330",
+    "rows": 84,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "325I",
+    "rows": 83,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "5-SERIES",
+    "rows": 80,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "530I",
+    "rows": 79,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "5 SERIES",
+    "rows": 78,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "330E",
+    "rows": 76,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "335D",
+    "rows": 75,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "530E",
+    "rows": 75,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "525XI",
+    "rows": 68,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "525IA",
+    "rows": 66,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "528XI",
+    "rows": 65,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "330XI",
+    "rows": 61,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "325XI",
+    "rows": 60,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "I5",
+    "rows": 57,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "335I",
+    "rows": 56,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "328XI",
+    "rows": 56,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "325IS",
+    "rows": 55,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "540I",
+    "rows": 53,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "M5",
+    "rows": 51,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "E46",
+    "rows": 51,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "3 SERIES",
+    "rows": 50,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "M550I",
+    "rows": 50,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "325",
+    "rows": 49,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "528I",
+    "rows": 48,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "540IA",
+    "rows": 48,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "540IAT",
+    "rows": 47,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "535I US",
+    "rows": 45,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "328IC",
+    "rows": 44,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "328CI",
+    "rows": 44,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "525I",
+    "rows": 43,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "3-SERIES",
+    "rows": 43,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "323CI",
+    "rows": 43,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "323I",
+    "rows": 41,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "525ITA",
+    "rows": 41,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "550E",
+    "rows": 38,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "320I",
+    "rows": 37,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "325",
+    "rows": 37,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "E36",
+    "rows": 37,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "528",
+    "rows": 37,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "318IS",
+    "rows": 37,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "E46",
+    "rows": 37,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "M340I",
+    "rows": 36,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "550XI",
+    "rows": 35,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "530IA",
+    "rows": 34,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "318IC",
+    "rows": 34,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "535I ACTIVEHYBRID",
+    "rows": 34,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "323CI",
+    "rows": 33,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "328D",
+    "rows": 32,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "318TI",
+    "rows": 31,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "335XI",
+    "rows": 30,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "530",
+    "rows": 30,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "320",
+    "rows": 30,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "550I GRAN TURISMO",
+    "rows": 30,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "540",
+    "rows": 29,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "320XI",
+    "rows": 29,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "530E",
+    "rows": 28,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "3-SERIES",
+    "rows": 28,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "535I",
+    "rows": 27,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "325CI",
+    "rows": 27,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "E46",
+    "rows": 27,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "323IT",
+    "rows": 27,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "335D",
+    "rows": 26,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "E36",
+    "rows": 26,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "328CI",
+    "rows": 26,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "525IT",
+    "rows": 26,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "330CI",
+    "rows": 25,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "335I US",
+    "rows": 25,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "340I",
+    "rows": 25,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "535",
+    "rows": 23,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "550I",
+    "rows": 22,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "5-SERIES",
+    "rows": 21,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "328XI",
+    "rows": 21,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "335XI",
+    "rows": 21,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "535",
+    "rows": 21,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "535IA",
+    "rows": 21,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "318ICA",
+    "rows": 19,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "328XD",
+    "rows": 19,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "525IA",
+    "rows": 18,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "335IS",
+    "rows": 18,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "5 SERIES",
+    "rows": 18,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "524",
+    "rows": 18,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "528",
+    "rows": 18,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "528IT",
+    "rows": 18,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "525IA SPORT WAGON",
+    "rows": 18,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "318",
+    "rows": 17,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "I5",
+    "rows": 17,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "318IC",
+    "rows": 17,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "320I",
+    "rows": 17,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "530I",
+    "rows": 17,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "328D",
+    "rows": 17,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "318IA",
+    "rows": 17,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "ACTIVE HYBRID 3",
+    "rows": 16,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "335I",
+    "rows": 16,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "535I",
+    "rows": 16,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "328",
+    "rows": 16,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "335",
+    "rows": 16,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "330E",
+    "rows": 15,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "540ITA",
+    "rows": 15,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "540IA",
+    "rows": 14,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "E39",
+    "rows": 14,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "M3 US",
+    "rows": 14,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "535I GRAN TURISMO",
+    "rows": 14,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "325IC",
+    "rows": 14,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "525IA",
+    "rows": 13,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "535D",
+    "rows": 13,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "325IT",
+    "rows": 13,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "5-SERIES GRAN TURISMO",
+    "rows": 13,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "318I",
+    "rows": 13,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "3-SERIES",
+    "rows": 13,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "318",
+    "rows": 13,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "325IA",
+    "rows": 13,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "318IS",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "318I",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "525ITA",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "325IS",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "325IT",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "528XI",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "330",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "335IS",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "M550I",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "323CI",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "328CI",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "325XIT",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "330",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "318IS",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "M5 SPORTSWAGON",
+    "rows": 12,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "525",
+    "rows": 11,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "525IT",
+    "rows": 11,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "530IA",
+    "rows": 11,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "528IA",
+    "rows": 11,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "550XI",
+    "rows": 11,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "330E",
+    "rows": 11,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "550I",
+    "rows": 11,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "328I",
+    "rows": 11,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "550E XDRIVE",
+    "rows": 11,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "535",
+    "rows": 10,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "540I XDRIVE",
+    "rows": 10,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "530I XDRIVE",
+    "rows": 10,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "540IT",
+    "rows": 10,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "540IA SPORT WAGON",
+    "rows": 10,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "325ISA",
+    "rows": 10,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "318IC",
+    "rows": 9,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "I5 EDRIVE40",
+    "rows": 9,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "530E XDRIVE IPERFORMANCE",
+    "rows": 9,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "530E IPERFORMANCE",
+    "rows": 9,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "325IA",
+    "rows": 9,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "325IX",
+    "rows": 9,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "320XI",
+    "rows": 9,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "328XD",
+    "rows": 9,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "525I",
+    "rows": 9,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "535D",
+    "rows": 9,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "328IC",
+    "rows": 9,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "328XIT",
+    "rows": 9,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "550I GRAN TURISMO",
+    "rows": 8,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "325XIT",
+    "rows": 8,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "328",
+    "rows": 8,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "335",
+    "rows": 8,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "323IT",
+    "rows": 8,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "I5 M60 XDRIVE",
+    "rows": 8,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "325IC",
+    "rows": 8,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "525IA SPORT WAGON",
+    "rows": 8,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "320XI",
+    "rows": 8,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "528I",
+    "rows": 8,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "325IX",
+    "rows": 8,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "I5 EDRIVE40",
+    "rows": 8,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "325IC",
+    "rows": 7,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "530ITA",
+    "rows": 7,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "535IA",
+    "rows": 7,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "5-SERIES GRAN TURISMO",
+    "rows": 7,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "530E",
+    "rows": 7,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "530",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "320",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "528",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "323",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "325E",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "328XIT",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "330",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "540I",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "545I",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "328XD",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "340I",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "525",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "E36 SERIES",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "320D",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "325ICA",
+    "rows": 6,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "318ICA",
+    "rows": 5,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "320XI",
+    "rows": 5,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "ACTIVE HYBRID 3",
+    "rows": 5,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "I5 XDRIVE40",
+    "rows": 5,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "528E",
+    "rows": 5,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "540IAT",
+    "rows": 5,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "318IA",
+    "rows": 5,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "ACTIVE HYBRID 5",
+    "rows": 5,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "I5 XDRIVE40",
+    "rows": 5,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "ACTIVEHYBRID 3",
+    "rows": 5,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "318ISA",
+    "rows": 5,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "528E",
+    "rows": 5,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "325E",
+    "rows": 5,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "325ICA",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "325ISA",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "325IA",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "318ISA",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "318IA",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "530XI",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "525XI",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "535I GRAN TURISMO",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "540D",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "550E XDRIVE",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "540D",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "550XI",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "320IA",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "520IA",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "328IS",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "524TD",
+    "rows": 4,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "530IT",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "318TI",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "540IAT",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "I5 M60",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "330E IPERFORMANCE",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "325ISA",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "323",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "550E XDRIVE",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "ACTIVEHYBRID 5",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "325E",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "524TD",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "528E",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "M5",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "I5 M60",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "530IT",
+    "rows": 3,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "320IA",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "533",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "524",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "540ITA",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "328XD",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "535XI",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "ACTIVE HYBRID 5",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "550XI",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "540",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "340I",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "550E",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "M340XI",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "340XI",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "330I XDRIVE",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "325ICA",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "540IT",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "E36 SERIES",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "528 XI",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "M340I",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "335IS",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "525D XDRIVE",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "528XI",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "535XI",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "5-SERIES GRAN TURISMO",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "3, 6, 7 SER.",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "323",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "I5 XDRIVE40",
+    "rows": 2,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "528IA",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "540IT",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "528IT",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "525IA SPORT WAGON",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "540IA SPORT WAGON",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "525D XDRIVE",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "535I ACTIVEHYBRID",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "recall",
+    "model": "M5 SPORTSWAGON",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "520IA",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "328IS",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "528IT",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "525IT",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "530ITA",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "complaint",
+    "model": "328I US",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "535I ACTIVEHYBRID",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "540D",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "530",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "533",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "investigation",
+    "model": "315",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "328IA",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "330I XDRIVE",
+    "rows": 1,
+    "included": true
+  },
+  {
+    "dataset": "tsb",
+    "model": "530I XDRIVE",
+    "rows": 1,
+    "included": true
+  }
+]
