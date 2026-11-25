@@ -1,0 +1,62 @@
+{
+  "retrieved_date": "2026-11-25",
+  "pdfs_listed": 2625,
+  "pdfs_extracted": 2590,
+  "ocr_documents": 20,
+  "empty_after_ocr": 2,
+  "failures": 37,
+  "shards": [
+    {
+      "file": "data/normalized/bulletin-text/part-000.jsonl.gz",
+      "documents": 400,
+      "bytes": 738219
+    },
+    {
+      "file": "data/normalized/bulletin-text/part-001.jsonl.gz",
+      "documents": 400,
+      "bytes": 673487
+    },
+    {
+      "file": "data/normalized/bulletin-text/part-002.jsonl.gz",
+      "documents": 400,
+      "bytes": 697350
+    },
+    {
+      "file": "data/normalized/bulletin-text/part-003.jsonl.gz",
+      "documents": 400,
+      "bytes": 1002518
+    },
+    {
+      "file": "data/normalized/bulletin-text/part-004.jsonl.gz",
+      "documents": 400,
+      "bytes": 1421005
+    },
+    {
+      "file": "data/normalized/bulletin-text/part-005.jsonl.gz",
+      "documents": 400,
+      "bytes": 1249735
+    },
+    {
+      "file": "data/normalized/bulletin-text/part-006.jsonl.gz",
+      "documents": 190,
+      "bytes": 646811
+    }
+  ],
+  "parsed": {
+    "with_symptoms": 2230,
+    "with_cause": 1868,
+    "with_procedure_steps": 1214,
+    "with_procedure_text": 2148,
+    "with_part_numbers": 907,
+    "with_torque": 134,
+    "with_labor": 1834,
+    "with_fault_codes": 296,
+    "with_defect_codes": 1503
+  },
+  "links": {
+    "link_rows": 6725,
+    "notable_buckets_linked": 846,
+    "failure_mode_rows_linked": 2962,
+    "link_file": "data/derived/failure_mode_bulletin_links.jsonl.gz"
+  }
+}

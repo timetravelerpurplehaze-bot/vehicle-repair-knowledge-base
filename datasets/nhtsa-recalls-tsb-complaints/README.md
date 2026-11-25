@@ -44,7 +44,13 @@ Engine codes are candidates copied from the matching variant in the catalog gene
 
 Complaint fuel and cylinder count come from the flat-file `FUEL_TYPE` and `NUM_CYLS` fields when those are populated. The flat file caps the narrative at 2,048 characters (`CDESCR` in `CMPL.txt`).
 
-Manufacturer-communication rows collapse the flat-file explosion of one bulletin across several components. `details.nhtsa_document_urls` is the PDF URL returned by `https://api.nhtsa.gov/safetyIssues/byNhtsaId` when NHTSA has one. 2,556 of 3,384 IDs had a PDF. 828 did not. The PDF bytes are not stored.
+Manufacturer-communication rows collapse the flat-file explosion of one bulletin across several components. `details.nhtsa_document_urls` is the PDF URL returned by `https://api.nhtsa.gov/safetyIssues/byNhtsaId` when NHTSA has one. 2,556 of 3,384 IDs had at least one URL (2,625 URLs). 828 did not.
+
+`data/normalized/bulletin-text/part-*.jsonl.gz` is the extracted text of those PDFs (seven shards, each under 2 MB). Raw PDFs are not committed. Of 2,625 URLs, 2,590 returned a PDF body: 2,570 had a text layer (`pdftotext`) and 20 were OCR'd with Tesseract after an empty text layer. 35 URLs returned an Oracle WebCenter error body instead of a PDF, and 2 PDFs had no trailer so neither tool produced text. See `GAPS.md` and `data/coverage/bulletin_extract_failures.jsonl`.
+
+Each text record has the NHTSA ID, the BMW SI/bulletin number, the model/year rows that pointed at that URL, the NHTSA components, the full extracted text, and parsed sections where the bulletin actually had them (`SITUATION`/`COMPLAINT`, `CAUSE`, `PROCEDURE`/`CORRECTION`, part numbers, torque, labor operations, defect codes, fault codes).
+
+`known_failure_modes.csv` and `known_failure_modes_notable.csv` gained `linked_bulletin_count`, `linked_bulletin_match` (`exact`, `overlap`, or `series_level`), and `example_linked_bulletin_ids`. The join is series + generation + badge + component group. 2,962 of 4,964 failure-mode rows have at least one bulletin. The full ID lists are in `data/derived/failure_mode_bulletin_links.jsonl.gz`. The E90-only 328i gasoline electrical bucket (361 complaints) has 21 exact bulletin links, including NHTSA IDs `10136745` and `10146659`.
 
 ## How a model becomes a generation
 
@@ -94,6 +100,7 @@ SHA-256 of each downloaded source file is in `data/coverage/stats.json`.
 
 ```bash
 python3 datasets/nhtsa-recalls-tsb-complaints/scripts/build_dataset.py --cache /tmp/nhtsa-raw
+python3 datasets/nhtsa-recalls-tsb-complaints/scripts/extract_bulletins.py --cache /tmp/nhtsa-pdfs
 ```
 
 Requires Python 3 and PyYAML (`scripts/requirements.txt`). Raw zip files stay in the cache directory and are not committed. `--skip-documents` skips the per-ID `safetyIssues/byNhtsaId` lookup. `--skip-api` skips `recallsByVehicle`, `complaintsByVehicle`, and `SafetyRatings`.

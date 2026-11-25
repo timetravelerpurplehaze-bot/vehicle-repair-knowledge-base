@@ -4,13 +4,48 @@ What was tried on 2026-11-25 and not obtained, or obtained only in a form that c
 
 ## BMW dealer TSB text
 
-NHTSA's flat file stores a summary (the `Summary` field in `TSBS.txt`, up to 4,000 characters) and the manufacturer document ID, such as `B011219`. It does not store the procedure, torque, or parts list.
+NHTSA's flat file stores a summary (the `Summary` field in `TSBS.txt`, up to 4,000 characters) and the manufacturer document ID, such as `B011219`. It does not store the procedure.
 
-For 2,556 of 3,384 NHTSA IDs in this extract, `https://api.nhtsa.gov/safetyIssues/byNhtsaId?nhtsaId=` returned an `associatedDocuments` entry whose `url` is a PDF on `static.nhtsa.gov`. One checked URL, `https://static.nhtsa.gov/odi/tsbs/2019/MC-10170559-9999.pdf`, returned HTTP 200, `content-type: application/pdf`, 368,164 bytes. The path is not a single pattern: another ID came back as `https://static.nhtsa.gov/odi/tsbs/2012/SB-10016620-6785.PDF`. Guessed paths (`MC-{id}-0001.pdf`, `{id}.pdf`) returned HTTP 404, so URLs were taken only from the API. The PDF bytes are not copied into this repo. They are the bulletin the manufacturer filed with NHTSA, which is a BMW document hosted by NHTSA, not a government-authored procedure.
+`safetyIssues/byNhtsaId` returned at least one `associatedDocuments` PDF URL for 2,556 of 3,384 NHTSA IDs. Some IDs have more than one file, so the URL list is 2,625. URLs were taken only from that API. Guessed paths (`MC-{id}-0001.pdf`, `{id}.pdf`) returned HTTP 404 on the samples checked earlier.
 
-828 NHTSA IDs had no associated document. Those rows have the flat-file summary only.
+Text extraction on 2026-11-25, with poppler `pdftotext` 24.02.0 and Tesseract 5.3.4:
 
-BMW's own service library (AIR, ISTA, TIS) is a separate system. It holds procedures, wiring, and bulletins that were never filed with NHTSA, plus the live version of a bulletin after a supersession. This pull did not log into it. No public price for that subscription was on the pages opened for this dataset. The BMW UK VIN recall check at `https://vehiclerecall.bmwgroup.com/index.html?brand=bmw&language=en&market=uk` and the German FIN check at `https://www.bmw.de/de/topics/service-zubehoer/bmw-service/rueckrufe.html` answer for one vehicle. They are not a model-year dump.
+| Outcome | Count |
+| --- | ---: |
+| Unique PDF URLs | 2,625 |
+| NHTSA IDs those URLs belong to | 2,556 |
+| Files whose body was a PDF and was extracted | 2,590 |
+| Text layer via `pdftotext` | 2,570 |
+| Text layer empty, text from OCR | 20 |
+| NHTSA IDs with at least one stored text | 2,521 |
+| Download body was not a PDF | 35 |
+| PDF saved but no trailer, no text from `pdftotext` or OCR | 2 |
+
+The 35 non-PDF responses were HTTP 200 with `content-type: application/pdf`, but the body is an Oracle WebCenter Content error (`<?hda`, `StatusCode=-16`), about 1.2 KB. Example: `https://static.nhtsa.gov/odi/tsbs/2013/MC-10150070-9999.pdf` for NHTSA ID `10150070`. Those 35 IDs have no stored text. The per-URL list is `data/coverage/bulletin_extract_failures.jsonl`.
+
+The two unreadable PDFs are `https://static.nhtsa.gov/odi/tsbs/2013/MC-10150032-9999.pdf` (183 bytes, starts with `%PDF-1.5`) and `https://static.nhtsa.gov/odi/tsbs/2016/MC-10151363-9999.pdf` (9,299 bytes). `pdftotext` reported `Couldn't find trailer dictionary` / `Couldn't read xref table`. `pdftoppm` failed on the same files, so OCR never saw a page.
+
+OCR text is noisy. NHTSA ID `10016620`, file `SB-10016620-6785.PDF`, OCR'd as one page and begins `lOSILG 22 Chage 1 of 1` rather than the printed page header. The OCR string is stored. Section headers on those 20 files often do not match, so `parsed.symptoms` and `parsed.procedure_steps` are empty even when the words are in the OCR text. Counts of parsed fields below are only where the header or pattern matched:
+
+| Parsed field present | Documents |
+| --- | ---: |
+| Symptoms (`SITUATION` or `COMPLAINT`) | 2,230 |
+| Cause | 1,868 |
+| Procedure text | 2,148 |
+| Numbered procedure steps | 1,214 |
+| Part numbers | 907 |
+| Labor operations | 1,834 |
+| Defect codes | 1,503 |
+| Fault codes | 296 |
+| Torque values | 134 |
+
+A field left blank means that marker was not in the extracted text. It was not filled from the NHTSA summary or from another bulletin.
+
+828 of the 3,384 communication IDs never had a document URL. They still have only the flat-file summary.
+
+The PDF bytes are not in the repo. Each stored text record keeps `document_url`.
+
+BMW AIR/ISTA/TIS is still a separate library: procedures and bulletins that were never filed with NHTSA, and the live copy after a supersession. This pull did not log into it. No public subscription price was on the pages opened for this dataset. The BMW UK VIN check and the German FIN check answer for one vehicle, not a model-year dump.
 
 ## NHTSA coverage holes
 
