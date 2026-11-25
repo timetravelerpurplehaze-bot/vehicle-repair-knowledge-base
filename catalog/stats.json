@@ -1,11 +1,11 @@
 {
-  "records": 311,
+  "records": 583,
   "by_type": {
-    "generation": 7,
-    "procedure": 43,
-    "source": 91,
-    "video": 90,
-    "warning_light": 80
+    "generation": 15,
+    "procedure": 78,
+    "source": 207,
+    "video": 158,
+    "warning_light": 125
   },
   "by_scope": {
     "e21": {
@@ -52,6 +52,55 @@
       "source": 16,
       "video": 17,
       "warning_light": 21
+    },
+    "e12": {
+      "generation": 1,
+      "source": 4
+    },
+    "e28": {
+      "generation": 1,
+      "procedure": 1,
+      "source": 7,
+      "video": 1
+    },
+    "e34": {
+      "generation": 1,
+      "procedure": 1,
+      "source": 8,
+      "video": 1
+    },
+    "e39": {
+      "generation": 1,
+      "procedure": 7,
+      "source": 17,
+      "video": 13
+    },
+    "e60": {
+      "generation": 1,
+      "procedure": 8,
+      "source": 19,
+      "video": 18,
+      "warning_light": 8
+    },
+    "f10": {
+      "generation": 1,
+      "procedure": 9,
+      "source": 21,
+      "video": 18,
+      "warning_light": 11
+    },
+    "g30": {
+      "generation": 1,
+      "procedure": 5,
+      "source": 21,
+      "video": 17,
+      "warning_light": 19
+    },
+    "g60": {
+      "generation": 1,
+      "procedure": 4,
+      "source": 19,
+      "warning_light": 7
     },
     "common": {
       "procedure": 3,
