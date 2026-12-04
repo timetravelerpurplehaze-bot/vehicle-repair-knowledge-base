@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vehicle-repair-knowledge-base.local/datasets/video-transcripts/schema/steps.schema.json",
+  "title": "Procedure steps segmented from a caption track",
+  "description": "One JSONL row per English transcript. spoken_label and spoken_text are quotes from the cues. Torque status is spoken_unverified unless the number and fastener words match a torque_specs entry in makes/bmw procedures.yaml.",
+  "type": "object",
+  "required": ["video_id", "url", "title", "steps", "applicability", "segmentation"],
+  "properties": {
+    "video_id": {"type": "string"},
+    "url": {"type": "string"},
+    "segmentation": {"const": "rule_based_caption_boundaries_v1"},
+    "procedure_step_count": {"type": "integer"},
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["order", "kind", "start", "end", "spoken_label", "spoken_text"],
+        "properties": {
+          "kind": {"enum": ["intro", "step", "outro"]},
+          "start": {"type": "number"},
+          "end": {"type": "number"},
+          "tools": {"type": "array"},
+          "parts": {"type": "array"},
+          "torque_values": {"type": "array"},
+          "safety_warnings": {"type": "array"}
+        }
+      }
+    }
+  }
+}
