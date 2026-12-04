@@ -1,0 +1,26 @@
+{
+  "retrieved": "2026-11-25",
+  "corpus_records": 1097,
+  "excluded_records": 6,
+  "records_with_photo_count": 184,
+  "added_this_pass": 130,
+  "by_source": {
+    "fcpeuro-blog": 17,
+    "e90post-diy": 266,
+    "f30post-diy": 165,
+    "e46fanatics-diy": 69,
+    "g30post-diy": 14,
+    "pelican-e46": 115,
+    "pelican-e90": 108,
+    "pelican-e30": 44,
+    "pelican-e36": 33,
+    "pelican-f30": 9,
+    "pelican-e60": 152,
+    "pelican-e39": 105
+  },
+  "by_tier": {
+    "A": 589,
+    "B": 171,
+    "C": 337
+  }
+}

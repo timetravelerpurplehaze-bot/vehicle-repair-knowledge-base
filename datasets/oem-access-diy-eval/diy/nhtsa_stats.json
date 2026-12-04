@@ -1,0 +1,9 @@
+{
+  "retrieved": "2026-11-25",
+  "queries": 613,
+  "model_years_with_recalls": 360,
+  "unique_campaigns": 138,
+  "errors": 253,
+  "seconds": 12.7,
+  "output": "/agent/repos/vehicle-repair-knowledge-base/datasets/oem-access-diy-eval/diy/nhtsa_recalls.jsonl"
+}
