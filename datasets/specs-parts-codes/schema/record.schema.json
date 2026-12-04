@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vehicle-repair-knowledge-base.local/datasets/specs-parts-codes/record.schema.json",
+  "title": "Specs, parts, and codes record",
+  "description": "One sourced fact. Snippets are short quotations used as evidence. Do not store full manual text.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "record_type", "statement", "agreement", "sources", "retrieved"],
+  "properties": {
+    "id": { "type": "string", "minLength": 3 },
+    "record_type": {
+      "type": "string",
+      "enum": [
+        "torque",
+        "fluid",
+        "service_interval",
+        "part",
+        "fault_code",
+        "tool",
+        "electrical",
+        "source",
+        "gap_pointer"
+      ]
+    },
+    "series": { "type": "string" },
+    "generation": { "type": "string" },
+    "engines": { "type": "array", "items": { "type": "string" } },
+    "component": { "type": "string" },
+    "statement": { "type": "string", "minLength": 8 },
+    "value": { "type": "string" },
+    "unit": { "type": "string" },
+    "reuse": {
+      "type": "string",
+      "description": "stretch, torque-angle, replace, single-use, or not stated"
+    },
+    "agreement": {
+      "type": "string",
+      "enum": ["agree", "partial", "conflict", "single_source"]
+    },
+    "agreement_note": { "type": "string" },
+    "snippet": { "type": "string" },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["url", "tier"],
+        "properties": {
+          "url": { "type": "string", "minLength": 8 },
+          "title": { "type": "string" },
+          "publisher": { "type": "string" },
+          "tier": {
+            "type": "string",
+            "enum": ["official_oem", "professional", "specialist", "community", "government"]
+          }
+        }
+      }
+    },
+    "retrieved": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "license_note": { "type": "string" }
+  }
+}
